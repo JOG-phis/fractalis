@@ -1,0 +1,100 @@
+{{- /*
+  Recuadro de las cifras del DNI en un entregable de 2º Bach (\cajacifras de entregables.sty). Uso: {{< cifras >}}
+  Sin JavaScript (o mientras no se escriban), los datos se ven como fórmulas de A, B, C y D, como en el libro.
+  Con las cuatro cifras escritas, cada {{< dato >}} muestra su valor y cada {{< segun >}}, su opción: es la hoja del alumno.
+  Las cifras no salen del navegador: no se envían ni se guardan.
+*/ -}}
+<div class="ent-cifras not-prose">
+  <p class="b-etiqueta b-etiqueta-salvia">{{ i18n "fractalis.ent_tus_datos" }}</p>
+  <p>{{ i18n "fractalis.ent_cifras_texto" | safeHTML }}</p>
+  <div class="ent-js" hidden>
+    <p>{{ i18n "fractalis.ent_cifras_escribe" }}</p>
+    <div class="ent-casillas" role="group" aria-label="{{ i18n "fractalis.ent_cifras_aria" }}">
+      {{- range slice "A" "B" "C" "D" }}
+      <label class="ent-casilla"><span class="ent-letra">{{ . }}</span> =<input type="text" inputmode="numeric" maxlength="1" autocomplete="off" data-cifra="{{ . }}" aria-label="{{ i18n "fractalis.ent_cifra" (dict "L" .) }}"></label>
+      {{- end }}
+      <button type="button" class="ent-borrar" hidden>{{ i18n "fractalis.ent_borrar" }}</button>
+    </div>
+    <p class="ent-estado" aria-live="polite">{{ i18n "fractalis.ent_privacidad" }}</p>
+  </div>
+</div>
+{{- if not (.Page.Scratch.Get "ent-script") }}{{ .Page.Scratch.Set "ent-script" true }}
+<script>
+(function () {
+  var caja = document.currentScript.previousElementSibling;
+  var js = caja.querySelector('.ent-js'); js.hidden = false;
+  var ins = caja.querySelectorAll('input[data-cifra]');
+  var borrar = caja.querySelector('.ent-borrar');
+  var estado = caja.querySelector('.ent-estado');
+  var textoInicial = estado.textContent;
+  var es = (document.documentElement.lang || 'es').slice(0, 2) !== 'en';
+
+  // Evaluador de las expresiones de los datos: + - * / ( ), números, A B C D, mod, floor, pick
+  function evaluar(s, v) {
+    var t = s.match(/\d+(?:\.\d+)?|[A-Za-z]+|[-+*\/(),]/g) || [], i = 0;
+    function ver() { return t[i]; }
+    function tomar(x) { if (t[i] !== x) throw new Error('se esperaba ' + x + ' en ' + s); i++; }
+    function suma() { var r = prod(); while (ver() === '+' || ver() === '-') { var o = t[i++], b = prod(); r = o === '+' ? r + b : r - b; } return r; }
+    function prod() { var r = unario(); while (ver() === '*' || ver() === '/') { var o = t[i++], b = unario(); r = o === '*' ? r * b : r / b; } return r; }
+    function unario() { if (ver() === '-') { i++; return -unario(); } if (ver() === '+') { i++; return unario(); } return atomo(); }
+    function atomo() {
+      var x = t[i++];
+      if (x === '(') { var r = suma(); tomar(')'); return r; }
+      if (/^\d/.test(x)) return parseFloat(x);
+      if (x in v) return v[x];
+      var args = []; tomar('(');
+      if (ver() !== ')') { args.push(suma()); while (ver() === ',') { i++; args.push(suma()); } }
+      tomar(')');
+      if (x === 'mod') return ((args[0] % args[1]) + args[1]) % args[1];
+      if (x === 'floor') return Math.floor(args[0]);
+      if (x === 'pick') return args[1 + args[0]];
+      throw new Error('función desconocida: ' + x);
+    }
+    var r = suma(); if (i < t.length) throw new Error('sobra ' + t[i] + ' en ' + s); return r;
+  }
+  function formato(x) {
+    var s = String(parseFloat(x.toPrecision(12)));
+    return es ? s.replace('.', ',') : s;
+  }
+  function aplicar(v) {
+    document.querySelectorAll('.dato[data-expr]').forEach(function (d) {
+      d.querySelector('.dato-v').textContent = v ? (d.dataset.signo || '') + formato(evaluar(d.dataset.expr, v)) : '';
+    });
+    document.querySelectorAll('.segun').forEach(function (g) {
+      var n = v ? (g.dataset.expr ? evaluar(g.dataset.expr, v) : 0) : -1;
+      g.querySelectorAll(':scope > .seg-o').forEach(function (o) { o.classList.toggle('activa', +o.dataset.i === n); });
+    });
+    document.body.classList.toggle('ent-hoja', !!v);
+    borrar.hidden = !v;
+    estado.textContent = v ? {{ i18n "fractalis.ent_listo" }} : textoInicial;
+  }
+  function leer() {
+    var v = {}, ok = true;
+    ins.forEach(function (x) { if (/^[0-9]$/.test(x.value)) v[x.dataset.cifra] = +x.value; else ok = false; });
+    aplicar(ok ? v : null);
+  }
+  ins.forEach(function (x, k) {
+    x.addEventListener('input', function () {
+      var d = x.value.replace(/\D/g, '');
+      if (d.length > 1) {                       // se han pegado varias cifras: se reparten
+        for (var j = 0; j < d.length && k + j < ins.length; j++) ins[k + j].value = d[j];
+        ins[Math.min(k + d.length, ins.length) - 1].focus();
+      } else {
+        x.value = d;
+        if (d && k < ins.length - 1) ins[k + 1].focus();
+      }
+      leer();
+    });
+    x.addEventListener('paste', function (e) {
+      var d = (e.clipboardData || window.clipboardData).getData('text').replace(/\D/g, '').slice(-4);
+      if (d.length > 1) { e.preventDefault(); ins.forEach(function (y, j) { if (j >= k && d[j - k] !== undefined) y.value = d[j - k]; }); leer(); }
+    });
+    x.addEventListener('keydown', function (e) {
+      if (e.key === 'Backspace' && !x.value && k > 0) { ins[k - 1].focus(); ins[k - 1].value = ''; leer(); e.preventDefault(); }
+    });
+  });
+  borrar.addEventListener('click', function () { ins.forEach(function (x) { x.value = ''; }); aplicar(null); ins[0].focus(); });
+  leer();
+})();
+</script>
+{{- end }}

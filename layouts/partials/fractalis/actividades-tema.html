@@ -1,24 +1,28 @@
 {{- /*
-  «Actividades de este tema»: lista de las actividades del mismo curso con el mismo  tema:.
+  «Actividades de este tema»: lista de las actividades del mismo curso con el mismo  tema:  (y, delante, su entregable, si el curso tiene sección «entregables»).
   Recibe la página del tema. La usan el pie automático de los temas y el shortcode {{< actividades-tema >}}.
   El número de tema sale de  tema:  en el front matter o, si no está, del título «Tema N: …».
   Si en este idioma no hay actividades, se muestran las de la versión en español. Si no hay ninguna, no muestra nada.
 */ -}}
 {{- $p := . -}}
+{{- /* $hay: la página tiene número de tema. tema: 0 también vale (Física de 2º Bach), por eso no se usa if/with sobre $n. */ -}}
 {{- $n := $p.Params.tema -}}
-{{- if not $n }}{{ with findRESubmatch `^Tema (\d+)` $p.Title 1 }}{{ $n = index (index . 0) 1 }}{{ end }}{{ end -}}
-{{- with $n }}{{ $n = int . }}{{ end -}}
+{{- $hay := isset $p.Params "tema" -}}
+{{- if not $hay }}{{ with findRESubmatch `^Tema (\d+)` $p.Title 1 }}{{ $n = index (index . 0) 1 }}{{ $hay = true }}{{ end }}{{ end -}}
+{{- if $hay }}{{ $n = int $n }}{{ end -}}
 {{- $curso := $p.CurrentSection.Parent -}}
 {{- $seccion := "" -}}
 {{- $acts := slice -}}
 {{- $otroIdioma := false -}}
 {{- with $curso }}{{ with .GetPage "actividades" }}{{ $seccion = . }}{{ $acts = where .Pages.ByWeight "Params.tema" $n }}{{ end }}{{ end -}}
-{{- if and $n (not $acts) $curso }}
+{{- /* Física de 2º Bach: el entregable del tema (sección «entregables», junto a apuntes) va el primero de la lista. */ -}}
+{{- if $hay }}{{ with $curso }}{{ with .GetPage "entregables" }}{{ with where .Pages "Params.tema" $n }}{{ $acts = . | append $acts }}{{ end }}{{ end }}{{ end }}{{ end -}}
+{{- if and $hay (not $acts) $curso }}
   {{- range $curso.Translations }}{{ if and (eq .Language.Lang "es") (not $acts) }}
     {{- with .GetPage "actividades" }}{{ $seccion = . }}{{ $acts = where .Pages.ByWeight "Params.tema" $n }}{{ $otroIdioma = true }}{{ end }}
   {{- end }}{{ end }}
 {{- end -}}
-{{- if and $n $acts }}
+{{- if and $hay $acts }}
 <section class="actividades-tema not-prose">
   <h2 id="actividades-de-este-tema">{{ i18n "fractalis.act_titulo" }}</h2>
   {{- if $otroIdioma }}<p class="actividades-tema-nota">{{ i18n "fractalis.act_en_espanol" }}</p>{{ end }}

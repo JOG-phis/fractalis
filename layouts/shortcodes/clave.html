@@ -1,0 +1,7 @@
+{{- /*
+  Idea clave del estilo de 2º Bach (entorno ideaclave del libro): fondo ocre muy suave y filete ocre a la izquierda.
+  Uso:  {{< clave >}}texto en Markdown{{< /clave >}}   o   {{< clave "Teorema de la energía cinética" >}}…{{< /clave >}}
+*/ -}}
+<div class="clave"><p class="b-etiqueta b-etiqueta-tinta">{{ .Get 0 | default (i18n "fractalis.bach_idea") }}</p>
+{{ trim .Inner "\n\r " | $.Page.RenderString }}
+</div>

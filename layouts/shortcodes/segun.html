@@ -1,0 +1,24 @@
+{{- /*
+  Texto que cambia con las cifras del alumno en un entregable de 2º Bach (\siLibro y \siImpar de entregables.sty).
+  Uso:  {{< segun expr="mod(C,2)" >}}texto del libro<!-- o -->si vale 0<!-- o -->si vale 1{{< /segun >}}
+        {{< segun >}}, donde \(r\) es el resto de dividir \(C\) entre 4,{{< /segun >}}       (solo en el libro)
+        {{< segun >}}<!-- o -->En tu caso, \(a =\) {{< dato expr="…" >}}.{{< /segun >}}  (solo con las cifras)
+  La primera parte se ve mientras no haya cifras; con cifras, la opción número expr (0, 1…) o, sin expr, la única que haya.
+  bloque="true": para párrafos, tablas o listas (div); por defecto, dentro de una frase (span).
+*/ -}}
+{{- $partes := split .Inner "<!-- o -->" -}}
+{{- $libro := trim (index $partes 0) "\n\r " -}}
+{{- $opciones := after 1 $partes -}}
+{{- /* Etiquetas escritas (no con una variable): html/template escapa «<» seguido de una acción */ -}}
+{{- if eq (.Get "bloque") "true" -}}
+<div class="segun"{{ with .Get "expr" }} data-expr="{{ . }}"{{ end }}>
+{{- with $libro }}<div class="seg-l">{{ . | $.Page.RenderString }}</div>{{ end -}}
+{{- range $i, $p := $opciones }}<div class="seg-o" data-i="{{ $i }}">{{ trim $p "\n\r " | $.Page.RenderString }}</div>{{ end -}}
+</div>
+{{- else -}}
+<span class="segun"{{ with .Get "expr" }} data-expr="{{ . }}"{{ end }}>
+{{- with $libro }}<span class="seg-l">{{ . | $.Page.RenderString (dict "display" "inline") }}</span>{{ end -}}
+{{- range $i, $p := $opciones }}<span class="seg-o" data-i="{{ $i }}">{{ trim $p "\n\r " | $.Page.RenderString (dict "display" "inline") }}</span>{{ end -}}
+</span>
+{{- end -}}
+{{- /* sin salto de línea al final */ -}}

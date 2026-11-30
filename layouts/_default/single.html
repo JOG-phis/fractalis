@@ -1,12 +1,16 @@
 {{- /*
-  FRACTALIS: copia de layouts/_default/single.html de Blowfish v2.105.0 con UN cambio:
-  dos llamadas a partials alrededor de {{ .Content }}  (fractalis/antes-del-contenido.html y fractalis/despues-del-contenido.html),
-  que añaden la cabecera y el pie de los temas y de las actividades a partir de su front matter.
-  Al actualizar Blowfish: volver a copiar su single.html y añadir esas dos líneas.
+  FRACTALIS: copia de layouts/_default/single.html de Blowfish v2.105.0 con estos cambios:
+  1. Dos llamadas a partials alrededor de {{ .Content }}  (fractalis/antes-del-contenido.html y fractalis/despues-del-contenido.html),
+     que añaden la cabecera y el pie de los temas y de las actividades a partir de su front matter.
+  2. Estilo propio de una zona (Física de 2º Bach, 29-11-2026): si la página tiene  estilo:  (lo pone el  cascade  de la sección),
+     <article> lleva la clase  estilo-<valor>; y si además tiene  apertura:  en el front matter, la cabecera (título, fecha…)
+     se sustituye por la página de apertura del tema (partial fractalis/apertura-bach.html).
+  Al actualizar Blowfish: volver a copiar su single.html y repetir estos cambios (buscar «FRACTALIS» en este fichero).
 */ -}}
 {{ define "main" }}
   {{ .Scratch.Set "scope" "single" }}
-  <article>
+  {{/* FRACTALIS: clase del estilo propio de la zona */}}
+  <article{{ with .Params.estilo }} class="estilo-{{ . }}"{{ end }}>
     {{/* Hero */}}
     {{ if .Params.showHero | default (site.Params.article.showHero | default false) }}
       {{ $heroStyle := .Params.heroStyle }}
@@ -20,6 +24,10 @@
     {{ end }}
 
     {{/* Header */}}
+    {{/* FRACTALIS: apertura del tema en lugar de la cabecera estándar */}}
+    {{ if and (eq .Params.estilo "bach") .Params.apertura }}
+      {{ partial "fractalis/apertura-bach.html" . }}
+    {{ else }}
     <header id="single_header" class="mt-5 max-w-prose">
       {{ if .Params.showBreadcrumbs | default (site.Params.article.showBreadcrumbs | default false) }}
         {{ partial "breadcrumbs.html" . }}
@@ -34,6 +42,7 @@
         {{ template "SingleAuthor" . }}
       {{ end }}
     </header>
+    {{ end }}
 
     {{/* Body */}}
     <section class="flex flex-col max-w-full mt-0 prose dark:prose-invert lg:flex-row">

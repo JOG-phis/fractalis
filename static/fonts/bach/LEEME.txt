@@ -1,0 +1,2 @@
+Source Sans 3 y Source Serif 4 (Adobe) y Playfair Display (Claus Eggers Sørensen), con licencia SIL Open Font License 1.1 (OFL.txt).
+Ficheros woff2 de Fontsource (subconjunto latin). Los usa el estilo de 2º de Bachillerato (assets/css/bach.css).

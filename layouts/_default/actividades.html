@@ -18,7 +18,7 @@
 {{- range $clases }}{{ $nombreClase = merge $nombreClase (dict .id .nombre) }}{{ end -}}
 {{- $paginas := .Pages.ByWeight -}}
 {{- $temas := slice -}}
-{{- range $paginas }}{{ with .Params.tema }}{{ $temas = $temas | append . }}{{ end }}{{ end -}}
+{{- range $paginas }}{{ if isset .Params "tema" }}{{ $temas = $temas | append .Params.tema }}{{ end }}{{ end -}}{{/* isset: tema 0 también vale */}}
 {{- $temas = $temas | uniq | sort -}}
 {{- /* Nombre de cada tema, tomado del título de sus apuntes («Tema N: Título» o «Topic N: Title») */ -}}
 {{- $nombreTema := dict -}}
@@ -64,7 +64,7 @@
     <div class="tarjeta-texto">
       <div class="tarjeta-chips">
         <span class="chip-clase chip-{{ .Params.clase }}">{{ index $nombreClase .Params.clase | default .Params.clase }}</span>
-        {{- with .Params.tema }}<span class="chip-tema">{{ i18n "fractalis.filtro_tema" }} {{ . }}</span>{{ end }}
+        {{- if isset .Params "tema" }}<span class="chip-tema">{{ i18n "fractalis.filtro_tema" }} {{ .Params.tema }}</span>{{ end }}
       </div>
       <h2>{{ .Title }}</h2>
       <p>{{ .Summary | plainify | truncate 160 }}</p>

@@ -5,7 +5,9 @@
       Fila 2: sesiones, agrupamiento y, si la página tiene el bloque {{< en-el-aula >}}, un enlace a él.
       Debajo: materiales.
     Materia, herramienta y metodología no se repiten aquí: salen como etiquetas de Blowfish (showTaxonomies).
-  · Tema de apuntes (tiene  pdf:  y  tema:, sin clase): entradilla y botón de descarga.
+  · Tema de apuntes (tiene  pdf:  y  tema:, sin clase): entradilla y botón de descarga. En 2º Bach (estilo: "bach" con apertura:)
+    no sale nada: la apertura del tema ya lleva el botón (partials/fractalis/apertura-bach.html).
+  tema: 0 es un tema válido (Física de 2º Bach): por eso se comprueba con  isset  y no con  if/with  (0 cuenta como vacío).
   Los textos están en i18n/<idioma>.yaml (grupo fractalis). Cada fila o dato solo sale si está en el front matter.
 */ -}}
 {{- $p := . -}}
@@ -32,7 +34,7 @@
     <ul>{{ range . }}<li>{{ . | $p.RenderString (dict "display" "inline") }}</li>{{ end }}</ul>
   </div>
   {{- end }}
-{{- else if and $p.Params.pdf $p.Params.tema -}}
+{{- else if and $p.Params.pdf (isset $p.Params "tema") (not (and (eq $p.Params.estilo "bach") $p.Params.apertura)) -}}
   <div class="lead text-neutral-500 dark:text-neutral-400 !mb-9 text-xl">{{ i18n "fractalis.tema_entradilla" | markdownify }}</div>
   {{ partial "fractalis/boton-descarga.html" (dict "pagina" $p "src" $p.Params.pdf "texto" (i18n "fractalis.tema_descarga")) }}
 {{- end -}}

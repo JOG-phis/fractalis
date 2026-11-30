@@ -1,0 +1,15 @@
+{{- /*
+  Nota al margen del estilo de 2º Bach (como \nota, \notatitulo, \enlapau y \errorfrecuente del libro en LaTeX).
+  Uso:  {{< margen pau >}}texto{{< /margen >}}
+        {{< margen error >}}…{{< /margen >}}     {{< margen >}}…{{< /margen >}}     {{< margen nota "Otro nombre" >}}…{{< /margen >}}
+  Tipos: nota (por defecto, sin título), pau («En la PAU», naranja), error («Error frecuente»). El segundo argumento pone un título propio.
+  Se escribe JUSTO ANTES del párrafo al que acompaña: en pantallas anchas flota en la columna derecha, a la altura de ese
+  párrafo (si coinciden dos, la segunda baja sola); en el móvil sale entre párrafos, con un filete a la izquierda.
+*/ -}}
+{{- $tipo := .Get 0 | default "nota" -}}
+{{- $titulo := .Get 1 | default "" -}}
+{{- if and (eq $tipo "pau") (not $titulo) }}{{ $titulo = i18n "fractalis.bach_en_la_pau" }}{{ end -}}
+{{- if and (eq $tipo "error") (not $titulo) }}{{ $titulo = i18n "fractalis.bach_error" }}{{ end -}}
+<aside class="margen margen-{{ $tipo }}">
+{{- with $titulo }}<span class="margen-titulo">{{ . }}</span>{{ end -}}
+{{ trim .Inner "\n\r " | $.Page.RenderString }}</aside>

@@ -3,13 +3,15 @@
   Uso:  {{< figura src="cambios-estado.svg" alt="..." pie="Diagrama de los cambios de estado." ancho="560" >}}
   Varias imágenes en fila (como \filaley): separa src, alt, ancho y rotulos con "|".
   rotulos: texto corto debajo de cada imagen (por ejemplo, el nombre de cada material).
+  clase (opcional): clase extra para la figura. En Física de 2º Bach, clase="ancha" (líneas del tiempo y figuras muy anchas):
+  en pantalla ancha ocupa también la columna del margen, con el pie debajo; en el móvil se desplaza de lado.
 */ -}}
 {{- $srcs := split (.Get "src") "|" -}}
 {{- $alts := split (.Get "alt" | default "") "|" -}}
 {{- $anchos := split (.Get "ancho" | default "") "|" -}}
 {{- $rotulos := split (.Get "rotulos" | default "") "|" -}}
 {{- $conRotulos := ne (.Get "rotulos" | default "") "" -}}
-<figure class="fig-tikz{{ if $conRotulos }} fig-tikz-rotulada{{ end }}">
+<figure class="fig-tikz{{ if $conRotulos }} fig-tikz-rotulada{{ end }}{{ with .Get "clase" }} fig-{{ . }}{{ end }}">
   <div class="fig-tikz-fila">
   {{- range $i, $s := $srcs }}
     {{- $s = trim $s " " }}

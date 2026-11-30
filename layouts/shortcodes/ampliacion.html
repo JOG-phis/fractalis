@@ -1,0 +1,9 @@
+{{- /*
+  Recuadro plegable del estilo de 2º Bach (entorno ampliacion del libro): filete fino gris a la izquierda.
+  Uso:  {{< ampliacion "Demostración general" >}}…{{< /ampliacion >}}               → etiqueta «Ampliación · no entra en la PAU»
+        {{< ampliacion "Demostración general" "Demostración" >}}…{{< /ampliacion >}} → etiqueta propia
+*/ -}}
+<details class="ampliacion">
+  <summary><span class="b-etiqueta">{{ .Get 1 | default (i18n "fractalis.bach_ampliacion") }}</span> <span class="ampliacion-titulo">{{ .Get 0 | $.Page.RenderString (dict "display" "inline") }}</span></summary>
+  <div>{{ trim .Inner "\n\r " | $.Page.RenderString }}</div>
+</details>

@@ -1,0 +1,14 @@
+{{- /*
+  Ejercicio de un entregable de 2º Bach (\cuestion y \problema de entregables.sty): «Cuestión 1» o «Problema 2» en salvia.
+  Uso:  {{< ent tipo="cuestion" n="1" datos="g = 9{,}8\ \mathrm{m/s^2}" >}}
+        Enunciado con {{< dato … >}}.
+
+        1. Primer apartado (sale como «a)»).
+        2. Segundo apartado.
+        {{< /ent >}}
+  datos (opcional): como en {{< pau >}}, LaTeX sin delimitadores, separados por "|"; salen alineados a la derecha.
+*/ -}}
+<div class="ent-ej"><span class="ent-n">{{ i18n (printf "fractalis.bach_%s" (.Get "tipo")) (dict "N" (.Get "n")) }}</span>
+{{ trim .Inner "\n\r " | $.Page.RenderString }}
+{{- with .Get "datos" }}<p class="pau-datos">{{ range $i, $d := split . "|" }}{{ if $i }}; {{ end }}<span class="nw">\({{ trim $d " " | safeHTML }}\)</span>{{ end }}</p>{{ end }}
+</div>

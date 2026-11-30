@@ -13,6 +13,8 @@ Uso:
                    Se aplican a todo el documento de figuras antes de compilar (versión en inglés).
                    Conviene incluir las llaves para no tocar nombres de estilos o de macros. Avisa de los que no encuentra.
   --idioma XX      añade -XX al nombre de cada SVG (p. ej. --idioma en  →  cambios-estado-en.svg).
+  --fuentes-del-documento   no añade lmodern y deja las fuentes del documento. Para Física de 2º Bach, cuyo estilo
+                   (fisica2bach.sty) usa Source Sans, Source Serif y matemáticas newtxsf: así las figuras salen igual que en el PDF.
   --max-kb N       si un SVG pasa de N KB (por defecto 400), se sustituye por un PNG transparente a 3× (216 ppp).
                    Pasa con los degradados (\shade, bolas con «ball color»): pdftocairo los convierte en miles de
                    polígonos y el SVG puede pesar varios MB. En la página, la figura se enlaza entonces como nombre.png.
@@ -34,6 +36,8 @@ ap.add_argument('figuras', nargs='+', help='nombre=\\macro o nombre=@código')
 ap.add_argument('--reemplazos')
 ap.add_argument('--idioma', default='')
 ap.add_argument('--max-kb', type=int, default=400)
+ap.add_argument('--fuentes-del-documento', action='store_true',
+                help='no añade lmodern: las figuras usan las fuentes del propio documento (Física de 2º Bach, fisica2bach.sty)')
 a = ap.parse_args()
 
 tex, out = pathlib.Path(a.tex), pathlib.Path(a.carpeta)
@@ -41,7 +45,7 @@ src = tex.read_text(encoding='utf-8')
 pre = src.split(r'\begin{document}')[0]
 pre = re.sub(r'\\usepackage\[[^\]]*\]\{babel\}', r'\\usepackage[english]{babel}', pre)
 pre = pre.replace(r'\usetikzlibrary{babel}', '')
-pre += '\n\\usepackage{lmodern}\n\\usepackage[active,tightpage]{preview}\n\\setlength\\PreviewBorder{4pt}\n'
+pre += ('' if a.fuentes_del_documento else '\n\\usepackage{lmodern}') + '\n\\usepackage[active,tightpage]{preview}\n\\setlength\\PreviewBorder{4pt}\n'
 
 
 def cuerpo(macro):
@@ -83,7 +87,7 @@ trabajo = out / '_build'
 trabajo.mkdir(parents=True, exist_ok=True)
 (trabajo / 'figs.tex').write_text(doc, encoding='utf-8')
 r = subprocess.run(['pdflatex', '-interaction=nonstopmode', '-halt-on-error', 'figs.tex'],
-                   cwd=trabajo, capture_output=True, text=True)
+                   cwd=trabajo, capture_output=True, text=True, errors="replace")
 if r.returncode:
     log = (trabajo / 'figs.log').read_text(errors='replace')
     i = log.find('\n!')

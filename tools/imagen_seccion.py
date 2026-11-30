@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """Imágenes de las tarjetas «Apuntes» y «Actividades» de un curso: un abanico con contenido real
 sobre el contorno del fractal del curso. Escribe <curso>/apuntes/feature.png y <curso>/actividades/feature.png (1200 × 720).
+Si el curso tiene sección «Entregables» (Física de 2º Bach), también <curso>/entregables/feature.png, con las de hasta 5 entregables.
 
 Uso:  python tools/imagen_seccion.py 2eso
       python tools/imagen_seccion.py 2eso --solo apuntes --figuras a.png b.png c.png d.png e.png
       python tools/imagen_seccion.py 2eso --solo actividades --actividades lectura-eureka breakout-base-luna ...
+      python tools/imagen_seccion.py 2bach-fisica --solo entregables
 
 Por defecto, Apuntes usa la imagen (feature.png o feature.jpg) de hasta 5 temas y Actividades la de hasta 5 actividades
 (intentando que sean de tipos distintos). La del centro, que queda delante, es la tercera de la lista.
@@ -89,7 +91,7 @@ def por_defecto_actividades(carpeta):
 
 ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
 ap.add_argument('curso')
-ap.add_argument('--solo', choices=['apuntes', 'actividades'])
+ap.add_argument('--solo', choices=['apuntes', 'actividades', 'entregables'])
 ap.add_argument('--figuras', nargs='+', help='PNG para el abanico de Apuntes (por defecto, feature.png de los temas)')
 ap.add_argument('--actividades', nargs='+', help='carpetas (slugs) de las actividades del abanico')
 a = ap.parse_args()
@@ -111,3 +113,8 @@ if a.solo in (None, 'actividades'):
     if figs:
         abanico(fondo(prim, col), [recorte(f) for f in figs], (290, 410), 8, 150).save(carpeta / 'actividades' / 'feature.png', optimize=True)
         print(f'{c["carpeta"]}/actividades/feature.png  ({len(figs)} fichas)')
+if a.solo in (None, 'entregables') and (carpeta / 'entregables').is_dir():
+    figs = sorted((carpeta / 'entregables').glob('tema-*/feature.png'))[:5]
+    if figs:
+        abanico(fondo(prim, col), [recorte(f) for f in figs], (420, 280), 9, 165).save(carpeta / 'entregables' / 'feature.png', optimize=True)
+        print(f'{c["carpeta"]}/entregables/feature.png  ({len(figs)} entregables)')

@@ -1,0 +1,100 @@
+{{- /*
+  Apertura de un tema de Física de 2º Bach (como la primera página de cada tema del libro en LaTeX).
+  La llama layouts/_default/single.html en lugar de la cabecera estándar cuando la página tiene  estilo: "bach"  y  apertura:.
+
+  Front matter:
+    apertura:
+      etiqueta: "Repaso de 1º de Bachillerato"     # sale tras «Tema N ·»
+      pregunta: "¿Por qué…?"                         # la pregunta que abre el tema
+      texto: "La energía no desaparece…"             # entradilla (Markdown en línea)
+      figura: "apertura.svg"                         # ilustración del bundle (.svg o .png); si existe apertura-oscuro.svg (o .png), se usa en modo oscuro
+      figura_alt: "…"
+      figura_pie: "…"                                # opcional: pie corto bajo la ilustración (Markdown en línea)
+      cita: { texto: "…", autor: "Richard Feynman", obra: "The Feynman Lectures on Physics, 1963" }
+      pau: { n: 28, de: 39, texto: "exámenes de Andalucía desde 2020…" }   # «28 de 39»
+      # o bien  pau: { n: 50, unidad: "apartados", texto: "…" }                # «50 apartados»
+    paginas: 17                                       # páginas del PDF (botón de descarga)
+
+  El índice «En este tema» sale solo de los títulos ## de la página: «## 0.1 Título» pone el número a la izquierda;
+  los títulos sin número (Así lo pregunta la PAU, Resumen) van juntos en la última línea.
+  El título grande es el de la página sin «Tema N: ».
+*/ -}}
+{{- $p := . -}}
+{{- $a := $p.Params.apertura -}}
+{{- $titulo := replaceRE `^(Tema|Topic) \d+:\s*` "" $p.Title -}}
+{{- $n := $p.Params.tema -}}
+
+{{- /* Títulos de nivel 2, en orden */ -}}
+{{- $secciones := slice -}}
+{{- range $p.Fragments.Headings -}}
+  {{- if eq .Level 2 }}{{ $secciones = $secciones | append . }}{{ else }}{{ range .Headings }}{{ if eq .Level 2 }}{{ $secciones = $secciones | append . }}{{ end }}{{ end }}{{ end -}}
+{{- end -}}
+
+<header id="single_header" class="apertura-bach not-prose">
+  {{- if .Params.showBreadcrumbs | default (site.Params.article.showBreadcrumbs | default false) }}
+  <div class="ap-migas">{{ partial "breadcrumbs.html" . }}</div>
+  {{- end }}
+  <div class="ap-hoja">
+    <div class="ap-cabeza">
+      <div class="ap-izq">
+        <div class="ap-numero" aria-hidden="true">{{ $n }}</div>
+        {{- with $a.cita }}
+        <figure class="ap-cita">
+          <blockquote>«{{ .texto }}»</blockquote>
+          <figcaption><span class="b-etiqueta">{{ .autor }}</span>{{ with .obra }} <cite>{{ . | markdownify }}</cite>{{ end }}</figcaption>
+        </figure>
+        {{- end }}
+      </div>
+      <div class="ap-der">
+        <p class="b-etiqueta ap-etiqueta">{{ i18n "fractalis.bach_tema" (dict "N" $n) }}{{ with $a.etiqueta }}&ensp;·&ensp;{{ . }}{{ end }}</p>
+        <h1 class="ap-titulo">{{ $titulo }}</h1>
+        {{- with $a.pregunta }}<p class="ap-pregunta">{{ . | markdownify }}</p>{{ end }}
+        {{- with $a.texto }}<p class="ap-texto">{{ . | markdownify }}</p>{{ end }}
+      </div>
+    </div>
+
+    {{- with $a.figura }}{{ with $p.Resources.Get . }}
+    {{- $ext := path.Ext $a.figura }}
+    {{- $oscura := $p.Resources.Get (printf "%s-oscuro%s" (strings.TrimSuffix $ext $a.figura) $ext) }}
+    {{- /* PNG (cuando el SVG pesaba demasiado): se genera a 3×, así que se muestra a un tercio de su tamaño */}}
+    {{- $ancho := "" }}{{ if ne $ext ".svg" }}{{ $ancho = printf " width=\"%d\"" (div .Width 3) }}{{ end }}
+    <div class="ap-figura">
+      <img class="ap-figura-clara" src="{{ .RelPermalink }}" alt="{{ $a.figura_alt }}"{{ $ancho | safeHTMLAttr }}>
+      {{- with $oscura }}<img class="ap-figura-oscura" src="{{ .RelPermalink }}" alt="{{ $a.figura_alt }}"{{ $ancho | safeHTMLAttr }}>{{ end }}
+      {{- with $a.figura_pie }}<p class="ap-figura-pie">{{ . | markdownify }}</p>{{ end }}
+    </div>
+    {{- end }}{{ end }}
+
+    <div class="ap-pie">
+      <nav class="ap-indice" aria-label="{{ i18n "fractalis.bach_en_este_tema" }}">
+        <p class="b-etiqueta b-etiqueta-tinta">{{ i18n "fractalis.bach_en_este_tema" }}</p>
+        <ol>
+        {{- $sinNumero := slice }}
+        {{- range $secciones }}
+          {{- $m := findRESubmatch `^(\d+\.\d+)\s+(.+)$` (.Title | plainify) 1 }}
+          {{- if $m }}
+          <li><a href="#{{ .ID }}"><span class="ap-indice-num">{{ index (index $m 0) 1 }}</span>{{ index (index $m 0) 2 }}</a></li>
+          {{- else }}{{ $sinNumero = $sinNumero | append . }}{{ end }}
+        {{- end }}
+        {{- with $sinNumero }}
+          <li class="ap-indice-final"><span class="ap-indice-num"></span><span>{{ range $i, $s := . }}{{ if $i }} · {{ end }}<a href="#{{ $s.ID }}">{{ $s.Title | plainify }}</a>{{ end }}</span></li>
+        {{- end }}
+        </ol>
+      </nav>
+      {{- with $a.pau }}
+      <div class="ap-pau">
+        <p class="b-etiqueta b-etiqueta-naranja">{{ i18n "fractalis.bach_en_la_pau" }}</p>
+        <p class="ap-pau-cifra">{{ .n }}{{ with .de }} <small>{{ i18n "fractalis.bach_de" }} {{ . }}</small>{{ else }}{{ with .unidad }} <small>{{ . }}</small>{{ end }}{{ end }}</p>
+        <p class="ap-pau-texto">{{ .texto | markdownify }}</p>
+      </div>
+      {{- end }}
+    </div>
+
+    {{- with $p.Params.pdf }}{{ with $p.Resources.Get . }}
+    <div class="ap-acciones">
+      <a class="b-boton" href="{{ .RelPermalink }}" target="_blank" download>{{ partial "icon.html" "file-lines" }} {{ i18n "fractalis.bach_descarga" }}</a>
+      <span class="ap-meta">{{ with $p.Params.paginas }}{{ i18n "fractalis.ficha_paginas" (int .) }} · {{ end }}{{ i18n "fractalis.bach_lectura" (dict "Min" $p.ReadingTime) }}</span>
+    </div>
+    {{- end }}{{ end }}
+  </div>
+</header>

@@ -13,3 +13,12 @@
   <script defer type="text/javascript" src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" id="katex-mhchem"></script>
   {{ end }}
 {{ end }}
+{{- /* Fractalis: estilo propio de Física de 2º Bach (assets/css/bach.css) en las páginas con  estilo: "bach"
+     (lo pone el cascade de content/2bach/fisica/_index.md). Precarga las dos fuentes que se ven nada más abrir. */ -}}
+{{ if eq .Page.Params.estilo "bach" }}
+  {{ with resources.Get "css/bach.css" | minify | fingerprint "sha512" }}
+  <link rel="preload" href="{{ "fonts/bach/source-sans-3-latin-400-normal.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{ "fonts/bach/source-serif-4-latin-700-normal.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
+  {{ end }}
+{{ end }}

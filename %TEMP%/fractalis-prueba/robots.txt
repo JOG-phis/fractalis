@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://JOG-phis.github.io/fractalis/sitemap.xml

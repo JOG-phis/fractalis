@@ -43,7 +43,7 @@ metodologia:
 # Tipos de actividad. Sus páginas (content/clase/<tipo>/) ya existen y sus nombres están en i18n;
 # aquí solo se listan para que la revisión compruebe que no hay tipos inventados.
 clase:
-  terminos: [ejercicios, breakouts, lecturas, practicas, simulaciones, tareas, proyectos]
+  terminos: [ejercicios, breakouts, lecturas, practicas, simulaciones, tareas, proyectos, entregables]
 
 # Parámetros (no son taxonomías): valores permitidos
 agrupamiento: [individual, parejas, equipos, gran-grupo]

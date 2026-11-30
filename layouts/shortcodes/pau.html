@@ -1,0 +1,26 @@
+{{- /*
+  Ejercicio de la PAU del estilo de 2º Bach (\pau del libro): «P7» en naranja, la convocatoria al margen y la solución plegada.
+  Uso:
+    {{< pau n="7" ref="Junio 2026 · Titular" apartado="Bloque A, apartado b)" datos="g = 9{,}8\ \mathrm{m\,s^{-2}}" >}}
+    Enunciado copiado del examen (Markdown).
+    <!-- solucion -->
+    Resultado (Markdown).
+    {{< /pau >}}
+  n: el número del PDF (P1, P2…), para que coincidan las referencias de las notas «En la PAU».
+  datos (opcional): LaTeX sin delimitadores; sale alineado a la derecha al final del enunciado, como \datos.
+  Varios datos largos: sepáralos con "|" (cada uno va en su fórmula y la línea puede partirse entre ellos).
+*/ -}}
+{{- $partes := split .Inner "<!-- solucion -->" -}}
+<div class="pau-ej">
+  <aside class="margen margen-ref"><span class="pau-ref">{{ .Get "ref" }}</span>{{ with .Get "apartado" }}<span class="pau-apartado">{{ . }}</span>{{ end }}</aside>
+  <div class="pau-enunciado"><span class="pau-n">P{{ .Get "n" }}</span>
+  {{ trim (index $partes 0) "\n\r " | $.Page.RenderString }}
+  {{- with .Get "datos" }}<p class="pau-datos">{{ range $i, $d := split . "|" }}{{ if $i }}; {{ end }}<span class="nw">\({{ trim $d " " | safeHTML }}\)</span>{{ end }}</p>{{ end }}
+  </div>
+  {{- if gt (len $partes) 1 }}
+  <details class="pau-solucion">
+    <summary><span class="b-etiqueta b-etiqueta-naranja">{{ i18n "fractalis.bach_solucion" }}</span></summary>
+    <div>{{ trim (index $partes 1) "\n\r " | $.Page.RenderString }}</div>
+  </details>
+  {{- end }}
+</div>

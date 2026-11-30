@@ -49,8 +49,8 @@ def tipo_de_pagina(f: Path):
         return "proyecto"
     if "apuntes" in partes[:-1] and len(partes) >= 4:
         return "tema"
-    if "actividades" in partes[:-1] and len(partes) >= 4:
-        return "actividad"
+    if ("actividades" in partes[:-1] or "entregables" in partes[:-1]) and len(partes) >= 4:
+        return "actividad"   # los entregables de 2º Bach son actividades: llevan tema y clase
     return None
 
 
@@ -77,7 +77,7 @@ def revisar(vocab: dict) -> tuple[list[str], dict]:
                     avisos.append(f"{rel}: «{t}: {v}» no está en data/vocabulario.yaml")
         if not como_lista(fm.get("materia")):
             avisos.append(f"{rel}: falta «materia»")
-        if tipo in ("tema", "actividad") and not fm.get("tema"):
+        if tipo in ("tema", "actividad") and fm.get("tema") is None:  # tema 0 (Física de 2º Bach) también vale
             avisos.append(f"{rel}: falta «tema»")
         if tipo in ("actividad", "proyecto"):
             clase = fm.get("clase")

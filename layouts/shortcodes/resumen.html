@@ -1,0 +1,11 @@
+{{- /*
+  Resumen del tema del estilo de 2º Bach: dos columnas que, en pantallas anchas, ocupan también la columna del margen
+  (como \anchocompleto en el libro). En el móvil, una sola columna.
+  Uso:  {{< resumen >}} columna 1 (Markdown) <!-- columna --> columna 2 {{< /resumen >}}
+  Los titulillos de cada grupo se escriben como párrafo en negrita: **Fuerzas**
+*/ -}}
+<div class="resumen-bach">
+{{- range split .Inner "<!-- columna -->" }}
+  <div class="resumen-col">{{ trim . "\n\r " | $.Page.RenderString }}</div>
+{{- end }}
+</div>

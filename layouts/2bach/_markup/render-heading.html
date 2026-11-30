@@ -1,0 +1,26 @@
+{{- /*
+  FRACTALIS: render hook de los títulos en 2º de Bachillerato. Es el de Blowfish v2.105.0 con dos añadidos,
+  solo en las páginas con  estilo: "bach":
+  · «## 0.1 Título» separa el número (span.sec-num, que se cuelga en el margen) del título (clase  seccion).
+  · Las clases de Markdown ({.pau}) pasan al <h2>.
+  Al actualizar Blowfish, comparar con su layouts/_default/_markup/render-heading.html.
+*/ -}}
+{{ $anchor := anchorize .Anchor }}
+{{- $texto := .Text -}}
+{{- $clase := "relative group" -}}
+{{- if eq .Page.Params.estilo "bach" -}}
+  {{- with .Attributes.class }}{{ $clase = printf "%s %s" $clase . }}{{ end -}}
+  {{- if eq .Level 2 }}{{ with findRESubmatch `^(\d+\.\d+)\s+(.+)$` .Text 1 -}}
+    {{- $texto = printf `<span class="sec-num">%s</span><span class="sec-titulo">%s</span>` (index (index . 0) 1) (index (index . 0) 2) -}}
+    {{- $clase = printf "%s seccion" $clase -}}
+  {{- end }}{{ end -}}
+{{- end }}
+<h{{ .Level }} class="{{ $clase }}">{{ $texto | safeHTML }}
+    <div id="{{ $anchor }}" class="anchor"></div>
+    {{ if .Page.Params.showHeadingAnchors | default (.Page.Site.Params.article.showHeadingAnchors | default true) }}
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#{{ $anchor }}" aria-label="{{ i18n "article.anchor_label" }}">#</a>
+    </span>
+    {{ end }}
+</h{{ .Level }}>

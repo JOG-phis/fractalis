@@ -1,7 +1,8 @@
 {{- /*
   Pie automático según el front matter (la llama layouts/_default/single.html después del contenido).
   · Actividad o proyecto: botones de descarga (pdf y, si hay, soluciones), botón «Abrir» si hay  enlace:
-    (texto propio con  boton:), aviso de la guía del profesor si  guia_profesor: bajo-peticion,
+    (texto propio con  boton:), aviso de la guía del profesor si  guia_profesor: bajo-peticion
+    (o del generador de hojas y el solucionario si  generador: bajo-peticion, en los entregables de 2º Bach),
     enlace a los apuntes del tema, licencia y «¿Has visto una errata?» (al formulario de contacto).
   · Tema de apuntes: «Actividades de este tema», botón de descarga repetido y licencia.
   · Si la página lleva imagen_autor (y opcionalmente imagen_autor_url, imagen_fuente, imagen_url), el crédito de la foto de cabecera.
@@ -12,7 +13,7 @@
   {{- if or $p.Params.pdf $p.Params.enlace }}
   <div class="descargas">
     {{- with $p.Params.pdf }}
-    {{ partial "fractalis/boton-descarga.html" (dict "pagina" $p "src" . "texto" (i18n "fractalis.act_descarga")) }}
+    {{ partial "fractalis/boton-descarga.html" (dict "pagina" $p "src" . "texto" (i18n (printf "fractalis.act_descarga_%s" $p.Params.clase) | default (i18n "fractalis.act_descarga"))) }}
     {{- end }}
     {{- with $p.Params.soluciones }}
     {{ partial "fractalis/boton-descarga.html" (dict "pagina" $p "src" . "texto" (i18n "fractalis.act_soluciones") "estilo" "secundario") }}
@@ -29,6 +30,13 @@
     <p class="descarga"><a class="descarga-boton secundario" href="{{ .RelPermalink }}?motivo=guia&amp;recurso={{ $p.RelPermalink | urlquery }}">{{ partial "icon.html" "envelope" }} {{ i18n "fractalis.act_guia_boton" }}</a></p>
   </div>
   {{- end }}{{ end }}
+  {{- /* Entregables de 2º Bach: el generador de hojas personalizadas y el solucionario tampoco se publican. */ -}}
+  {{- if eq $p.Params.generador "bajo-peticion" }}{{ with $p.Site.GetPage "/contacto" }}
+  <div class="guia-peticion">
+    <p>{{ i18n "fractalis.act_generador_peticion" }}</p>
+    <p class="descarga"><a class="descarga-boton secundario" href="{{ .RelPermalink }}?motivo=guia&amp;recurso={{ $p.RelPermalink | urlquery }}">{{ partial "icon.html" "envelope" }} {{ i18n "fractalis.act_generador_boton" }}</a></p>
+  </div>
+  {{- end }}{{ end }}
   {{- with partial "fractalis/pagina-del-tema.html" $p }}
   <p><em>{{ i18n "fractalis.act_repasa" (dict "Url" .RelPermalink "Tema" $p.Params.tema) | safeHTML }}</em></p>
   {{- end }}
@@ -36,7 +44,7 @@
   {{- with $p.Site.GetPage "/contacto" }}
   <p class="errata"><a href="{{ .RelPermalink }}?motivo=errata&amp;recurso={{ $p.RelPermalink | urlquery }}">{{ i18n "fractalis.errata_enlace" }}</a></p>
   {{- end }}
-{{- else if and $p.Params.pdf $p.Params.tema -}}
+{{- else if and $p.Params.pdf (isset $p.Params "tema") -}}{{/* isset: tema 0 también vale */}}
   {{ partial "fractalis/actividades-tema.html" $p }}
   <hr>
   {{ partial "fractalis/boton-descarga.html" (dict "pagina" $p "src" $p.Params.pdf "texto" (i18n "fractalis.tema_descarga")) }}

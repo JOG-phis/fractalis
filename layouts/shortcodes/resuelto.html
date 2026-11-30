@@ -1,0 +1,21 @@
+{{- /*
+  Ejemplo resuelto del estilo de 2º Bach (entorno ejemplo del libro): filetes en salvia, número y título; la resolución, plegada.
+  Uso:
+    {{< resuelto "0.6" "El mismo problema, por dinámica y por energía" >}}
+    Enunciado en Markdown.
+    <!-- resolucion -->
+    Resolución en Markdown (fórmulas, listas…).
+    {{< /resuelto >}}
+  El número es el del PDF, para que coincidan las referencias. Sin la línea <!-- resolucion -->, todo se muestra abierto.
+*/ -}}
+{{- $partes := split .Inner "<!-- resolucion -->" -}}
+<div class="resuelto">
+  <p class="resuelto-cabecera"><span class="b-etiqueta b-etiqueta-salvia">{{ i18n "fractalis.bach_ejemplo" }} {{ .Get 0 }}</span> <span class="resuelto-titulo">{{ .Get 1 | $.Page.RenderString (dict "display" "inline") }}</span></p>
+  <div class="resuelto-enunciado">{{ trim (index $partes 0) "\n\r " | $.Page.RenderString }}</div>
+  {{- if gt (len $partes) 1 }}
+  <details class="resuelto-resolucion">
+    <summary><span class="b-etiqueta b-etiqueta-salvia">{{ i18n "fractalis.bach_resolucion" }}</span></summary>
+    <div>{{ trim (index $partes 1) "\n\r " | $.Page.RenderString }}</div>
+  </details>
+  {{- end }}
+</div>
