@@ -14,6 +14,7 @@ Scripts para preparar el contenido de la web. No forman parte de la web (Hugo ig
 | Script | Para qué | Escribe en |
 |---|---|---|
 | `tikz_a_svg.py` | Compila las figuras TikZ de unos apuntes `.tex` a SVG. Con `--reemplazos` y `--idioma en` hace la versión en inglés. | la carpeta que le indiques |
+| `tipografia_bach.py` | Retoques de las páginas de 2º Bach (Física y Química) después de escribirlas: espacio de no separación entre cifra y unidad («0,5 M», «250 mL») y la fórmula en línea junto a su signo de puntuación en `<span class="nw">`. Se puede pasar varias veces. | los `index.md` que le pases |
 | `miniatura_pdf.py` | Miniatura de una actividad: primera página del PDF sobre fondo gris. | `feature.png` junto al PDF |
 | `iconos_portada.py` | Iconos de los cursos en la portada (SVG). | `content/course-<curso>.svg` |
 | `imagen_seccion.py` | Imágenes de las tarjetas «Apuntes» y «Actividades» de un curso: un abanico con contenido real sobre el fractal del curso. | `content/<curso>/apuntes/feature.png` y `.../actividades/feature.png` |

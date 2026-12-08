@@ -52,13 +52,14 @@
     }
     var r = suma(); if (i < t.length) throw new Error('sobra ' + t[i] + ' en ' + s); return r;
   }
-  function formato(x) {
-    var s = String(parseFloat(x.toPrecision(12)));
+  function formato(x, cif) {
+    var s = cif ? x.toPrecision(+cif) : String(parseFloat(x.toPrecision(12)));
+    s = s.replace('-', '\u2212');
     return es ? s.replace('.', ',') : s;
   }
   function aplicar(v) {
     document.querySelectorAll('.dato[data-expr]').forEach(function (d) {
-      d.querySelector('.dato-v').textContent = v ? (d.dataset.signo || '') + formato(evaluar(d.dataset.expr, v)) : '';
+      d.querySelector('.dato-v').textContent = v ? (d.dataset.signo || '') + formato(evaluar(d.dataset.expr, v), d.dataset.cifras) : '';
     });
     document.querySelectorAll('.segun').forEach(function (g) {
       var n = v ? (g.dataset.expr ? evaluar(g.dataset.expr, v) : 0) : -1;

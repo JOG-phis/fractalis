@@ -71,13 +71,13 @@
         <ol>
         {{- $sinNumero := slice }}
         {{- range $secciones }}
-          {{- $m := findRESubmatch `^(\d+\.\d+)\s+(.+)$` (.Title | plainify) 1 }}
+          {{- $m := findRESubmatch `^(\d+\.\d+)\s+(.+)$` (.Title | plainify | htmlUnescape) 1 }}
           {{- if $m }}
           <li><a href="#{{ .ID }}"><span class="ap-indice-num">{{ index (index $m 0) 1 }}</span>{{ index (index $m 0) 2 }}</a></li>
           {{- else }}{{ $sinNumero = $sinNumero | append . }}{{ end }}
         {{- end }}
         {{- with $sinNumero }}
-          <li class="ap-indice-final"><span class="ap-indice-num"></span><span>{{ range $i, $s := . }}{{ if $i }} · {{ end }}<a href="#{{ $s.ID }}">{{ $s.Title | plainify }}</a>{{ end }}</span></li>
+          <li class="ap-indice-final"><span class="ap-indice-num"></span><span>{{ range $i, $s := . }}{{ if $i }} · {{ end }}<a href="#{{ $s.ID }}">{{ $s.Title | plainify | htmlUnescape }}</a>{{ end }}</span></li>
         {{- end }}
         </ol>
       </nav>

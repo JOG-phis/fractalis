@@ -55,6 +55,15 @@
   --b-fondo-fig: #FAF7EF;      /* las figuras se dibujan en tinta: en oscuro van sobre papel */
 }
 
+/* Química de 2º Bach (cascade  acento: "violeta"): el ocre pasa a violeta, el color del permanganato (Violeta #7A3B69 de quimica2bach.sty).
+   Todo lo que en Física es ocre (número del tema y de los apartados, fórmulas, ideas clave, guiones de las listas) sale en violeta. */
+.estilo-bach.acento-violeta { --b-ocre: #7A3B69; --b-ocre-texto: #7A3B69; }
+.dark .estilo-bach.acento-violeta { --b-ocre: #CB93BC; --b-ocre-texto: #CB93BC; }
+
+/* Las cabeceras de las tablas van en versalitas (text-transform: uppercase): las fórmulas que llevan no se transforman
+   (en Química, una cabecera «Fe₂O₃» salía «FE₂O₃»). */
+.estilo-bach .article-content th .katex { text-transform: none; letter-spacing: 0; }
+
 /* Playfair con cifras alineadas, como en el libro (PlyfrDisplay-LF): las elzevirianas bajan de la línea (el 3, el 5…) */
 .estilo-bach .ap-numero, .estilo-bach .sec-num, .estilo-bach .ap-pau-cifra { font-variant-numeric: lining-nums; font-feature-settings: "lnum" 1; }
 

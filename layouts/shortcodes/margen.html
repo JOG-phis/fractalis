@@ -11,5 +11,5 @@
 {{- if and (eq $tipo "pau") (not $titulo) }}{{ $titulo = i18n "fractalis.bach_en_la_pau" }}{{ end -}}
 {{- if and (eq $tipo "error") (not $titulo) }}{{ $titulo = i18n "fractalis.bach_error" }}{{ end -}}
 <aside class="margen margen-{{ $tipo }}">
-{{- with $titulo }}<span class="margen-titulo">{{ . }}</span>{{ end -}}
+{{- with $titulo }}<span class="margen-titulo">{{ . | $.Page.RenderString }}</span>{{ end -}}
 {{ trim .Inner "\n\r " | $.Page.RenderString }}</aside>

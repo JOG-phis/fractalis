@@ -3,14 +3,14 @@
   1. Dos llamadas a partials alrededor de {{ .Content }}  (fractalis/antes-del-contenido.html y fractalis/despues-del-contenido.html),
      que añaden la cabecera y el pie de los temas y de las actividades a partir de su front matter.
   2. Estilo propio de una zona (Física de 2º Bach, 29-11-2026): si la página tiene  estilo:  (lo pone el  cascade  de la sección),
-     <article> lleva la clase  estilo-<valor>; y si además tiene  apertura:  en el front matter, la cabecera (título, fecha…)
+     <article> lleva la clase  estilo-<valor> (y  acento-<valor>  si hay  acento:, p. ej. el violeta de Química de 2º Bach); y si además tiene  apertura:  en el front matter, la cabecera (título, fecha…)
      se sustituye por la página de apertura del tema (partial fractalis/apertura-bach.html).
   Al actualizar Blowfish: volver a copiar su single.html y repetir estos cambios (buscar «FRACTALIS» en este fichero).
 */ -}}
 {{ define "main" }}
   {{ .Scratch.Set "scope" "single" }}
   {{/* FRACTALIS: clase del estilo propio de la zona */}}
-  <article{{ with .Params.estilo }} class="estilo-{{ . }}"{{ end }}>
+  <article{{ with .Params.estilo }} class="estilo-{{ . }}{{ with $.Params.acento }} acento-{{ . }}{{ end }}"{{ end }}>
     {{/* Hero */}}
     {{ if .Params.showHero | default (site.Params.article.showHero | default false) }}
       {{ $heroStyle := .Params.heroStyle }}

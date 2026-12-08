@@ -648,3 +648,11 @@ section.prose.app-contenido { max-width: none; }
 .app-marco:fullscreen { border-radius: 0; display: flex; flex-direction: column; background: #fafafa; }
 .dark .app-marco:fullscreen { background: #27272a; }
 .app-marco:fullscreen iframe { flex: 1; height: auto !important; }
+
+/* Fórmula en línea junto a su signo de puntuación, sin partir (también fuera de 2º Bach) */
+.nw { white-space: nowrap; }
+
+/* Móvil: si una tabla no cabe, se desplaza de lado en vez de cortarse */
+@media (max-width: 720px) {
+  .prose table { display: block; max-width: 100%; overflow-x: auto; }
+}

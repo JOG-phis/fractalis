@@ -5,6 +5,7 @@
         {{< dato pre="\vec v =" libro="(1 + A)" expr="1+A" post="\cdot 10^5\,\vec\imath\ \mathrm{m/s}" >}}
   pre, libro, post: LaTeX (KaTeX) sin delimitadores. u: la unidad, en texto («kg», «m/s», «µC», «cm²», «Ω», «°», «%»).
   expr: la expresión para el navegador, con A, B, C, D, números, + - * / ( ), mod(x, n), floor(x) y pick(i, v0, v1…).
+  cifras="3": el valor se redondea a 3 cifras significativas, con los ceros finales (round-mode=figures de \dato[…]).
   signo="+" o "−": signo del valor en la hoja («q = +3 µC»); en el libro va dentro de libro="+(1 + A)".
   Sin libro, el dato solo se ve con las cifras escritas (dentro de {{< segun >}}, para «En tu caso, a = 3»).
   Todo va en un <span class="nw">: el dato y su unidad no se separan al final de una línea.
@@ -12,7 +13,7 @@
 {{- $u := .Get "u" | default "" -}}
 {{- $sep := " " -}}
 {{- if or (eq $u "") (eq $u "°") (and (eq $u "%") (eq .Page.Lang "en")) }}{{ $sep = "" }}{{ end -}}
-<span class="nw dato" data-expr="{{ .Get "expr" }}"{{ with .Get "signo" }} data-signo="{{ . }}"{{ end }}>
+<span class="nw dato" data-expr="{{ .Get "expr" }}"{{ with .Get "signo" }} data-signo="{{ . }}"{{ end }}{{ with .Get "cifras" }} data-cifras="{{ . }}"{{ end }}>
 {{- with .Get "pre" }}\({{ . | safeHTML }}\) {{ end -}}
 {{- with .Get "libro" }}<span class="dato-l">\({{ . | safeHTML }}\)</span>{{ end -}}
 <span class="dato-v"></span>
