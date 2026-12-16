@@ -1,0 +1,178 @@
+{
+ "tema": "Las reacciones químicas",
+ "filas": 18,
+ "cols": 17,
+ "palabras": [
+  {
+   "n": 4,
+   "dir": "H",
+   "f": 1,
+   "c": 6,
+   "p": "OXIGENO",
+   "t": "oxígeno",
+   "d": "Elemento de símbolo O. Es el gas con el que reacciona el combustible en una combustión."
+  },
+  {
+   "n": 8,
+   "dir": "H",
+   "f": 4,
+   "c": 4,
+   "p": "EXOTERMICA",
+   "t": "exotérmica",
+   "d": "Reacción que desprende energía."
+  },
+  {
+   "n": 9,
+   "dir": "H",
+   "f": 6,
+   "c": 0,
+   "p": "ENDOTERMICA",
+   "t": "endotérmica",
+   "d": "Reacción que absorbe energía."
+  },
+  {
+   "n": 14,
+   "dir": "H",
+   "f": 8,
+   "c": 11,
+   "p": "HIERRO",
+   "t": "hierro",
+   "d": "Elemento de símbolo Fe. Al oxidarse forma el óxido rojizo de las verjas."
+  },
+  {
+   "n": 15,
+   "dir": "H",
+   "f": 9,
+   "c": 0,
+   "p": "CATALIZADOR",
+   "t": "catalizador",
+   "d": "Sustancia que acelera una reacción sin gastarse en ella."
+  },
+  {
+   "n": 16,
+   "dir": "H",
+   "f": 11,
+   "c": 6,
+   "p": "CARBONO",
+   "t": "carbono",
+   "d": "Elemento de símbolo C. 12 g de él reaccionan con 32 g de oxígeno y forman 44 g de CO<sub>2</sub>."
+  },
+  {
+   "n": 17,
+   "dir": "H",
+   "f": 13,
+   "c": 1,
+   "p": "REACTIVOS",
+   "t": "reactivos",
+   "d": "Sustancias iniciales de una reacción química."
+  },
+  {
+   "n": 18,
+   "dir": "H",
+   "f": 15,
+   "c": 0,
+   "p": "DESCOMPOSICION",
+   "t": "descomposición",
+   "d": "Reacción en la que una sustancia se transforma en otras más sencillas."
+  },
+  {
+   "n": 19,
+   "dir": "H",
+   "f": 17,
+   "c": 5,
+   "p": "SUBINDICE",
+   "t": "subíndice",
+   "d": "Número de una fórmula que indica cuántos átomos de un elemento hay en ella."
+  },
+  {
+   "n": 1,
+   "dir": "V",
+   "f": 0,
+   "c": 6,
+   "p": "SODIO",
+   "t": "sodio",
+   "d": "Elemento de símbolo Na. Forma con el cloro el cristal de la sal común (NaCl)."
+  },
+  {
+   "n": 2,
+   "dir": "V",
+   "f": 0,
+   "c": 8,
+   "p": "SINTESIS",
+   "t": "síntesis",
+   "d": "Reacción en la que dos o más sustancias se combinan para formar otra más compleja."
+  },
+  {
+   "n": 3,
+   "dir": "V",
+   "f": 1,
+   "c": 0,
+   "p": "AZUFRE",
+   "t": "azufre",
+   "d": "Elemento de símbolo S. Algunos combustibles lo contienen y, al quemarlos, provocan la lluvia ácida."
+  },
+  {
+   "n": 5,
+   "dir": "V",
+   "f": 3,
+   "c": 2,
+   "p": "PRODUCTOS",
+   "t": "productos",
+   "d": "Sustancias nuevas que se forman en una reacción química."
+  },
+  {
+   "n": 6,
+   "dir": "V",
+   "f": 3,
+   "c": 4,
+   "p": "NEUTRALIZACION",
+   "t": "neutralización",
+   "d": "Reacción entre un ácido y una base en la que se forman una sal y agua."
+  },
+  {
+   "n": 7,
+   "dir": "V",
+   "f": 3,
+   "c": 13,
+   "p": "BASE",
+   "t": "base",
+   "d": "Sustancia de tacto jabonoso que reacciona con los ácidos, como la lejía."
+  },
+  {
+   "n": 10,
+   "dir": "V",
+   "f": 7,
+   "c": 12,
+   "p": "HIDROGENO",
+   "t": "hidrógeno",
+   "d": "Elemento de símbolo H. Al reaccionar con el oxígeno forma agua."
+  },
+  {
+   "n": 11,
+   "dir": "V",
+   "f": 7,
+   "c": 16,
+   "p": "MOL",
+   "t": "mol",
+   "d": "Unidad de cantidad de sustancia: 6,022 · 10<sup>23</sup> partículas."
+  },
+  {
+   "n": 12,
+   "dir": "V",
+   "f": 8,
+   "c": 0,
+   "p": "ACIDO",
+   "t": "ácido",
+   "d": "Sustancia de sabor agrio que reacciona con las bases, como el vinagre o el zumo de limón."
+  },
+  {
+   "n": 13,
+   "dir": "V",
+   "f": 8,
+   "c": 9,
+   "p": "COMBUSTION",
+   "t": "combustión",
+   "d": "Reacción de un combustible con el oxígeno que desprende luz y calor."
+  }
+ ]
+}

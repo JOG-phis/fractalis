@@ -1,0 +1,178 @@
+{
+ "tema": "El movimiento",
+ "filas": 17,
+ "cols": 17,
+ "palabras": [
+  {
+   "n": 2,
+   "dir": "H",
+   "f": 1,
+   "c": 4,
+   "p": "ESCALAR",
+   "t": "escalar",
+   "d": "<strong>«Magnitud …»</strong>: Magnitud que queda definida con un número y su unidad."
+  },
+  {
+   "n": 4,
+   "dir": "H",
+   "f": 3,
+   "c": 2,
+   "p": "RECORRIDO",
+   "t": "recorrido",
+   "d": "<strong>«Espacio …»</strong>: Longitud total del camino que sigue un cuerpo, medida sobre la trayectoria."
+  },
+  {
+   "n": 6,
+   "dir": "H",
+   "f": 5,
+   "c": 3,
+   "p": "DESPLAZAMIENTO",
+   "t": "desplazamiento",
+   "d": "Diferencia entre la posición final y la inicial: Δ<em>x</em> = <em>x</em> − <em>x</em><sub>0</sub>."
+  },
+  {
+   "n": 9,
+   "dir": "H",
+   "f": 7,
+   "c": 1,
+   "p": "VECTOR",
+   "t": "vector",
+   "d": "Flecha que representa una magnitud vectorial."
+  },
+  {
+   "n": 10,
+   "dir": "H",
+   "f": 9,
+   "c": 4,
+   "p": "ORIGEN",
+   "t": "origen",
+   "d": "Punto del sistema de referencia desde el que se miden las posiciones."
+  },
+  {
+   "n": 14,
+   "dir": "H",
+   "f": 11,
+   "c": 6,
+   "p": "TRAYECTORIA",
+   "t": "trayectoria",
+   "d": "Línea que dibuja un cuerpo al moverse."
+  },
+  {
+   "n": 15,
+   "dir": "H",
+   "f": 13,
+   "c": 0,
+   "p": "MRUA",
+   "t": "MRUA",
+   "d": "Movimiento rectilíneo uniformemente acelerado: trayectoria recta y aceleración constante."
+  },
+  {
+   "n": 16,
+   "dir": "H",
+   "f": 13,
+   "c": 5,
+   "p": "MOVIMIENTO",
+   "t": "movimiento",
+   "d": "Cambio de la posición de un cuerpo con el tiempo respecto a un sistema de referencia."
+  },
+  {
+   "n": 17,
+   "dir": "H",
+   "f": 15,
+   "c": 1,
+   "p": "POSICION",
+   "t": "posición",
+   "d": "Lugar en el que está un cuerpo respecto al origen del sistema de referencia."
+  },
+  {
+   "n": 18,
+   "dir": "H",
+   "f": 15,
+   "c": 11,
+   "p": "MAXIMA",
+   "t": "máxima",
+   "d": "<strong>«Altura …»</strong>: Punto más alto que alcanza un cuerpo lanzado hacia arriba; en él, la velocidad es cero."
+  },
+  {
+   "n": 1,
+   "dir": "V",
+   "f": 0,
+   "c": 2,
+   "p": "LIBRE",
+   "t": "libre",
+   "d": "<strong>«Caída …»</strong>: Movimiento de un cuerpo que cae solo por la acción de la gravedad; es un MRUA con <em>a</em> = −<em>g</em>."
+  },
+  {
+   "n": 2,
+   "dir": "V",
+   "f": 1,
+   "c": 4,
+   "p": "ENCUENTRO",
+   "t": "encuentro",
+   "d": "<strong>«Punto de …»</strong>: Posición en la que coinciden dos cuerpos en el mismo instante."
+  },
+  {
+   "n": 3,
+   "dir": "V",
+   "f": 2,
+   "c": 16,
+   "p": "REPOSO",
+   "t": "reposo",
+   "d": "Estado de un cuerpo cuya posición no cambia respecto a un sistema de referencia."
+  },
+  {
+   "n": 5,
+   "dir": "V",
+   "f": 3,
+   "c": 14,
+   "p": "SENTIDO",
+   "t": "sentido",
+   "d": "Hacia dónde apunta un vector; en una recta, se indica con el signo."
+  },
+  {
+   "n": 7,
+   "dir": "V",
+   "f": 5,
+   "c": 8,
+   "p": "ACELERACION",
+   "t": "aceleración",
+   "d": "Magnitud que indica cuánto cambia la velocidad en cada unidad de tiempo. Se mide en m/s<sup>2</sup>."
+  },
+  {
+   "n": 8,
+   "dir": "V",
+   "f": 5,
+   "c": 12,
+   "p": "INSTANTANEA",
+   "t": "instantánea",
+   "d": "<strong>«Velocidad …»</strong>: Velocidad de un cuerpo en un instante concreto; la que marca el velocímetro."
+  },
+  {
+   "n": 11,
+   "dir": "V",
+   "f": 9,
+   "c": 16,
+   "p": "GRAVEDAD",
+   "t": "gravedad",
+   "d": "<strong>«Aceleración de la …»</strong>: Aceleración con la que caen los cuerpos cerca de la superficie de la Tierra: <em>g</em> = 9,8 m/s<sup>2</sup>, hacia abajo."
+  },
+  {
+   "n": 12,
+   "dir": "V",
+   "f": 10,
+   "c": 2,
+   "p": "MODULO",
+   "t": "módulo",
+   "d": "Valor numérico de una magnitud vectorial; longitud del vector."
+  },
+  {
+   "n": 13,
+   "dir": "V",
+   "f": 10,
+   "c": 10,
+   "p": "MEDIA",
+   "t": "media",
+   "d": "<strong>«Velocidad …»</strong>: Desplazamiento dividido entre el tiempo empleado."
+  }
+ ]
+}

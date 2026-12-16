@@ -1,0 +1,178 @@
+{
+ "tema": "Formulación inorgánica",
+ "filas": 18,
+ "cols": 16,
+ "palabras": [
+  {
+   "n": 5,
+   "dir": "H",
+   "f": 1,
+   "c": 10,
+   "p": "CARGA",
+   "t": "carga",
+   "d": "<strong>«Número de …»</strong>: Electrones que ha perdido o ganado un ion, con su signo: 2+, 1−…"
+  },
+  {
+   "n": 7,
+   "dir": "H",
+   "f": 3,
+   "c": 10,
+   "p": "BORANO",
+   "t": "borano",
+   "d": "Nombre del hidruro progenitor BH<sub>3</sub>."
+  },
+  {
+   "n": 10,
+   "dir": "H",
+   "f": 6,
+   "c": 0,
+   "p": "PEROXIDO",
+   "t": "peróxido",
+   "d": "Compuesto con el grupo peroxo O<sub>2</sub><sup>2−</sup>."
+  },
+  {
+   "n": 11,
+   "dir": "H",
+   "f": 6,
+   "c": 11,
+   "p": "ANION",
+   "t": "anión",
+   "d": "Ion con carga negativa."
+  },
+  {
+   "n": 13,
+   "dir": "H",
+   "f": 8,
+   "c": 3,
+   "p": "PROGENITOR",
+   "t": "progenitor",
+   "d": "<strong>«Hidruro …»</strong>: Hidruro de los grupos 13-15 con un nombre específico (metano, silano, fosfano…)."
+  },
+  {
+   "n": 14,
+   "dir": "H",
+   "f": 9,
+   "c": 0,
+   "p": "SAL",
+   "t": "sal",
+   "d": "<strong>«… binaria»</strong>: Combinación de un metal con un no metal, o de dos no metales."
+  },
+  {
+   "n": 15,
+   "dir": "H",
+   "f": 10,
+   "c": 3,
+   "p": "HIDRACIDO",
+   "t": "hidrácido",
+   "d": "Disolución acuosa de un hidruro de los grupos 16 o 17; se nombra como ácido …-hídrico."
+  },
+  {
+   "n": 17,
+   "dir": "H",
+   "f": 12,
+   "c": 1,
+   "p": "OXIDACION",
+   "t": "oxidación",
+   "d": "<strong>«Número de …»</strong>: Carga que tendría un átomo si todos sus enlaces fueran iónicos; representa la pérdida o ganancia de electrones."
+  },
+  {
+   "n": 18,
+   "dir": "H",
+   "f": 14,
+   "c": 3,
+   "p": "MULTIPLICADOR",
+   "t": "multiplicador",
+   "d": "<strong>«Prefijo …»</strong>: Prefijo que indica el número de átomos o grupos (di-, tri-, tetra-…)."
+  },
+  {
+   "n": 19,
+   "dir": "H",
+   "f": 16,
+   "c": 3,
+   "p": "TERNARIO",
+   "t": "ternario",
+   "d": "<strong>«Compuesto …»</strong>: Compuesto formado por tres elementos."
+  },
+  {
+   "n": 1,
+   "dir": "V",
+   "f": 0,
+   "c": 3,
+   "p": "HIDRURO",
+   "t": "hidruro",
+   "d": "Combinación binaria del hidrógeno con otro elemento."
+  },
+  {
+   "n": 2,
+   "dir": "V",
+   "f": 0,
+   "c": 5,
+   "p": "HIDROXIDO",
+   "t": "hidróxido",
+   "d": "Compuesto formado por un catión metálico y el anión OH<sup>−</sup>."
+  },
+  {
+   "n": 3,
+   "dir": "V",
+   "f": 0,
+   "c": 7,
+   "p": "ELECTRONEGATIVIDAD",
+   "t": "electronegatividad",
+   "d": "Tendencia de un átomo a atraer los electrones compartidos en un enlace químico."
+  },
+  {
+   "n": 4,
+   "dir": "V",
+   "f": 0,
+   "c": 13,
+   "p": "AGUA",
+   "t": "agua",
+   "d": "Nombre común del H<sub>2</sub>O, que no se nombra como ácido oxhídrico."
+  },
+  {
+   "n": 6,
+   "dir": "V",
+   "f": 1,
+   "c": 11,
+   "p": "AMONIACO",
+   "t": "amoniaco",
+   "d": "Nombre común admitido para el NH<sub>3</sub>."
+  },
+  {
+   "n": 8,
+   "dir": "V",
+   "f": 4,
+   "c": 9,
+   "p": "TRADICIONAL",
+   "t": "tradicional",
+   "d": "<strong>«Nomenclatura …»</strong>: En los hidrácidos: ácido + raíz del no metal + -hídrico."
+  },
+  {
+   "n": 9,
+   "dir": "V",
+   "f": 5,
+   "c": 14,
+   "p": "COMPOSICION",
+   "t": "composición",
+   "d": "<strong>«Nomenclatura de …»</strong>: Indica la proporción de los elementos con prefijos multiplicadores o con números de carga."
+  },
+  {
+   "n": 12,
+   "dir": "V",
+   "f": 8,
+   "c": 1,
+   "p": "CATION",
+   "t": "catión",
+   "d": "Ion con carga positiva."
+  },
+  {
+   "n": 16,
+   "dir": "V",
+   "f": 11,
+   "c": 12,
+   "p": "BINARIO",
+   "t": "binario",
+   "d": "<strong>«Compuesto …»</strong>: Compuesto formado por dos elementos."
+  }
+ ]
+}

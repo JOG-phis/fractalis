@@ -1,0 +1,234 @@
+{
+ "tema": "Formulación inorgánica",
+ "filas": [
+  "LOSNNRBUCQESVQACVG",
+  "REHRGAEOPAOMMCCANR",
+  "ASDITHIDRURODNENPR",
+  "VODTDIIAOANGÑPOMEQ",
+  "ZAOEMRAEGUNPARTURA",
+  "SOTRCOAEEUVOIIGLOI",
+  "LGEEUOECNBAPCANTXZ",
+  "PRVIRGMOIDACAOOIIL",
+  "ESGAMNÑPTDNKTEPPDS",
+  "EILEAKAEOAOSICFLOO",
+  "NOECEEBRRSOSOSAIXY",
+  "EOUDTRADICIONALCIT",
+  "NRABINARIOACRLDADT",
+  "ELECTRONEGATIVIDAD",
+  "RBSSOHIDROXIDOAOCZ",
+  "NNNDRONTERANIONRIC",
+  "DAIAOEUPAAMONIACOU",
+  "ÑSEIENDOBSDMOPIONI"
+ ],
+ "palabras": [
+  {
+   "p": "TRADICIONAL",
+   "t": "tradicional",
+   "d": "<strong>«Nomenclatura …»</strong>: En los hidrácidos: ácido + raíz del no metal + -hídrico.",
+   "pos": [
+    11,
+    4,
+    11,
+    14
+   ]
+  },
+  {
+   "p": "ELECTRONEGATIVIDAD",
+   "t": "electronegatividad",
+   "d": "Tendencia de un átomo a atraer los electrones compartidos en un enlace químico.",
+   "pos": [
+    13,
+    0,
+    13,
+    17
+   ]
+  },
+  {
+   "p": "BORANO",
+   "t": "borano",
+   "d": "Nombre del hidruro progenitor BH<sub>3</sub>.",
+   "pos": [
+    0,
+    6,
+    5,
+    11
+   ]
+  },
+  {
+   "p": "AGUA",
+   "t": "agua",
+   "d": "Nombre común del H<sub>2</sub>O, que no se nombra como ácido oxhídrico.",
+   "pos": [
+    3,
+    7,
+    6,
+    10
+   ]
+  },
+  {
+   "p": "BINARIO",
+   "t": "binario",
+   "d": "<strong>«Compuesto …»</strong>: Compuesto formado por dos elementos.",
+   "pos": [
+    12,
+    3,
+    12,
+    9
+   ]
+  },
+  {
+   "p": "PERÓXIDO",
+   "t": "peróxido",
+   "d": "Compuesto con el grupo peroxo O<sub>2</sub><sup>2−</sup>.",
+   "pos": [
+    2,
+    16,
+    9,
+    16
+   ]
+  },
+  {
+   "p": "AMONIACO",
+   "t": "amoniaco",
+   "d": "Nombre común admitido para el NH<sub>3</sub>.",
+   "pos": [
+    16,
+    9,
+    16,
+    16
+   ]
+  },
+  {
+   "p": "HIDRÁCIDO",
+   "t": "hidrácido",
+   "d": "Disolución acuosa de un hidruro de los grupos 16 o 17; se nombra como ácido …-hídrico.",
+   "pos": [
+    1,
+    2,
+    9,
+    10
+   ]
+  },
+  {
+   "p": "ANIÓN",
+   "t": "anión",
+   "d": "Ion con carga negativa.",
+   "pos": [
+    15,
+    10,
+    15,
+    14
+   ]
+  },
+  {
+   "p": "PROGENITOR",
+   "t": "progenitor",
+   "d": "<strong>«Hidruro …»</strong>: Hidruro de los grupos 13-15 con un nombre específico (metano, silano, fosfano…).",
+   "pos": [
+    1,
+    8,
+    10,
+    8
+   ]
+  },
+  {
+   "p": "HIDRURO",
+   "t": "hidruro",
+   "d": "Combinación binaria del hidrógeno con otro elemento.",
+   "pos": [
+    2,
+    5,
+    2,
+    11
+   ]
+  },
+  {
+   "p": "MULTIPLICADOR",
+   "t": "multiplicador",
+   "d": "<strong>«Prefijo …»</strong>: Prefijo que indica el número de átomos o grupos (di-, tri-, tetra-…).",
+   "pos": [
+    3,
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "p": "TERNARIO",
+   "t": "ternario",
+   "d": "<strong>«Compuesto …»</strong>: Compuesto formado por tres elementos.",
+   "pos": [
+    5,
+    2,
+    12,
+    9
+   ]
+  },
+  {
+   "p": "OXIDACIÓN",
+   "t": "oxidación",
+   "d": "<strong>«Número de …»</strong>: Carga que tendría un átomo si todos sus enlaces fueran iónicos; representa la pérdida o ganancia de electrones.",
+   "pos": [
+    9,
+    16,
+    17,
+    16
+   ]
+  },
+  {
+   "p": "SAL",
+   "t": "sal",
+   "d": "<strong>«… binaria»</strong>: Combinación de un metal con un no metal, o de dos no metales.",
+   "pos": [
+    10,
+    13,
+    12,
+    13
+   ]
+  },
+  {
+   "p": "CATIÓN",
+   "t": "catión",
+   "d": "Ion con carga positiva.",
+   "pos": [
+    6,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "p": "CARGA",
+   "t": "carga",
+   "d": "<strong>«Número de …»</strong>: Electrones que ha perdido o ganado un ion, con su signo: 2+, 1−…",
+   "pos": [
+    0,
+    8,
+    4,
+    12
+   ]
+  },
+  {
+   "p": "HIDRÓXIDO",
+   "t": "hidróxido",
+   "d": "Compuesto formado por un catión metálico y el anión OH<sup>−</sup>.",
+   "pos": [
+    14,
+    5,
+    14,
+    13
+   ]
+  },
+  {
+   "p": "COMPOSICIÓN",
+   "t": "composición",
+   "d": "<strong>«Nomenclatura de …»</strong>: Indica la proporción de los elementos con prefijos multiplicadores o con números de carga.",
+   "pos": [
+    5,
+    4,
+    15,
+    14
+   ]
+  }
+ ]
+}

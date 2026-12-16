@@ -1,0 +1,230 @@
+{
+ "tema": "Las fuerzas",
+ "filas": [
+  "VNFNORMALATATS",
+  "EVEUNEHOOKENDO",
+  "EEEWEUKOOUARIH",
+  "QLOCTREGDEEENR",
+  "SMAPTOZRIEDSAE",
+  "TENSIONAAQCUMA",
+  "ETAITBRVGUOLOC",
+  "INERCIAERIOTMC",
+  "NDDMLMCDALSAEI",
+  "PRALARGAMIENTO",
+  "GEAMISADABLTRN",
+  "QISAPMALPROEOS",
+  "LLKOROZAMIENTO",
+  "LIPLASTICOAANK"
+ ],
+ "palabras": [
+  {
+   "p": "REACCIÓN",
+   "t": "reacción",
+   "d": "<strong>«Acción y …»</strong>: Pareja de fuerzas iguales y de sentido contrario que se hacen dos cuerpos que interaccionan; actúan sobre cuerpos distintos.",
+   "pos": [
+    3,
+    13,
+    10,
+    13
+   ]
+  },
+  {
+   "p": "EQUILIBRIO",
+   "t": "equilibrio",
+   "d": "Situación de un cuerpo sobre el que la fuerza resultante es cero.",
+   "pos": [
+    4,
+    9,
+    13,
+    9
+   ]
+  },
+  {
+   "p": "PLÁSTICO",
+   "t": "plástico",
+   "d": "<strong>«Material …»</strong>: Material que se queda deformado cuando deja de actuar la fuerza.",
+   "pos": [
+    13,
+    2,
+    13,
+    9
+   ]
+  },
+  {
+   "p": "HOOKE",
+   "t": "hooke",
+   "d": "<strong>«Ley de …»</strong>: El alargamiento de un muelle es proporcional a la fuerza que lo deforma: <em>F</em> = <em>k</em> · Δ<em>x</em>.",
+   "pos": [
+    1,
+    6,
+    1,
+    10
+   ]
+  },
+  {
+   "p": "PESO",
+   "t": "peso",
+   "d": "Fuerza con la que un astro atrae a un cuerpo: <em>P</em> = <em>m</em> · <em>g</em>.",
+   "pos": [
+    9,
+    0,
+    12,
+    3
+   ]
+  },
+  {
+   "p": "NEWTON",
+   "t": "newton",
+   "d": "Unidad de fuerza del SI: la fuerza que hace que 1 kg acelere 1 m/s<sup>2</sup>.",
+   "pos": [
+    0,
+    1,
+    5,
+    6
+   ]
+  },
+  {
+   "p": "RESULTANTE",
+   "t": "resultante",
+   "d": "<strong>«Fuerza …»</strong>: Fuerza única que produce el mismo efecto que todas las que actúan sobre un cuerpo.",
+   "pos": [
+    2,
+    11,
+    11,
+    11
+   ]
+  },
+  {
+   "p": "FUERZA",
+   "t": "fuerza",
+   "d": "Acción capaz de deformar un cuerpo o de cambiar su estado de movimiento.",
+   "pos": [
+    0,
+    2,
+    5,
+    7
+   ]
+  },
+  {
+   "p": "ALARGAMIENTO",
+   "t": "alargamiento",
+   "d": "Lo que se estira un muelle: la longitud final menos la inicial (Δ<em>x</em> = <em>L</em> − <em>L</em><sub>0</sub>).",
+   "pos": [
+    9,
+    2,
+    9,
+    13
+   ]
+  },
+  {
+   "p": "TENSIÓN",
+   "t": "tensión",
+   "d": "Fuerza con la que tira una cuerda, un cable o un hilo tenso.",
+   "pos": [
+    5,
+    0,
+    5,
+    6
+   ]
+  },
+  {
+   "p": "MASA",
+   "t": "masa",
+   "d": "Cantidad de materia de un cuerpo; se mide en kg y es igual en cualquier lugar.",
+   "pos": [
+    8,
+    3,
+    11,
+    6
+   ]
+  },
+  {
+   "p": "DIAGRAMA",
+   "t": "diagrama",
+   "d": "<strong>«… de fuerzas»</strong>: Dibujo de un cuerpo con todas las fuerzas que actúan sobre él.",
+   "pos": [
+    3,
+    8,
+    10,
+    8
+   ]
+  },
+  {
+   "p": "ROZAMIENTO",
+   "t": "rozamiento",
+   "d": "Fuerza de contacto que se opone al movimiento de un cuerpo sobre otro.",
+   "pos": [
+    12,
+    4,
+    12,
+    13
+   ]
+  },
+  {
+   "p": "ELÁSTICA",
+   "t": "elástica",
+   "d": "<strong>«Constante …»</strong>: Número (<em>k</em>) que indica lo duro que es un muelle; se mide en N/m.",
+   "pos": [
+    2,
+    0,
+    9,
+    7
+   ]
+  },
+  {
+   "p": "NORMAL",
+   "t": "normal",
+   "d": "<strong>«Fuerza …»</strong>: Fuerza que hace una superficie sobre un cuerpo apoyado; es perpendicular a la superficie.",
+   "pos": [
+    0,
+    3,
+    0,
+    8
+   ]
+  },
+  {
+   "p": "DINAMÓMETRO",
+   "t": "dinamómetro",
+   "d": "Aparato que sirve para medir fuerzas.",
+   "pos": [
+    1,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "p": "GRAVEDAD",
+   "t": "gravedad",
+   "d": "<strong>«Aceleración de la …»</strong>: Aceleración con la que caen los cuerpos por la atracción de un astro; en la Tierra, <em>g</em> = 9,8 m/s<sup>2</sup>.",
+   "pos": [
+    3,
+    7,
+    10,
+    7
+   ]
+  },
+  {
+   "p": "INERCIA",
+   "t": "inercia",
+   "d": "Tendencia de los cuerpos a seguir en reposo o con MRU; es mayor cuanta más masa tienen.",
+   "pos": [
+    7,
+    0,
+    7,
+    6
+   ]
+  },
+  {
+   "p": "VECTOR",
+   "t": "vector",
+   "d": "Flecha que representa una magnitud vectorial, como la fuerza.",
+   "pos": [
+    1,
+    1,
+    6,
+    6
+   ]
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "tema": "El átomo y la energía nuclear",
+ "filas": 17,
+ "cols": 17,
+ "palabras": [
+  {
+   "n": 1,
+   "dir": "H",
+   "f": 0,
+   "c": 3,
+   "p": "ELECTRON",
+   "t": "electrón",
+   "d": "Partícula de la corteza con carga negativa (−1) y masa muy pequeña."
+  },
+  {
+   "n": 5,
+   "dir": "H",
+   "f": 2,
+   "c": 4,
+   "p": "ABUNDANCIA",
+   "t": "abundancia",
+   "d": "<strong>«… relativa»</strong>: Porcentaje de átomos de un elemento que corresponden a un isótopo determinado."
+  },
+  {
+   "n": 6,
+   "dir": "H",
+   "f": 4,
+   "c": 0,
+   "p": "FISION",
+   "t": "fisión",
+   "d": "<strong>«… nuclear»</strong>: Ruptura de un núcleo pesado en dos núcleos más pequeños, con liberación de energía y neutrones."
+  },
+  {
+   "n": 7,
+   "dir": "H",
+   "f": 5,
+   "c": 6,
+   "p": "BECQUERELIO",
+   "t": "becquerelio",
+   "d": "Unidad de radiactividad: una desintegración por segundo."
+  },
+  {
+   "n": 9,
+   "dir": "H",
+   "f": 7,
+   "c": 4,
+   "p": "CONFIGURACION",
+   "t": "configuración",
+   "d": "<strong>«… electrónica»</strong>: Reparto de los electrones de un átomo en niveles y subniveles de energía."
+  },
+  {
+   "n": 10,
+   "dir": "H",
+   "f": 9,
+   "c": 5,
+   "p": "RADIACION",
+   "t": "radiación",
+   "d": "Emisión, propagación y transferencia de energía mediante ondas o partículas."
+  },
+  {
+   "n": 14,
+   "dir": "H",
+   "f": 11,
+   "c": 3,
+   "p": "ORBITAL",
+   "t": "orbital",
+   "d": "Región del espacio donde es más probable encontrar un electrón."
+  },
+  {
+   "n": 15,
+   "dir": "H",
+   "f": 13,
+   "c": 1,
+   "p": "CATION",
+   "t": "catión",
+   "d": "Ion con carga positiva; se forma cuando un átomo pierde electrones."
+  },
+  {
+   "n": 16,
+   "dir": "H",
+   "f": 14,
+   "c": 11,
+   "p": "PROTON",
+   "t": "protón",
+   "d": "Partícula del núcleo con carga positiva (+1) y masa de 1 u."
+  },
+  {
+   "n": 17,
+   "dir": "H",
+   "f": 16,
+   "c": 2,
+   "p": "CADENA",
+   "t": "cadena",
+   "d": "<strong>«Reacción en …»</strong>: Sucesión de fisiones provocadas por los neutrones que liberan las fisiones anteriores."
+  },
+  {
+   "n": 2,
+   "dir": "V",
+   "f": 0,
+   "c": 8,
+   "p": "RADIACTIVIDAD",
+   "t": "radiactividad",
+   "d": "Transformación de un núcleo inestable en otro, con emisión de radiación ionizante."
+  },
+  {
+   "n": 3,
+   "dir": "V",
+   "f": 0,
+   "c": 16,
+   "p": "NUCLEO",
+   "t": "núcleo",
+   "d": "Zona central del átomo, muy pequeña, donde están los protones y los neutrones."
+  },
+  {
+   "n": 4,
+   "dir": "V",
+   "f": 2,
+   "c": 2,
+   "p": "MASICO",
+   "t": "másico",
+   "d": "<strong>«Número … (<em>A</em>)»</strong>: Número de protones más neutrones del núcleo."
+  },
+  {
+   "n": 5,
+   "dir": "V",
+   "f": 2,
+   "c": 4,
+   "p": "ATOMICO",
+   "t": "atómico",
+   "d": "<strong>«Número … (<em>Z</em>)»</strong>: Número de protones del núcleo; identifica al elemento."
+  },
+  {
+   "n": 6,
+   "dir": "V",
+   "f": 4,
+   "c": 0,
+   "p": "FUSION",
+   "t": "fusión",
+   "d": "<strong>«… nuclear»</strong>: Unión de dos núcleos ligeros para formar uno más pesado, con liberación de energía."
+  },
+  {
+   "n": 8,
+   "dir": "V",
+   "f": 5,
+   "c": 15,
+   "p": "ISOTOPOS",
+   "t": "isótopos",
+   "d": "Átomos de un mismo elemento con distinto número de neutrones."
+  },
+  {
+   "n": 11,
+   "dir": "V",
+   "f": 9,
+   "c": 6,
+   "p": "ANION",
+   "t": "anión",
+   "d": "Ion con carga negativa; se forma cuando un átomo gana electrones."
+  },
+  {
+   "n": 12,
+   "dir": "V",
+   "f": 9,
+   "c": 13,
+   "p": "NEUTRON",
+   "t": "neutrón",
+   "d": "Partícula del núcleo sin carga eléctrica y con masa de 1 u."
+  },
+  {
+   "n": 13,
+   "dir": "V",
+   "f": 10,
+   "c": 3,
+   "p": "CORTEZA",
+   "t": "corteza",
+   "d": "Zona del átomo, alrededor del núcleo, donde se mueven los electrones."
+  }
+ ]
+}

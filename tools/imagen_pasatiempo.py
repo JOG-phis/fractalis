@@ -7,8 +7,8 @@
   bingo-…            tamiz de Apolonio: los círculos son las bolas
 
 El tipo y el tema salen del nombre de la carpeta, y el color, del curso (data/cursos.json). En la sopa de letras y el
-crucigrama se ve además el dibujo del tema (lupa, gota, matraz…), y el fractal de la sopa se forma con palabras del tema.
-Los dibujos y las palabras están en dibujos_tema.py.
+crucigrama se ve además el dibujo del tema (lupa, gota, matraz…): entre las letras en la sopa y al lado de la cruz en el
+crucigrama. El fractal de la sopa se forma con palabras del tema. Los dibujos y las palabras están en dibujos_tema.py.
 
 Uso (desde la carpeta del sitio):
     python tools/imagen_pasatiempo.py content/2eso/actividades/sopa-letras-ciencia-medida
@@ -169,23 +169,30 @@ def vicsek(x, y, n):
 
 
 def crucigrama(L, col, tema):
-    c, n, letras, dibujo, oro, col = 62, 27, {}, silueta(tema, W, H, S), acento(col), rgb(col)
-    if dibujo:
-        L.tinta(dibujo, oro, 105)
+    """La cruz con las palabras y, si el tema tiene dibujo, el dibujo a su lado: así no se tapan."""
+    n, letras, dibujo, oro, col = 27, {}, silueta(tema, W, H, S), acento(col), rgb(col)
+    c, cx = (54, 322) if dibujo else (62, W / 2)
     for p, x, y, d in [('VELOCIDAD', 0, 4, 'H'), ('MOLECULAS', 4, 0, 'V'), ('RED', 1, 3, 'V'), ('GAS', 7, 3, 'V'), ('ION', 3, 1, 'H'), ('SAL', 3, 7, 'H')]:
         poner(letras, p, 9 + x, 9 + y, d)
+    if dibujo:
+        x0, y0, x1, y1 = (v / S for v in dibujo.getbbox())
+        k = min(490 / (x1 - x0), 560 / (y1 - y0))      # cabe en 490 × 560, centrado en (872, CY)
+        recorte = dibujo.crop(dibujo.getbbox()).resize((round((x1 - x0) * k * S), round((y1 - y0) * k * S)), Image.LANCZOS)
+        mascara = Image.new('L', dibujo.size, 0)
+        mascara.paste(recorte, (872 * S - recorte.width // 2, CY * S - recorte.height // 2))
+        L.tinta(mascara, oro, 240)
 
     def casillas(q):
         for y in range(n):
             for x in range(n):
-                X, Y = W / 2 + (x - n / 2) * c, CY + (y - n / 2) * c
-                if not vicsek(x, y, 3) or X > W or Y > H or X < -c or Y < -c:
+                X, Y = cx + (x - n / 2) * c, CY + (y - n / 2) * c
+                if not vicsek(x, y, 3) or X > W or Y > H or X < -c or Y < -c or (dibujo and X > cx + 4.6 * c):
                     continue
                 if (x, y) in letras:
-                    L.caja(q, X + 1, Y + 1, c - 2, c - 2, 8, BLANCO + (255,), col + (255,), 3)
-                    L.may(q, X + c / 2, Y + c / 2, letras[x, y], 37, TINTA + (255,))
+                    L.caja(q, X + 1, Y + 1, c - 2, c - 2, c * 0.13, BLANCO + (255,), col + (255,), 3)
+                    L.may(q, X + c / 2, Y + c / 2, letras[x, y], c * 0.6, TINTA + (255,))
                 else:
-                    L.caja(q, X + 2, Y + 2, c - 4, c - 4, 8, col + (30,), col + (140,), 2)
+                    L.caja(q, X + 2, Y + 2, c - 4, c - 4, c * 0.13, col + (26,), col + (120,), 2)
     L.forma(casillas)
 
 

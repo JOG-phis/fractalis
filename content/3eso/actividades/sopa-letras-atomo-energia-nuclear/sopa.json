@@ -1,0 +1,230 @@
+{
+ "tema": "El átomo y la energía nuclear",
+ "filas": [
+  "ERADIACTIVIDAD",
+  "BOISOTOPOSZATI",
+  "NEUTRONDRANION",
+  "UTCUNSFABUEEMN",
+  "CÑRQADINIILMIG",
+  "LDAAUBGOTXELCE",
+  "EVCIDEUYAECEOE",
+  "OFPCDIRNLCTODC",
+  "EIIRAUAEDNREEO",
+  "NMLSOTCCLAOOFR",
+  "NJTRITIEIINOCT",
+  "MASICOOOROOCGE",
+  "PFUSIONNNSNOIZ",
+  "SEICSUOSCADENA"
+ ],
+ "palabras": [
+  {
+   "p": "BECQUERELIO",
+   "t": "becquerelio",
+   "d": "Unidad de radiactividad: una desintegración por segundo.",
+   "pos": [
+    1,
+    0,
+    11,
+    10
+   ]
+  },
+  {
+   "p": "CORTEZA",
+   "t": "corteza",
+   "d": "Zona del átomo, alrededor del núcleo, donde se mueven los electrones.",
+   "pos": [
+    7,
+    13,
+    13,
+    13
+   ]
+  },
+  {
+   "p": "CADENA",
+   "t": "cadena",
+   "d": "<strong>«Reacción en …»</strong>: Sucesión de fisiones provocadas por los neutrones que liberan las fisiones anteriores.",
+   "pos": [
+    13,
+    8,
+    13,
+    13
+   ]
+  },
+  {
+   "p": "MÁSICO",
+   "t": "másico",
+   "d": "<strong>«Número … (<em>A</em>)»</strong>: Número de protones más neutrones del núcleo.",
+   "pos": [
+    11,
+    0,
+    11,
+    5
+   ]
+  },
+  {
+   "p": "ORBITAL",
+   "t": "orbital",
+   "d": "Región del espacio donde es más probable encontrar un electrón.",
+   "pos": [
+    1,
+    8,
+    7,
+    8
+   ]
+  },
+  {
+   "p": "NÚCLEO",
+   "t": "núcleo",
+   "d": "Zona central del átomo, muy pequeña, donde están los protones y los neutrones.",
+   "pos": [
+    2,
+    0,
+    7,
+    0
+   ]
+  },
+  {
+   "p": "ATÓMICO",
+   "t": "atómico",
+   "d": "<strong>«Número … (<em>Z</em>)»</strong>: Número de protones del núcleo; identifica al elemento.",
+   "pos": [
+    0,
+    12,
+    6,
+    12
+   ]
+  },
+  {
+   "p": "ELECTRÓN",
+   "t": "electrón",
+   "d": "Partícula de la corteza con carga negativa (−1) y masa muy pequeña.",
+   "pos": [
+    3,
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "p": "ANIÓN",
+   "t": "anión",
+   "d": "Ion con carga negativa; se forma cuando un átomo gana electrones.",
+   "pos": [
+    2,
+    9,
+    2,
+    13
+   ]
+  },
+  {
+   "p": "RADIACIÓN",
+   "t": "radiación",
+   "d": "Emisión, propagación y transferencia de energía mediante ondas o partículas.",
+   "pos": [
+    4,
+    2,
+    12,
+    10
+   ]
+  },
+  {
+   "p": "NEUTRÓN",
+   "t": "neutrón",
+   "d": "Partícula del núcleo sin carga eléctrica y con masa de 1 u.",
+   "pos": [
+    2,
+    0,
+    2,
+    6
+   ]
+  },
+  {
+   "p": "FISIÓN",
+   "t": "fisión",
+   "d": "<strong>«… nuclear»</strong>: Ruptura de un núcleo pesado en dos núcleos más pequeños, con liberación de energía y neutrones.",
+   "pos": [
+    7,
+    1,
+    12,
+    6
+   ]
+  },
+  {
+   "p": "PROTÓN",
+   "t": "protón",
+   "d": "Partícula del núcleo con carga positiva (+1) y masa de 1 u.",
+   "pos": [
+    7,
+    2,
+    12,
+    7
+   ]
+  },
+  {
+   "p": "CONFIGURACIÓN",
+   "t": "configuración",
+   "d": "<strong>«… electrónica»</strong>: Reparto de los electrones de un átomo en niveles y subniveles de energía.",
+   "pos": [
+    0,
+    6,
+    12,
+    6
+   ]
+  },
+  {
+   "p": "FUSIÓN",
+   "t": "fusión",
+   "d": "<strong>«… nuclear»</strong>: Unión de dos núcleos ligeros para formar uno más pesado, con liberación de energía.",
+   "pos": [
+    12,
+    1,
+    12,
+    6
+   ]
+  },
+  {
+   "p": "CATIÓN",
+   "t": "catión",
+   "d": "Ion con carga positiva; se forma cuando un átomo pierde electrones.",
+   "pos": [
+    7,
+    3,
+    12,
+    8
+   ]
+  },
+  {
+   "p": "ABUNDANCIA",
+   "t": "abundancia",
+   "d": "<strong>«… relativa»</strong>: Porcentaje de átomos de un elemento que corresponden a un isótopo determinado.",
+   "pos": [
+    4,
+    4,
+    13,
+    13
+   ]
+  },
+  {
+   "p": "ISÓTOPOS",
+   "t": "isótopos",
+   "d": "Átomos de un mismo elemento con distinto número de neutrones.",
+   "pos": [
+    1,
+    2,
+    1,
+    9
+   ]
+  },
+  {
+   "p": "RADIACTIVIDAD",
+   "t": "radiactividad",
+   "d": "Transformación de un núcleo inestable en otro, con emisión de radiación ionizante.",
+   "pos": [
+    0,
+    1,
+    0,
+    13
+   ]
+  }
+ ]
+}

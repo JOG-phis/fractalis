@@ -1,0 +1,178 @@
+{
+ "tema": "Elementos y compuestos",
+ "filas": 17,
+ "cols": 17,
+ "palabras": [
+  {
+   "n": 1,
+   "dir": "H",
+   "f": 0,
+   "c": 0,
+   "p": "SIMPLE",
+   "t": "simple",
+   "d": "<strong>«Sustancia …»</strong>: Sustancia formada por átomos de un solo elemento."
+  },
+  {
+   "n": 4,
+   "dir": "H",
+   "f": 1,
+   "c": 8,
+   "p": "ALCALINOS",
+   "t": "alcalinos",
+   "d": "Elementos del grupo 1, salvo el hidrógeno: metales muy reactivos con 1 electrón de valencia."
+  },
+  {
+   "n": 6,
+   "dir": "H",
+   "f": 2,
+   "c": 2,
+   "p": "CRISTAL",
+   "t": "cristal",
+   "d": "Agrupación ordenada de una cantidad enorme de átomos o iones que forman una red que se repite."
+  },
+  {
+   "n": 8,
+   "dir": "H",
+   "f": 4,
+   "c": 5,
+   "p": "COVALENTE",
+   "t": "covalente",
+   "d": "<strong>«Enlace …»</strong>: Unión entre átomos que comparten pares de electrones; se da entre no metales."
+  },
+  {
+   "n": 9,
+   "dir": "H",
+   "f": 6,
+   "c": 5,
+   "p": "SUBINDICE",
+   "t": "subíndice",
+   "d": "Número pequeño de una fórmula que indica cuántos átomos hay del elemento que tiene delante."
+  },
+  {
+   "n": 10,
+   "dir": "H",
+   "f": 9,
+   "c": 1,
+   "p": "COMPUESTO",
+   "t": "compuesto",
+   "d": "Sustancia formada por átomos de dos o más elementos distintos, en una proporción fija."
+  },
+  {
+   "n": 14,
+   "dir": "H",
+   "f": 11,
+   "c": 6,
+   "p": "PERIODICA",
+   "t": "periódica",
+   "d": "<strong>«Tabla …»</strong>: Ordenación de los elementos por su número atómico en grupos y periodos."
+  },
+  {
+   "n": 15,
+   "dir": "H",
+   "f": 12,
+   "c": 0,
+   "p": "OCTETO",
+   "t": "octeto",
+   "d": "<strong>«Regla del …»</strong>: Tendencia de los átomos a ganar, perder o compartir electrones hasta tener 8 en su última capa."
+  },
+  {
+   "n": 17,
+   "dir": "H",
+   "f": 14,
+   "c": 5,
+   "p": "HALOGENOS",
+   "t": "halógenos",
+   "d": "Elementos del grupo 17: no metales con 7 electrones de valencia."
+  },
+  {
+   "n": 18,
+   "dir": "H",
+   "f": 16,
+   "c": 11,
+   "p": "IONICO",
+   "t": "iónico",
+   "d": "<strong>«Enlace …»</strong>: Atracción entre iones de carga opuesta que se forman cuando un metal cede electrones a un no metal."
+  },
+  {
+   "n": 2,
+   "dir": "V",
+   "f": 0,
+   "c": 3,
+   "p": "PERIODO",
+   "t": "periodo",
+   "d": "Cada una de las 7 filas de la tabla periódica."
+  },
+  {
+   "n": 3,
+   "dir": "V",
+   "f": 0,
+   "c": 11,
+   "p": "VALENCIA",
+   "t": "valencia",
+   "d": "<strong>«Electrones de …»</strong>: Electrones de la última capa de un átomo."
+  },
+  {
+   "n": 4,
+   "dir": "V",
+   "f": 1,
+   "c": 8,
+   "p": "ALCALINOTERREOS",
+   "t": "alcalinotérreos",
+   "d": "Elementos del grupo 2: metales con 2 electrones de valencia."
+  },
+  {
+   "n": 5,
+   "dir": "V",
+   "f": 1,
+   "c": 16,
+   "p": "SEMIMETAL",
+   "t": "semimetal",
+   "d": "Elemento con propiedades intermedias entre las de los metales y las de los no metales."
+  },
+  {
+   "n": 7,
+   "dir": "V",
+   "f": 3,
+   "c": 1,
+   "p": "METALICO",
+   "t": "metálico",
+   "d": "<strong>«Enlace …»</strong>: Unión entre los iones positivos de un metal y la nube de electrones que se mueven libres entre ellos."
+  },
+  {
+   "n": 11,
+   "dir": "V",
+   "f": 9,
+   "c": 3,
+   "p": "MOLECULA",
+   "t": "molécula",
+   "d": "Grupo formado por un número pequeño y fijo de átomos unidos."
+  },
+  {
+   "n": 12,
+   "dir": "V",
+   "f": 10,
+   "c": 10,
+   "p": "NOBLES",
+   "t": "nobles",
+   "d": "<strong>«Gases …»</strong>: Elementos del grupo 18; tienen la última capa completa y casi no reaccionan."
+  },
+  {
+   "n": 13,
+   "dir": "V",
+   "f": 10,
+   "c": 12,
+   "p": "SIMBOLO",
+   "t": "símbolo",
+   "d": "<strong>«… químico»</strong>: Una o dos letras que representan un elemento."
+  },
+  {
+   "n": 16,
+   "dir": "V",
+   "f": 12,
+   "c": 16,
+   "p": "GRUPO",
+   "t": "grupo",
+   "d": "Cada una de las 18 columnas de la tabla periódica."
+  }
+ ]
+}

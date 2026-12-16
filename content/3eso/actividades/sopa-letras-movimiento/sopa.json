@@ -1,0 +1,230 @@
+{
+ "tema": "El movimiento",
+ "filas": [
+  "EMEVDRECORRIDO",
+  "MEORIGENTMTNEZ",
+  "LRNMSORNSLESQE",
+  "AAUCESCALARTUU",
+  "LVCAUDLEVLTARM",
+  "OENENEIILEGNAO",
+  "RCDMLXNABDDTMV",
+  "DTRAYECTORIAOI",
+  "AOEXONRORLENDM",
+  "PRPIEMNANOIEUI",
+  "MSOMDMGUCEOALE",
+  "XDSAMSENTIDOON",
+  "JOOPPOSICIONZT",
+  "DESPLAZAMIENTO"
+ ],
+ "palabras": [
+  {
+   "p": "GRAVEDAD",
+   "t": "gravedad",
+   "d": "<strong>«Aceleración de la …»</strong>: Aceleración con la que caen los cuerpos cerca de la superficie de la Tierra: <em>g</em> = 9,8 m/s<sup>2</sup>, hacia abajo.",
+   "pos": [
+    1,
+    5,
+    8,
+    12
+   ]
+  },
+  {
+   "p": "MÓDULO",
+   "t": "módulo",
+   "d": "Valor numérico de una magnitud vectorial; longitud del vector.",
+   "pos": [
+    6,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "p": "MEDIA",
+   "t": "media",
+   "d": "<strong>«Velocidad …»</strong>: Desplazamiento dividido entre el tiempo empleado.",
+   "pos": [
+    2,
+    3,
+    6,
+    7
+   ]
+  },
+  {
+   "p": "INSTANTÁNEA",
+   "t": "instantánea",
+   "d": "<strong>«Velocidad …»</strong>: Velocidad de un cuerpo en un instante concreto; la que marca el velocímetro.",
+   "pos": [
+    0,
+    11,
+    10,
+    11
+   ]
+  },
+  {
+   "p": "REPOSO",
+   "t": "reposo",
+   "d": "Estado de un cuerpo cuya posición no cambia respecto a un sistema de referencia.",
+   "pos": [
+    7,
+    2,
+    12,
+    2
+   ]
+  },
+  {
+   "p": "POSICIÓN",
+   "t": "posición",
+   "d": "Lugar en el que está un cuerpo respecto al origen del sistema de referencia.",
+   "pos": [
+    12,
+    4,
+    12,
+    11
+   ]
+  },
+  {
+   "p": "ENCUENTRO",
+   "t": "encuentro",
+   "d": "<strong>«Punto de …»</strong>: Posición en la que coinciden dos cuerpos en el mismo instante.",
+   "pos": [
+    1,
+    1,
+    9,
+    9
+   ]
+  },
+  {
+   "p": "MOVIMIENTO",
+   "t": "movimiento",
+   "d": "Cambio de la posición de un cuerpo con el tiempo respecto a un sistema de referencia.",
+   "pos": [
+    4,
+    13,
+    13,
+    13
+   ]
+  },
+  {
+   "p": "ACELERACIÓN",
+   "t": "aceleración",
+   "d": "Magnitud que indica cuánto cambia la velocidad en cada unidad de tiempo. Se mide en m/s<sup>2</sup>.",
+   "pos": [
+    3,
+    1,
+    13,
+    11
+   ]
+  },
+  {
+   "p": "TRAYECTORIA",
+   "t": "trayectoria",
+   "d": "Línea que dibuja un cuerpo al moverse.",
+   "pos": [
+    7,
+    1,
+    7,
+    11
+   ]
+  },
+  {
+   "p": "ORIGEN",
+   "t": "origen",
+   "d": "Punto del sistema de referencia desde el que se miden las posiciones.",
+   "pos": [
+    1,
+    2,
+    1,
+    7
+   ]
+  },
+  {
+   "p": "RECORRIDO",
+   "t": "recorrido",
+   "d": "<strong>«Espacio …»</strong>: Longitud total del camino que sigue un cuerpo, medida sobre la trayectoria.",
+   "pos": [
+    0,
+    5,
+    0,
+    13
+   ]
+  },
+  {
+   "p": "SENTIDO",
+   "t": "sentido",
+   "d": "Hacia dónde apunta un vector; en una recta, se indica con el signo.",
+   "pos": [
+    11,
+    5,
+    11,
+    11
+   ]
+  },
+  {
+   "p": "LIBRE",
+   "t": "libre",
+   "d": "<strong>«Caída …»</strong>: Movimiento de un cuerpo que cae solo por la acción de la gravedad; es un MRUA con <em>a</em> = −<em>g</em>.",
+   "pos": [
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  {
+   "p": "ESCALAR",
+   "t": "escalar",
+   "d": "<strong>«Magnitud …»</strong>: Magnitud que queda definida con un número y su unidad.",
+   "pos": [
+    3,
+    4,
+    3,
+    10
+   ]
+  },
+  {
+   "p": "DESPLAZAMIENTO",
+   "t": "desplazamiento",
+   "d": "Diferencia entre la posición final y la inicial: Δ<em>x</em> = <em>x</em> − <em>x</em><sub>0</sub>.",
+   "pos": [
+    13,
+    0,
+    13,
+    13
+   ]
+  },
+  {
+   "p": "MÁXIMA",
+   "t": "máxima",
+   "d": "<strong>«Altura …»</strong>: Punto más alto que alcanza un cuerpo lanzado hacia arriba; en él, la velocidad es cero.",
+   "pos": [
+    6,
+    3,
+    11,
+    3
+   ]
+  },
+  {
+   "p": "MRUA",
+   "t": "MRUA",
+   "d": "Movimiento rectilíneo uniformemente acelerado: trayectoria recta y aceleración constante.",
+   "pos": [
+    1,
+    0,
+    4,
+    3
+   ]
+  },
+  {
+   "p": "VECTOR",
+   "t": "vector",
+   "d": "Flecha que representa una magnitud vectorial.",
+   "pos": [
+    4,
+    1,
+    9,
+    1
+   ]
+  }
+ ]
+}

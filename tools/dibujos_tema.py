@@ -1,6 +1,6 @@
 """Lo que distingue cada tema en las imágenes de los pasatiempos (lo usa imagen_pasatiempo.py).
 
-  DIBUJOS    la silueta del tema, que aparece entre las letras de la sopa o detrás de las casillas del crucigrama
+  DIBUJOS    la silueta del tema, que aparece entre las letras de la sopa o al lado de la cruz del crucigrama
   PALABRAS   las 15 palabras que forman el fractal H de la sopa de letras
 
 La clave es el nombre del tema en las carpetas de las actividades: en «sopa-letras-ciencia-medida», «ciencia-medida».
@@ -11,6 +11,7 @@ formas cerradas, gruesas y centradas en (600, 360), entre las alturas 40 y 670 (
 """
 import math
 from PIL import Image, ImageDraw
+from comun import fuente
 
 # Palabras del fractal, sin tildes y todas de longitud impar:
 #   central · izquierda derecha · arriba-izquierda abajo-izquierda arriba-derecha abajo-derecha · las 8 verticales de los extremos
@@ -30,6 +31,14 @@ PALABRAS = {
         'COPOS PLANO SUMAR HOOKE VAPOR APOYO ROCIO BRAZO'),
     'energia-calor': ('AEROGENERADOR', 'CONTRACCION TEMPERATURA', 'ROCAS LINEA METAL GRADO',
         'TERMO FOSIL JULIO BRAZO SUMAR SOLAR REGLA PLOMO'),
+    'atomo-energia-nuclear': ('CONFIGURACION', 'REACTOR FUENTES', 'CARGA PARES ALFAS LASER',
+        'LUCES TRAZA CAPAS CESIO PLANO DOSIS POLVO BARRA'),
+    'elementos-compuestos': ('ALCALINOTERREOS', 'TITANIO CRISTAL', 'CRISTALES NITROGENO MOLECULAS ALCALINOS',
+        'CICLO GASES XENON CLORO TAMIZ BASES PLATA FASES'),
+    'formulacion-inorganica': ('MULTIPLICADOR', 'BROMURO CLORURO', 'COBRE ATOMO ROCAS PLOMO',
+        'ROCIO HIELO PLATA CLORO CARGA BASES IUPAC BROMO'),
+    'reacciones-quimicas': ('CONCENTRACION', 'VELOCIDAD SUBINDICE', 'NIVEL SODIO MASAS ARENA',
+        'DENSO MOLES GASES ATOMO LIMON BASES LLAMA GRAVE'),
 }
 
 
@@ -50,6 +59,10 @@ class Pincel:
 
     def linea(self, puntos, g):
         self.d.line(self._e(v for p in puntos for v in p), fill=255, width=round(g * self.s), joint='curve')
+
+    def texto(self, x, y, t, tam, n=0):
+        """Texto centrado en (x, y); con n=0 queda recortado en lo ya pintado."""
+        self.d.text((x * self.s, y * self.s), t, font=fuente('Bold', round(tam * self.s)), fill=n, anchor='mm')
 
     def poligono(self, puntos, n=255):
         self.d.polygon(self._e(v for p in puntos for v in p), fill=n)
@@ -108,8 +121,40 @@ def sol(p):
         p.linea([(600 + c * 190, 360 + s * 190), (600 + c * 310, 360 + s * 310)], 42)
 
 
+def atomo(p):
+    for g in (0, 60, 120):      # tres órbitas giradas
+        c, s = math.cos(math.radians(g)), math.sin(math.radians(g))
+        a = [math.pi * i / 60 for i in range(122)]
+        p.linea([(600 + 310 * math.cos(t) * c - 112 * math.sin(t) * s, 360 + 310 * math.cos(t) * s + 112 * math.sin(t) * c) for t in a], 28)
+    p.circulo(600, 360, 92, 0), p.circulo(600, 360, 72)
+    for x, y in ((910, 360), (445, 91.5), (445, 628.5)):
+        p.circulo(x, y, 34)
+
+
+def casilla(p):      # la del sodio
+    p.caja(320, 50, 880, 665, 44), p.texto(418, 140, '11', 130)
+    p.texto(600, 475, 'Na', 340)
+
+
+def agua(p):
+    p.linea([(600, 265), (345, 462)], 62), p.linea([(600, 265), (855, 462)], 62)
+    p.circulo(600, 265, 215, 0), p.circulo(345, 480, 150, 0), p.circulo(855, 480, 150, 0)
+    p.circulo(600, 265, 200), p.circulo(345, 480, 132), p.circulo(855, 480, 132)
+    p.texto(600, 265, 'O', 230), p.texto(345, 480, 'H', 150), p.texto(855, 480, 'H', 150)
+
+
+def vaso(p):
+    p.linea([(330, 190), (392, 225), (392, 600), (430, 650), (770, 650), (808, 600), (808, 190)], 44)
+    p.poligono([(392, 400), (808, 400), (808, 600), (770, 650), (430, 650), (392, 600)])
+    for x, y, r in ((490, 560, 40), (715, 500, 50), (500, 455, 24), (690, 600, 24)):
+        p.circulo(x, y, r, 0)
+    for x, y, r in ((500, 300, 46), (690, 250, 56), (525, 160, 34), (680, 95, 42)):
+        p.circulo(x, y, r)
+
+
 DIBUJOS = {'ciencia-medida': lupa, 'estados-materia': gota, 'sistemas-materiales': matraz, 'cambios-quimicos': llama,
-           'movimiento': cronometro, 'fuerzas': muelle, 'energia-calor': sol}
+           'movimiento': cronometro, 'fuerzas': muelle, 'energia-calor': sol,
+           'atomo-energia-nuclear': atomo, 'elementos-compuestos': casilla, 'formulacion-inorganica': agua, 'reacciones-quimicas': vaso}
 
 
 def silueta(tema, ancho, alto, escala):

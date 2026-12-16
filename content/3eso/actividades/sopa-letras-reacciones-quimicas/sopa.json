@@ -1,0 +1,232 @@
+{
+ "tema": "Las reacciones químicas",
+ "filas": [
+  "SCUCLRNNDJCUGNIS",
+  "NPAUEDSAZUFREAEO",
+  "ERAREHIDROGENONO",
+  "UOAIBIOCAIHAACLP",
+  "TDESCOMPOSICIONE",
+  "RUONIANPMEETPMOZ",
+  "ACKTDNTOUIRIUBDD",
+  "LTEZTOTAOPRVTUÑO",
+  "IOEOIETELXOOTSER",
+  "ZSEMBASESIISFTSU",
+  "ACIDONANRIZGPIOZ",
+  "CRNAOLEDTMSAEODN",
+  "IOZTOYNETHIMDNIL",
+  "OMDPSUBINDICEOOH",
+  "NETEXOTERMICAXRL",
+  "SBAEURRGOOLHRSOI"
+ ],
+ "palabras": [
+  {
+   "p": "SÍNTESIS",
+   "t": "síntesis",
+   "d": "Reacción en la que dos o más sustancias se combinan para formar otra más compleja.",
+   "pos": [
+    4,
+    3,
+    11,
+    10
+   ]
+  },
+  {
+   "p": "CATALIZADOR",
+   "t": "catalizador",
+   "d": "Sustancia que acelera una reacción sin gastarse en ella.",
+   "pos": [
+    4,
+    4,
+    14,
+    14
+   ]
+  },
+  {
+   "p": "SODIO",
+   "t": "sodio",
+   "d": "Elemento de símbolo Na. Forma con el cloro el cristal de la sal común (NaCl).",
+   "pos": [
+    9,
+    14,
+    13,
+    14
+   ]
+  },
+  {
+   "p": "AZUFRE",
+   "t": "azufre",
+   "d": "Elemento de símbolo S. Algunos combustibles lo contienen y, al quemarlos, provocan la lluvia ácida.",
+   "pos": [
+    1,
+    7,
+    1,
+    12
+   ]
+  },
+  {
+   "p": "MOL",
+   "t": "mol",
+   "d": "Unidad de cantidad de sustancia: 6,022 · 10<sup>23</sup> partículas.",
+   "pos": [
+    9,
+    3,
+    11,
+    5
+   ]
+  },
+  {
+   "p": "EXOTÉRMICA",
+   "t": "exotérmica",
+   "d": "Reacción que desprende energía.",
+   "pos": [
+    14,
+    3,
+    14,
+    12
+   ]
+  },
+  {
+   "p": "HIERRO",
+   "t": "hierro",
+   "d": "Elemento de símbolo Fe. Al oxidarse forma el óxido rojizo de las verjas.",
+   "pos": [
+    3,
+    10,
+    8,
+    10
+   ]
+  },
+  {
+   "p": "COMBUSTIÓN",
+   "t": "combustión",
+   "d": "Reacción de un combustible con el oxígeno que desprende luz y calor.",
+   "pos": [
+    3,
+    13,
+    12,
+    13
+   ]
+  },
+  {
+   "p": "ÁCIDO",
+   "t": "ácido",
+   "d": "Sustancia de sabor agrio que reacciona con las bases, como el vinagre o el zumo de limón.",
+   "pos": [
+    10,
+    0,
+    10,
+    4
+   ]
+  },
+  {
+   "p": "PRODUCTOS",
+   "t": "productos",
+   "d": "Sustancias nuevas que se forman en una reacción química.",
+   "pos": [
+    1,
+    1,
+    9,
+    1
+   ]
+  },
+  {
+   "p": "ENDOTÉRMICA",
+   "t": "endotérmica",
+   "d": "Reacción que absorbe energía.",
+   "pos": [
+    4,
+    2,
+    14,
+    12
+   ]
+  },
+  {
+   "p": "HIDRÓGENO",
+   "t": "hidrógeno",
+   "d": "Elemento de símbolo H. Al reaccionar con el oxígeno forma agua.",
+   "pos": [
+    2,
+    5,
+    2,
+    13
+   ]
+  },
+  {
+   "p": "NEUTRALIZACIÓN",
+   "t": "neutralización",
+   "d": "Reacción entre un ácido y una base en la que se forman una sal y agua.",
+   "pos": [
+    1,
+    0,
+    14,
+    0
+   ]
+  },
+  {
+   "p": "OXÍGENO",
+   "t": "oxígeno",
+   "d": "Elemento de símbolo O. Es el gas con el que reacciona el combustible en una combustión.",
+   "pos": [
+    7,
+    8,
+    13,
+    14
+   ]
+  },
+  {
+   "p": "CARBONO",
+   "t": "carbono",
+   "d": "Elemento de símbolo C. 12 g de él reaccionan con 32 g de oxígeno y forman 44 g de CO<sub>2</sub>.",
+   "pos": [
+    0,
+    1,
+    6,
+    7
+   ]
+  },
+  {
+   "p": "BASE",
+   "t": "base",
+   "d": "Sustancia de tacto jabonoso que reacciona con los ácidos, como la lejía.",
+   "pos": [
+    9,
+    4,
+    9,
+    7
+   ]
+  },
+  {
+   "p": "SUBÍNDICE",
+   "t": "subíndice",
+   "d": "Número de una fórmula que indica cuántos átomos de un elemento hay en ella.",
+   "pos": [
+    13,
+    4,
+    13,
+    12
+   ]
+  },
+  {
+   "p": "DESCOMPOSICIÓN",
+   "t": "descomposición",
+   "d": "Reacción en la que una sustancia se transforma en otras más sencillas.",
+   "pos": [
+    4,
+    1,
+    4,
+    14
+   ]
+  },
+  {
+   "p": "REACTIVOS",
+   "t": "reactivos",
+   "d": "Sustancias iniciales de una reacción química.",
+   "pos": [
+    1,
+    11,
+    9,
+    11
+   ]
+  }
+ ]
+}

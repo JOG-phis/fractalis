@@ -1,11 +1,16 @@
 {{- /*
-  Portada: «Novedades». Las últimas actividades, proyectos o temas publicados (por fecha), en tarjetas compactas.
+  Portada: «Novedades». Las últimas actividades, proyectos o temas publicados (por fecha), en tarjetas compactas,
+  con una como mucho de cada tipo (ejercicios, pasatiempos, proyectos, apuntes…): la más reciente.
   Uso: {{< novedades >}}  o  {{< novedades 6 >}}  (cuántas; por defecto 4)
 */ -}}
 {{- $cuantas := int (.Get 0 | default 4) -}}
 {{- $lista := slice -}}
+{{- $tipos := slice -}}
 {{- range site.RegularPages.ByDate.Reverse }}
-  {{- if or .Params.clase (and .Params.tema .Params.pdf) }}{{ $lista = $lista | append . }}{{ end -}}
+  {{- if or .Params.clase (and .Params.tema .Params.pdf) }}
+    {{- $tipo := .Params.clase | default "apuntes" }}
+    {{- if not (in $tipos $tipo) }}{{ $tipos = $tipos | append $tipo }}{{ $lista = $lista | append . }}{{ end }}
+  {{- end -}}
 {{- end -}}
 {{- with first $cuantas $lista }}
 <section class="portada-bloque portada-novedades">

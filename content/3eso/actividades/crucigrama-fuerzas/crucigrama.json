@@ -1,0 +1,178 @@
+{
+ "tema": "Las fuerzas",
+ "filas": 17,
+ "cols": 17,
+ "palabras": [
+  {
+   "n": 4,
+   "dir": "H",
+   "f": 1,
+   "c": 7,
+   "p": "EQUILIBRIO",
+   "t": "equilibrio",
+   "d": "Situación de un cuerpo sobre el que la fuerza resultante es cero."
+  },
+  {
+   "n": 6,
+   "dir": "H",
+   "f": 3,
+   "c": 1,
+   "p": "GRAVEDAD",
+   "t": "gravedad",
+   "d": "<strong>«Aceleración de la …»</strong>: Aceleración con la que caen los cuerpos por la atracción de un astro; en la Tierra, <em>g</em> = 9,8 m/s<sup>2</sup>."
+  },
+  {
+   "n": 8,
+   "dir": "H",
+   "f": 4,
+   "c": 9,
+   "p": "PESO",
+   "t": "peso",
+   "d": "Fuerza con la que un astro atrae a un cuerpo: <em>P</em> = <em>m</em> · <em>g</em>."
+  },
+  {
+   "n": 11,
+   "dir": "H",
+   "f": 8,
+   "c": 5,
+   "p": "ALARGAMIENTO",
+   "t": "alargamiento",
+   "d": "Lo que se estira un muelle: la longitud final menos la inicial (Δ<em>x</em> = <em>L</em> − <em>L</em><sub>0</sub>)."
+  },
+  {
+   "n": 12,
+   "dir": "H",
+   "f": 9,
+   "c": 0,
+   "p": "NEWTON",
+   "t": "newton",
+   "d": "Unidad de fuerza del SI: la fuerza que hace que 1 kg acelere 1 m/s<sup>2</sup>."
+  },
+  {
+   "n": 14,
+   "dir": "H",
+   "f": 10,
+   "c": 10,
+   "p": "TENSION",
+   "t": "tensión",
+   "d": "Fuerza con la que tira una cuerda, un cable o un hilo tenso."
+  },
+  {
+   "n": 17,
+   "dir": "H",
+   "f": 12,
+   "c": 6,
+   "p": "REACCION",
+   "t": "reacción",
+   "d": "<strong>«Acción y …»</strong>: Pareja de fuerzas iguales y de sentido contrario que se hacen dos cuerpos que interaccionan; actúan sobre cuerpos distintos."
+  },
+  {
+   "n": 18,
+   "dir": "H",
+   "f": 16,
+   "c": 2,
+   "p": "FUERZA",
+   "t": "fuerza",
+   "d": "Acción capaz de deformar un cuerpo o de cambiar su estado de movimiento."
+  },
+  {
+   "n": 1,
+   "dir": "V",
+   "f": 0,
+   "c": 1,
+   "p": "DIAGRAMA",
+   "t": "diagrama",
+   "d": "<strong>«… de fuerzas»</strong>: Dibujo de un cuerpo con todas las fuerzas que actúan sobre él."
+  },
+  {
+   "n": 2,
+   "dir": "V",
+   "f": 0,
+   "c": 3,
+   "p": "MASA",
+   "t": "masa",
+   "d": "Cantidad de materia de un cuerpo; se mide en kg y es igual en cualquier lugar."
+  },
+  {
+   "n": 3,
+   "dir": "V",
+   "f": 0,
+   "c": 15,
+   "p": "DINAMOMETRO",
+   "t": "dinamómetro",
+   "d": "Aparato que sirve para medir fuerzas."
+  },
+  {
+   "n": 4,
+   "dir": "V",
+   "f": 1,
+   "c": 7,
+   "p": "ELASTICA",
+   "t": "elástica",
+   "d": "<strong>«Constante …»</strong>: Número (<em>k</em>) que indica lo duro que es un muelle; se mide en N/m."
+  },
+  {
+   "n": 5,
+   "dir": "V",
+   "f": 2,
+   "c": 5,
+   "p": "RESULTANTE",
+   "t": "resultante",
+   "d": "<strong>«Fuerza …»</strong>: Fuerza única que produce el mismo efecto que todas las que actúan sobre un cuerpo."
+  },
+  {
+   "n": 7,
+   "dir": "V",
+   "f": 3,
+   "c": 12,
+   "p": "ROZAMIENTO",
+   "t": "rozamiento",
+   "d": "Fuerza de contacto que se opone al movimiento de un cuerpo sobre otro."
+  },
+  {
+   "n": 9,
+   "dir": "V",
+   "f": 6,
+   "c": 3,
+   "p": "VECTOR",
+   "t": "vector",
+   "d": "Flecha que representa una magnitud vectorial, como la fuerza."
+  },
+  {
+   "n": 10,
+   "dir": "V",
+   "f": 6,
+   "c": 10,
+   "p": "PLASTICO",
+   "t": "plástico",
+   "d": "<strong>«Material …»</strong>: Material que se queda deformado cuando deja de actuar la fuerza."
+  },
+  {
+   "n": 13,
+   "dir": "V",
+   "f": 10,
+   "c": 7,
+   "p": "INERCIA",
+   "t": "inercia",
+   "d": "Tendencia de los cuerpos a seguir en reposo o con MRU; es mayor cuanta más masa tienen."
+  },
+  {
+   "n": 15,
+   "dir": "V",
+   "f": 10,
+   "c": 16,
+   "p": "NORMAL",
+   "t": "normal",
+   "d": "<strong>«Fuerza …»</strong>: Fuerza que hace una superficie sobre un cuerpo apoyado; es perpendicular a la superficie."
+  },
+  {
+   "n": 16,
+   "dir": "V",
+   "f": 12,
+   "c": 4,
+   "p": "HOOKE",
+   "t": "hooke",
+   "d": "<strong>«Ley de …»</strong>: El alargamiento de un muelle es proporcional a la fuerza que lo deforma: <em>F</em> = <em>k</em> · Δ<em>x</em>."
+  }
+ ]
+}
