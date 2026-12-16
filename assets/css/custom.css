@@ -656,3 +656,5 @@ section.prose.app-contenido { max-width: none; }
 @media (max-width: 720px) {
   .prose table { display: block; max-width: 100%; overflow-x: auto; }
 }
+.chip-pasatiempos { background: #4f46e5; }
+.tipo-pasatiempos { --c: #4f46e5; } .dark .tipo-pasatiempos { --c: #818cf8; }

@@ -1,0 +1,178 @@
+{
+ "tema": "Los sistemas materiales",
+ "filas": 20,
+ "cols": 20,
+ "palabras": [
+  {
+   "n": 1,
+   "dir": "H",
+   "f": 0,
+   "c": 0,
+   "p": "DESTILACION",
+   "t": "destilación",
+   "d": "Técnica que separa líquidos mezclados aprovechando su distinta temperatura de ebullición."
+  },
+  {
+   "n": 7,
+   "dir": "H",
+   "f": 3,
+   "c": 6,
+   "p": "FILTRACION",
+   "t": "filtración",
+   "d": "Técnica que separa un sólido no disuelto de un líquido con papel de filtro."
+  },
+  {
+   "n": 9,
+   "dir": "H",
+   "f": 5,
+   "c": 8,
+   "p": "DISOLUCION",
+   "t": "disolución",
+   "d": "Mezcla homogénea de dos o más sustancias."
+  },
+  {
+   "n": 11,
+   "dir": "H",
+   "f": 7,
+   "c": 1,
+   "p": "CENTRIFUGACION",
+   "t": "centrifugación",
+   "d": "Técnica que separa los componentes de una mezcla haciéndola girar muy deprisa."
+  },
+  {
+   "n": 14,
+   "dir": "H",
+   "f": 11,
+   "c": 10,
+   "p": "ALEACION",
+   "t": "aleación",
+   "d": "Disolución sólida de un metal con otras sustancias, como el bronce o el acero."
+  },
+  {
+   "n": 16,
+   "dir": "H",
+   "f": 14,
+   "c": 1,
+   "p": "DECANTACION",
+   "t": "decantación",
+   "d": "Técnica que separa líquidos que no se mezclan aprovechando su distinta densidad."
+  },
+  {
+   "n": 17,
+   "dir": "H",
+   "f": 16,
+   "c": 12,
+   "p": "EMULSION",
+   "t": "emulsión",
+   "d": "Coloide formado por dos líquidos que no se mezclan, como la mayonesa."
+  },
+  {
+   "n": 18,
+   "dir": "H",
+   "f": 18,
+   "c": 9,
+   "p": "TAMIZADO",
+   "t": "tamizado",
+   "d": "Técnica que separa sólidos de distinto tamaño con un tamiz."
+  },
+  {
+   "n": 19,
+   "dir": "H",
+   "f": 19,
+   "c": 1,
+   "p": "SOLUTO",
+   "t": "soluto",
+   "d": "Componente de una disolución que está en menor proporción."
+  },
+  {
+   "n": 2,
+   "dir": "V",
+   "f": 0,
+   "c": 1,
+   "p": "EVAPORACION",
+   "t": "evaporación",
+   "d": "Técnica que separa un sólido disuelto evaporando el líquido."
+  },
+  {
+   "n": 3,
+   "dir": "V",
+   "f": 0,
+   "c": 17,
+   "p": "COMPONENTE",
+   "t": "componente",
+   "d": "Cada una de las sustancias que forman una mezcla."
+  },
+  {
+   "n": 4,
+   "dir": "V",
+   "f": 2,
+   "c": 4,
+   "p": "CROMATOGRAFIA",
+   "t": "cromatografía",
+   "d": "Técnica que separa los componentes de una mezcla porque un disolvente los arrastra a distinta velocidad."
+  },
+  {
+   "n": 5,
+   "dir": "V",
+   "f": 2,
+   "c": 10,
+   "p": "CRISTALIZACION",
+   "t": "cristalización",
+   "d": "Formación de cristales de un sólido al evaporarse lentamente el líquido en el que estaba disuelto."
+  },
+  {
+   "n": 6,
+   "dir": "V",
+   "f": 2,
+   "c": 14,
+   "p": "CONCENTRACION",
+   "t": "concentración",
+   "d": "Cantidad de soluto que hay en una cantidad determinada de disolución."
+  },
+  {
+   "n": 8,
+   "dir": "V",
+   "f": 3,
+   "c": 12,
+   "p": "COLOIDE",
+   "t": "coloide",
+   "d": "Mezcla que parece homogénea, pero cuyos componentes se distinguen con un microscopio."
+  },
+  {
+   "n": 10,
+   "dir": "V",
+   "f": 6,
+   "c": 6,
+   "p": "DISOLVENTE",
+   "t": "disolvente",
+   "d": "Componente de una disolución que está en mayor proporción."
+  },
+  {
+   "n": 12,
+   "dir": "V",
+   "f": 10,
+   "c": 16,
+   "p": "COMPUESTO",
+   "t": "compuesto",
+   "d": "Sustancia pura formada por dos o más elementos combinados en proporción fija."
+  },
+  {
+   "n": 13,
+   "dir": "V",
+   "f": 11,
+   "c": 8,
+   "p": "MEZCLA",
+   "t": "mezcla",
+   "d": "Sistema material formado por dos o más sustancias que conservan sus propiedades."
+  },
+  {
+   "n": 15,
+   "dir": "V",
+   "f": 12,
+   "c": 2,
+   "p": "ELEMENTO",
+   "t": "elemento",
+   "d": "Sustancia pura que no se puede descomponer en otras más sencillas."
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "tema": "La energía y el calor",
+ "filas": 19,
+ "cols": 19,
+ "palabras": [
+  {
+   "n": 4,
+   "dir": "H",
+   "f": 1,
+   "c": 9,
+   "p": "CALORIA",
+   "t": "caloría",
+   "d": "Unidad de energía que se usa sobre todo para el calor: 1 cal = 4,18 J."
+  },
+  {
+   "n": 6,
+   "dir": "H",
+   "f": 4,
+   "c": 6,
+   "p": "FOTOVOLTAICA",
+   "t": "fotovoltaica",
+   "d": "<strong>«Placa …»</strong>: Panel que transforma la luz del Sol directamente en electricidad."
+  },
+  {
+   "n": 12,
+   "dir": "H",
+   "f": 8,
+   "c": 0,
+   "p": "RENOVABLE",
+   "t": "renovable",
+   "d": "<strong>«Fuente …»</strong>: Fuente de energía que no se agota: Sol, viento, agua, biomasa, calor de la Tierra y mar."
+  },
+  {
+   "n": 15,
+   "dir": "H",
+   "f": 11,
+   "c": 5,
+   "p": "CONTRACCION",
+   "t": "contracción",
+   "d": "Disminución del tamaño de un cuerpo cuando se enfría."
+  },
+  {
+   "n": 17,
+   "dir": "H",
+   "f": 14,
+   "c": 0,
+   "p": "KELVIN",
+   "t": "kelvin",
+   "d": "Unidad de temperatura del Sistema Internacional (K). 0 K es el cero absoluto."
+  },
+  {
+   "n": 18,
+   "dir": "H",
+   "f": 15,
+   "c": 10,
+   "p": "CONDUCTOR",
+   "t": "conductor",
+   "d": "<strong>«… térmico»</strong>: Material que deja pasar el calor con facilidad, como los metales."
+  },
+  {
+   "n": 19,
+   "dir": "H",
+   "f": 17,
+   "c": 6,
+   "p": "TERMOMETRO",
+   "t": "termómetro",
+   "d": "Aparato que sirve para medir la temperatura."
+  },
+  {
+   "n": 1,
+   "dir": "V",
+   "f": 0,
+   "c": 7,
+   "p": "JULIO",
+   "t": "julio",
+   "d": "Unidad de energía del Sistema Internacional (J)."
+  },
+  {
+   "n": 2,
+   "dir": "V",
+   "f": 0,
+   "c": 12,
+   "p": "FOSIL",
+   "t": "fósil",
+   "d": "<strong>«Combustible …»</strong>: Carbón, petróleo o gas natural, formados hace millones de años con restos de seres vivos."
+  },
+  {
+   "n": 3,
+   "dir": "V",
+   "f": 0,
+   "c": 14,
+   "p": "BIOMASA",
+   "t": "biomasa",
+   "d": "Restos de seres vivos (leña, restos de poda, orujillo) que se usan como fuente de energía."
+  },
+  {
+   "n": 5,
+   "dir": "V",
+   "f": 3,
+   "c": 2,
+   "p": "AISLANTE",
+   "t": "aislante",
+   "d": "<strong>«… térmico»</strong>: Material que deja pasar el calor con dificultad, como la madera, el corcho o la lana."
+  },
+  {
+   "n": 7,
+   "dir": "V",
+   "f": 4,
+   "c": 8,
+   "p": "TEMPERATURA",
+   "t": "temperatura",
+   "d": "Magnitud que indica lo caliente o frío que está un cuerpo; depende de la velocidad de sus partículas."
+  },
+  {
+   "n": 8,
+   "dir": "V",
+   "f": 4,
+   "c": 17,
+   "p": "AEROGENERADOR",
+   "t": "aerogenerador",
+   "d": "Máquina que transforma la energía del viento en electricidad."
+  },
+  {
+   "n": 9,
+   "dir": "V",
+   "f": 5,
+   "c": 0,
+   "p": "ENERGIA",
+   "t": "energía",
+   "d": "Capacidad de los cuerpos para producir cambios."
+  },
+  {
+   "n": 10,
+   "dir": "V",
+   "f": 5,
+   "c": 5,
+   "p": "DILATACION",
+   "t": "dilatación",
+   "d": "Aumento del tamaño de un cuerpo cuando se calienta."
+  },
+  {
+   "n": 11,
+   "dir": "V",
+   "f": 6,
+   "c": 12,
+   "p": "CONDUCCION",
+   "t": "conducción",
+   "d": "Propagación del calor de partícula a partícula, típica de los sólidos."
+  },
+  {
+   "n": 13,
+   "dir": "V",
+   "f": 9,
+   "c": 15,
+   "p": "CONVECCION",
+   "t": "convección",
+   "d": "Propagación del calor en los fluidos mediante corrientes: lo caliente sube y lo frío baja."
+  },
+  {
+   "n": 14,
+   "dir": "V",
+   "f": 10,
+   "c": 10,
+   "p": "RADIACION",
+   "t": "radiación",
+   "d": "Propagación del calor sin necesidad de materia, como el calor que nos llega del Sol."
+  },
+  {
+   "n": 16,
+   "dir": "V",
+   "f": 12,
+   "c": 1,
+   "p": "PRESA",
+   "t": "presa",
+   "d": "Muro que corta un río y almacena su agua en un embalse."
+  }
+ ]
+}

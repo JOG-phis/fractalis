@@ -1,0 +1,178 @@
+{
+ "tema": "Los cambios químicos",
+ "filas": 19,
+ "cols": 20,
+ "palabras": [
+  {
+   "n": 2,
+   "dir": "H",
+   "f": 0,
+   "c": 5,
+   "p": "OXIDACION",
+   "t": "oxidación",
+   "d": "Reacción de un metal con el oxígeno, como la que cubre el hierro de una capa rojiza."
+  },
+  {
+   "n": 4,
+   "dir": "H",
+   "f": 1,
+   "c": 0,
+   "p": "ATOMO",
+   "t": "átomo",
+   "d": "Partícula más pequeña de un elemento."
+  },
+  {
+   "n": 7,
+   "dir": "H",
+   "f": 2,
+   "c": 8,
+   "p": "COMBURENTE",
+   "t": "comburente",
+   "d": "Sustancia que hace posible la combustión. Normalmente es el oxígeno del aire."
+  },
+  {
+   "n": 11,
+   "dir": "H",
+   "f": 6,
+   "c": 14,
+   "p": "ENZIMA",
+   "t": "enzima",
+   "d": "Sustancia de los seres vivos que actúa como catalizador."
+  },
+  {
+   "n": 12,
+   "dir": "H",
+   "f": 7,
+   "c": 0,
+   "p": "REACTIVOS",
+   "t": "reactivos",
+   "d": "Sustancias iniciales de una reacción química."
+  },
+  {
+   "n": 15,
+   "dir": "H",
+   "f": 10,
+   "c": 5,
+   "p": "ENDOTERMICA",
+   "t": "endotérmica",
+   "d": "Reacción que absorbe calor."
+  },
+  {
+   "n": 16,
+   "dir": "H",
+   "f": 13,
+   "c": 5,
+   "p": "FOTOSINTESIS",
+   "t": "fotosíntesis",
+   "d": "Reacción en la que las plantas fabrican glucosa y liberan oxígeno usando la luz del sol."
+  },
+  {
+   "n": 17,
+   "dir": "H",
+   "f": 15,
+   "c": 5,
+   "p": "RESPIRACION",
+   "t": "respiración",
+   "d": "Reacción en la que las células obtienen energía de la glucosa usando oxígeno."
+  },
+  {
+   "n": 18,
+   "dir": "H",
+   "f": 17,
+   "c": 2,
+   "p": "PRECIPITADO",
+   "t": "precipitado",
+   "d": "Sólido que se forma en una reacción entre líquidos y se deposita en el fondo."
+  },
+  {
+   "n": 1,
+   "dir": "V",
+   "f": 0,
+   "c": 2,
+   "p": "MOLECULA",
+   "t": "molécula",
+   "d": "Grupo de átomos unidos, como el H<sub>2</sub>O."
+  },
+  {
+   "n": 3,
+   "dir": "V",
+   "f": 0,
+   "c": 10,
+   "p": "COMBUSTIBLE",
+   "t": "combustible",
+   "d": "Sustancia que arde al reaccionar con el oxígeno, como la madera o el butano."
+  },
+  {
+   "n": 5,
+   "dir": "V",
+   "f": 1,
+   "c": 17,
+   "p": "VELOCIDAD",
+   "t": "velocidad",
+   "d": "<strong>«… de reacción»</strong>: Rapidez con la que los reactivos se transforman en productos."
+  },
+  {
+   "n": 6,
+   "dir": "V",
+   "f": 2,
+   "c": 5,
+   "p": "COLISIONES",
+   "t": "colisiones",
+   "d": "<strong>«Teoría de …»</strong>: Modelo que explica las reacciones mediante choques entre partículas."
+  },
+  {
+   "n": 7,
+   "dir": "V",
+   "f": 2,
+   "c": 8,
+   "p": "COMBUSTION",
+   "t": "combustión",
+   "d": "Reacción de un combustible con el oxígeno que desprende luz y calor."
+  },
+  {
+   "n": 8,
+   "dir": "V",
+   "f": 2,
+   "c": 14,
+   "p": "EXOTERMICA",
+   "t": "exotérmica",
+   "d": "Reacción que desprende calor."
+  },
+  {
+   "n": 9,
+   "dir": "V",
+   "f": 2,
+   "c": 19,
+   "p": "EFICAZ",
+   "t": "eficaz",
+   "d": "<strong>«Choque …»</strong>: Choque entre partículas con suficiente energía y bien orientadas, que produce una reacción."
+  },
+  {
+   "n": 10,
+   "dir": "V",
+   "f": 6,
+   "c": 0,
+   "p": "PRODUCTOS",
+   "t": "productos",
+   "d": "Sustancias nuevas que se forman en una reacción química."
+  },
+  {
+   "n": 13,
+   "dir": "V",
+   "f": 7,
+   "c": 3,
+   "p": "CATALIZADOR",
+   "t": "catalizador",
+   "d": "Sustancia que hace más rápida una reacción sin gastarse en ella."
+  },
+  {
+   "n": 14,
+   "dir": "V",
+   "f": 7,
+   "c": 12,
+   "p": "FERMENTACION",
+   "t": "fermentación",
+   "d": "Reacción producida por levaduras o bacterias que transforman los azúcares."
+  }
+ ]
+}

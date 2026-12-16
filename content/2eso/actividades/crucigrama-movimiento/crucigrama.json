@@ -1,0 +1,178 @@
+{
+ "tema": "El movimiento",
+ "filas": 19,
+ "cols": 17,
+ "palabras": [
+  {
+   "n": 1,
+   "dir": "H",
+   "f": 0,
+   "c": 6,
+   "p": "POSICION",
+   "t": "posición",
+   "d": "Lugar en el que está un cuerpo respecto al origen del sistema de referencia."
+  },
+  {
+   "n": 6,
+   "dir": "H",
+   "f": 2,
+   "c": 3,
+   "p": "CIRCULAR",
+   "t": "circular",
+   "d": "<strong>«Trayectoria …»</strong>: Trayectoria con forma de circunferencia."
+  },
+  {
+   "n": 7,
+   "dir": "H",
+   "f": 4,
+   "c": 4,
+   "p": "RECTILINEA",
+   "t": "rectilínea",
+   "d": "<strong>«Trayectoria …»</strong>: Trayectoria con forma de línea recta."
+  },
+  {
+   "n": 9,
+   "dir": "H",
+   "f": 7,
+   "c": 0,
+   "p": "DISTANCIA",
+   "t": "distancia",
+   "d": "<strong>«… recorrida»</strong>: Longitud total del camino que sigue un cuerpo al moverse."
+  },
+  {
+   "n": 12,
+   "dir": "H",
+   "f": 9,
+   "c": 3,
+   "p": "DESPLAZAMIENTO",
+   "t": "desplazamiento",
+   "d": "Diferencia entre la posición final y la posición inicial de un cuerpo."
+  },
+  {
+   "n": 13,
+   "dir": "H",
+   "f": 11,
+   "c": 0,
+   "p": "ENCUENTRO",
+   "t": "encuentro",
+   "d": "<strong>«Punto de …»</strong>: Posición en la que coinciden dos cuerpos en el mismo instante."
+  },
+  {
+   "n": 15,
+   "dir": "H",
+   "f": 11,
+   "c": 10,
+   "p": "REPOSO",
+   "t": "reposo",
+   "d": "Estado de un cuerpo cuya posición no cambia respecto a un sistema de referencia."
+  },
+  {
+   "n": 16,
+   "dir": "H",
+   "f": 13,
+   "c": 10,
+   "p": "MEDIA",
+   "t": "media",
+   "d": "<strong>«Velocidad …»</strong>: Distancia recorrida dividida entre el tiempo empleado."
+  },
+  {
+   "n": 17,
+   "dir": "H",
+   "f": 15,
+   "c": 4,
+   "p": "INSTANTANEA",
+   "t": "instantánea",
+   "d": "<strong>«Velocidad …»</strong>: Velocidad de un cuerpo en un momento concreto."
+  },
+  {
+   "n": 19,
+   "dir": "H",
+   "f": 18,
+   "c": 6,
+   "p": "TRAYECTORIA",
+   "t": "trayectoria",
+   "d": "Línea que dibuja un cuerpo al moverse."
+  },
+  {
+   "n": 2,
+   "dir": "V",
+   "f": 0,
+   "c": 10,
+   "p": "CURVILINEA",
+   "t": "curvilínea",
+   "d": "<strong>«Trayectoria …»</strong>: Trayectoria con forma de línea curva."
+  },
+  {
+   "n": 3,
+   "dir": "V",
+   "f": 0,
+   "c": 12,
+   "p": "ORIGEN",
+   "t": "origen",
+   "d": "Punto del sistema de referencia desde el que se miden las posiciones."
+  },
+  {
+   "n": 4,
+   "dir": "V",
+   "f": 0,
+   "c": 16,
+   "p": "MOVIMIENTO",
+   "t": "movimiento",
+   "d": "Cambio de la posición de un cuerpo con el tiempo respecto a un sistema de referencia."
+  },
+  {
+   "n": 5,
+   "dir": "V",
+   "f": 2,
+   "c": 1,
+   "p": "ELIPTICA",
+   "t": "elíptica",
+   "d": "<strong>«Trayectoria …»</strong>: Trayectoria con forma de elipse, como la de los planetas."
+  },
+  {
+   "n": 8,
+   "dir": "V",
+   "f": 6,
+   "c": 8,
+   "p": "PARABOLICA",
+   "t": "parabólica",
+   "d": "<strong>«Trayectoria …»</strong>: Trayectoria con forma de parábola, como la de un balón lanzado."
+  },
+  {
+   "n": 10,
+   "dir": "V",
+   "f": 7,
+   "c": 4,
+   "p": "ACELERACION",
+   "t": "aceleración",
+   "d": "Magnitud que indica cuánto cambia la velocidad en cada unidad de tiempo. Se mide en m/s<sup>2</sup>."
+  },
+  {
+   "n": 11,
+   "dir": "V",
+   "f": 8,
+   "c": 13,
+   "p": "VELOCIMETRO",
+   "t": "velocímetro",
+   "d": "Aparato que marca la velocidad instantánea de un vehículo."
+  },
+  {
+   "n": 14,
+   "dir": "V",
+   "f": 11,
+   "c": 1,
+   "p": "NEGATIVA",
+   "t": "negativa",
+   "d": "<strong>«Velocidad …»</strong>: Velocidad de un cuerpo que se mueve en el sentido en que disminuyen las posiciones."
+  },
+  {
+   "n": 18,
+   "dir": "V",
+   "f": 15,
+   "c": 16,
+   "p": "MRUA",
+   "t": "MRUA",
+   "d": "Movimiento rectilíneo uniformemente acelerado: trayectoria recta y aceleración constante."
+  }
+ ]
+}
