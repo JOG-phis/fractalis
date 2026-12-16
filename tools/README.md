@@ -22,8 +22,12 @@ Scripts para preparar el contenido de la web. No forman parte de la web (Hugo ig
 | `revisar_front_matter.py` | Revisa el front matter de apuntes, actividades y proyectos: que lleven `materia`, `tema` y `clase`, que usen solo términos de `data/vocabulario.yaml` y que la versión inglesa coincida con la española. Con `--paginas` crea las páginas de las taxonomías que falten. | `content/materia/`, `content/herramienta/`, `content/metodologia/` (solo con `--paginas`) |
 | `fichas.py` | Rellena sesiones, agrupamiento, materiales, herramienta, metodología y guía del profesor de todas las actividades desde una tabla (`tools/fichas.csv`, se abre en Excel). `generar` crea la tabla; `aplicar` la escribe en `index.md` e `index.en.md`. | front matter de las actividades |
 | `tabla_periodica.py` | Genera `data/elementos.json` (datos de la tabla periódica interactiva) a partir de `tools/datos/PeriodicTableJSON.json`, añadiendo los nombres en español, los estados de oxidación habituales y las familias. | `data/elementos.json` |
+| `sopa_letras.py` | Prepara una sopa de letras de `Recursos` para jugarla en la web: lee `sopa-letras.tex`, comprueba que todo cuadra y copia los tres PDF sin el nombre del autor en sus propiedades. Con `--revisar` solo comprueba todas las sopas de una carpeta. | `sopa.json` y los PDF en la carpeta de la actividad |
+| `crucigrama.py` | Lo mismo con un crucigrama: lee `crucigrama.tex` y copia sus dos PDF. Las tildes de las palabras las toma de la sopa de letras del mismo tema. También tiene `--revisar`. | `crucigrama.json` y los PDF en la carpeta de la actividad |
+| `imagen_pasatiempo.py` | Imagen de la tarjeta de un pasatiempo: un fractal para cada tipo (sopa de letras, crucigrama, mensaje oculto, bingo) con el color del curso y, en la sopa y el crucigrama, el dibujo del tema (lupa, gota, matraz…). Con `--todas` rehace las de toda la web. | `feature.png` en la carpeta de la actividad |
 | `data/vocabulario.yaml` | Términos permitidos en `materia`, `herramienta`, `metodologia`, `clase` y `agrupamiento`, con su nombre en español e inglés. | — |
 | `data/cursos.json` | Datos de cada curso: nombre, carpeta, color, fractal. Lo usan los tres scripts anteriores. | — |
+| `dibujos_tema.py` | Los dibujos de cada tema y las palabras que forman el fractal de su sopa de letras. Lo usa `imagen_pasatiempo.py`; para un tema nuevo se añade ahí. | — |
 | `fractales.py`, `comun.py` | Código compartido: geometría de los fractales y utilidades. | — |
 
 Cada script tiene ayuda con ejemplos: `python tools/<script>.py --help`.
@@ -41,6 +45,27 @@ Cada script tiene ayuda con ejemplos: `python tools/<script>.py --help`.
 4. Para la versión en inglés, prepara `rotulos-en.tsv` con una pareja por línea, separada por un tabulador (`{Fusión}` TAB `{Melting}`). Después compila de nuevo con `--reemplazos rotulos-en.tsv --idioma en`: saldrán `cambios-estado-en.svg`, etc.
 
    Pon las llaves en los reemplazos para no cambiar nombres de estilos o macros (`agua` puede ser un estilo; `{agua}` es un rótulo). El script avisa de los que no encuentra.
+
+### Llevar una sopa de letras a la web
+
+1. Prepara los datos y los PDF (crea la carpeta si no existe):
+   ```
+   python tools/sopa_letras.py "C:\Proyectos\Recursos\2eso\pasatiempos\fuerzas\sopa-letras" content/2eso/actividades/sopa-letras-fuerzas
+   ```
+2. Copia `index.md` e `index.en.md` de `content/2eso/actividades/sopa-letras-ciencia-medida/` y cambia título, textos, `tema`, `weight`, `materia`, `tags` y los nombres de los PDF. El juego es la línea `{{< sopa-letras >}}` y necesita `layout: "app"`.
+3. Haz la imagen de la tarjeta: `python tools/imagen_pasatiempo.py content/2eso/actividades/sopa-letras-fuerzas` (el tipo sale del nombre de la carpeta, que tiene que empezar por `sopa-letras-`, `crucigrama-`, `mensaje-oculto-` o `bingo-`). El dibujo y las palabras del fractal se buscan en `tools/dibujos_tema.py` con el resto del nombre (`fuerzas`); si el tema no está, sale sin dibujo y con palabras generales
+
+Si se corrige algo en el `.tex`, se recompilan sus PDF y se repite el paso 1. Para enlazar la sopa con la lista de palabras ya abierta, añade `?lista=1` a la dirección.
+
+### Llevar un crucigrama a la web
+
+Igual que la sopa de letras, con `crucigrama.py`, el modelo `content/2eso/actividades/crucigrama-ciencia-medida/` y la línea `{{< crucigrama >}}`:
+
+```
+python tools/crucigrama.py "C:\Proyectos\Recursos\2eso\pasatiempos\fuerzas\crucigrama" content/2eso/actividades/crucigrama-fuerzas
+```
+
+Lo común a los dos pasatiempos está en `layouts/partials/fractalis/pasatiempo.html` y `assets/css/pasatiempos.css`.
 
 ### Abrir un curso nuevo (p. ej. 4º ESO)
 

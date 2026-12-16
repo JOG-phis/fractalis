@@ -1,0 +1,231 @@
+{
+ "tema": "La ciencia y la medida",
+ "filas": [
+  "COBSERVACIONEDE",
+  "ODKDUETNOTACION",
+  "NASAAQUIMICAUOM",
+  "VENIGAZEUVNLORS",
+  "EXPERIMENTACION",
+  "RSUBMULTIPLORRF",
+  "SEHAÑAUMCIODFOE",
+  "IPICTOGRAMAIIDA",
+  "OVPEMLPNCSMASON",
+  "NMOCUANTITATIVA",
+  "METLMNTNOTRHCML",
+  "ATERUEIENAUUAOI",
+  "JOSBOMDDRYRDEAS",
+  "NDIHCREIAILYICI",
+  "SOSOAOENRDAARNS"
+ ],
+ "palabras": [
+  {
+   "p": "VOLUMEN",
+   "t": "volumen",
+   "d": "Espacio que ocupa un cuerpo.",
+   "pos": [
+    8,
+    1,
+    14,
+    7
+   ]
+  },
+  {
+   "p": "HIPÓTESIS",
+   "t": "hipótesis",
+   "d": "Posible explicación de un fenómeno que se puede comprobar.",
+   "pos": [
+    6,
+    2,
+    14,
+    2
+   ]
+  },
+  {
+   "p": "CUANTITATIVA",
+   "t": "cuantitativa",
+   "d": "<strong>«Propiedad …»</strong>: Propiedad que se puede medir y se expresa con un número y una unidad.",
+   "pos": [
+    9,
+    3,
+    9,
+    14
+   ]
+  },
+  {
+   "p": "PICTOGRAMA",
+   "t": "pictograma",
+   "d": "<strong>«… de peligro»</strong>: Rombo rojo con un dibujo negro que avisa del peligro de un producto químico.",
+   "pos": [
+    7,
+    1,
+    7,
+    10
+   ]
+  },
+  {
+   "p": "OBSERVACIÓN",
+   "t": "observación",
+   "d": "Etapa del método científico en la que nos fijamos en un fenómeno y nos hacemos una pregunta.",
+   "pos": [
+    0,
+    1,
+    0,
+    11
+   ]
+  },
+  {
+   "p": "MEDIR",
+   "t": "medir",
+   "d": "Comparar una magnitud con otra de la misma clase que se toma como unidad.",
+   "pos": [
+    10,
+    4,
+    14,
+    8
+   ]
+  },
+  {
+   "p": "NOTACIÓN",
+   "t": "notación",
+   "d": "<strong>«… científica»</strong>: Forma de escribir un número como otro entre 1 y 10 (sin llegar a 10) multiplicado por una potencia de 10.",
+   "pos": [
+    1,
+    7,
+    1,
+    14
+   ]
+  },
+  {
+   "p": "MAGNITUD",
+   "t": "magnitud",
+   "d": "Propiedad de la materia que se puede medir.",
+   "pos": [
+    5,
+    4,
+    12,
+    11
+   ]
+  },
+  {
+   "p": "EXPERIMENTACIÓN",
+   "t": "experimentación",
+   "d": "Etapa del método científico en la que se realizan experimentos para comprobar la hipótesis.",
+   "pos": [
+    4,
+    0,
+    4,
+    14
+   ]
+  },
+  {
+   "p": "SUBMÚLTIPLO",
+   "t": "submúltiplo",
+   "d": "Unidad menor que la unidad principal: deci, centi, mili.",
+   "pos": [
+    5,
+    1,
+    5,
+    11
+   ]
+  },
+  {
+   "p": "MATERIA",
+   "t": "materia",
+   "d": "Todo aquello que tiene masa y ocupa un volumen.",
+   "pos": [
+    8,
+    4,
+    14,
+    10
+   ]
+  },
+  {
+   "p": "CONVERSIÓN",
+   "t": "conversión",
+   "d": "<strong>«Factor de …»</strong>: Fracción con el mismo valor arriba y abajo, en unidades distintas, que sirve para cambiar de unidad.",
+   "pos": [
+    0,
+    0,
+    9,
+    0
+   ]
+  },
+  {
+   "p": "QUÍMICA",
+   "t": "química",
+   "d": "Ciencia que estudia la composición de la materia y los cambios en los que unas sustancias se transforman en otras.",
+   "pos": [
+    2,
+    5,
+    2,
+    11
+   ]
+  },
+  {
+   "p": "COMUNICACIÓN",
+   "t": "comunicación",
+   "d": "<strong>«… de resultados»</strong>: Etapa del método científico en la que se dan a conocer los resultados.",
+   "pos": [
+    0,
+    8,
+    11,
+    8
+   ]
+  },
+  {
+   "p": "MÉTODO",
+   "t": "método",
+   "d": "<strong>«… científico»</strong>: Conjunto de pasos ordenados que siguen los científicos para investigar.",
+   "pos": [
+    9,
+    1,
+    14,
+    1
+   ]
+  },
+  {
+   "p": "FÍSICA",
+   "t": "física",
+   "d": "Ciencia que estudia los fenómenos en los que no cambia la naturaleza de las sustancias.",
+   "pos": [
+    6,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "p": "ANÁLISIS",
+   "t": "análisis",
+   "d": "<strong>«… de resultados»</strong>: Etapa del método científico en la que se organizan los datos en tablas y gráficas y se sacan conclusiones.",
+   "pos": [
+    7,
+    14,
+    14,
+    14
+   ]
+  },
+  {
+   "p": "MASA",
+   "t": "masa",
+   "d": "Cantidad de materia que tiene un cuerpo. Su unidad en el SI es el kilogramo (kg).",
+   "pos": [
+    6,
+    7,
+    9,
+    10
+   ]
+  },
+  {
+   "p": "UNIDAD",
+   "t": "unidad",
+   "d": "Cantidad que se toma como referencia para medir una magnitud.",
+   "pos": [
+    9,
+    4,
+    14,
+    9
+   ]
+  }
+ ]
+}

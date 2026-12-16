@@ -4,7 +4,7 @@ description: "..."
 summary: "..."
 date: {{ .Date }}
 weight: 000                         # tema × 100 + orden dentro del tema (p. ej. 305)
-clase: "ejercicios"                 # ejercicios | breakouts | lecturas | practicas | simulaciones | tareas | proyectos
+clase: "ejercicios"                 # ejercicios | breakouts | lecturas | practicas | simulaciones | tareas | pasatiempos | proyectos
 tema: 0
 materia: []                         # obligatorio: fisica | quimica | computacion-robotica | docencia (data/vocabulario.yaml)
 # herramienta: []                   # opcional: phet, geogebra, app-fractalis, arduino... (data/vocabulario.yaml)

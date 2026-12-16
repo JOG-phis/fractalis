@@ -1,6 +1,6 @@
 {{- /*
   Pie automático según el front matter (la llama layouts/_default/single.html después del contenido).
-  · Actividad o proyecto: botones de descarga (pdf y, si hay, soluciones), botón «Abrir» si hay  enlace:
+  · Actividad o proyecto: botones de descarga (pdf y, si hay, pdf_lista —sopas de letras con la lista de palabras— y soluciones), botón «Abrir» si hay  enlace:
     (texto propio con  boton:), aviso de la guía del profesor si  guia_profesor: bajo-peticion
     (o del generador de hojas y el solucionario si  generador: bajo-peticion, en los entregables de 2º Bach),
     enlace a los apuntes del tema, licencia y «¿Has visto una errata?» (al formulario de contacto).
@@ -14,6 +14,9 @@
   <div class="descargas">
     {{- with $p.Params.pdf }}
     {{ partial "fractalis/boton-descarga.html" (dict "pagina" $p "src" . "texto" (i18n (printf "fractalis.act_descarga_%s" $p.Params.clase) | default (i18n "fractalis.act_descarga"))) }}
+    {{- end }}
+    {{- with $p.Params.pdf_lista }}
+    {{ partial "fractalis/boton-descarga.html" (dict "pagina" $p "src" . "texto" (i18n "fractalis.act_lista") "estilo" "secundario") }}
     {{- end }}
     {{- with $p.Params.soluciones }}
     {{ partial "fractalis/boton-descarga.html" (dict "pagina" $p "src" . "texto" (i18n "fractalis.act_soluciones") "estilo" "secundario") }}

@@ -1,0 +1,233 @@
+{
+ "tema": "Los sistemas materiales",
+ "filas": [
+  "AIXACADCOLOIDENOY",
+  "ZYSCOCDISOLUCIONK",
+  "ZDERNROBSETMEZCLA",
+  "CEEOCITRCOMPUESTO",
+  "DENMESFLAQLUEIAPN",
+  "EVNANTEILAOVLOBAE",
+  "NANTTASLLSTDESBPO",
+  "APCORLPOETCEENIXG",
+  "OOOGAISUNMRCNCTOU",
+  "ÑRMRCZFAAAEASNHEN",
+  "DAPAIAAULUANCXSTN",
+  "OCOFOCRAGEITTIECV",
+  "SININITOUAAAEOOMI",
+  "UOEASOLUTOCCLPSNM",
+  "ENNADNKMOEHIIOIDA",
+  "LMTLTAMIZADOOOCOA",
+  "EDESTILACIONENNEQ"
+ ],
+ "palabras": [
+  {
+   "p": "DISOLVENTE",
+   "t": "disolvente",
+   "d": "Componente de una disolución que está en mayor proporción.",
+   "pos": [
+    0,
+    6,
+    9,
+    15
+   ]
+  },
+  {
+   "p": "COLOIDE",
+   "t": "coloide",
+   "d": "Mezcla que parece homogénea, pero cuyos componentes se distinguen con un microscopio.",
+   "pos": [
+    0,
+    7,
+    0,
+    13
+   ]
+  },
+  {
+   "p": "TAMIZADO",
+   "t": "tamizado",
+   "d": "Técnica que separa sólidos de distinto tamaño con un tamiz.",
+   "pos": [
+    15,
+    4,
+    15,
+    11
+   ]
+  },
+  {
+   "p": "SOLUTO",
+   "t": "soluto",
+   "d": "Componente de una disolución que está en menor proporción.",
+   "pos": [
+    13,
+    4,
+    13,
+    9
+   ]
+  },
+  {
+   "p": "CROMATOGRAFÍA",
+   "t": "cromatografía",
+   "d": "Técnica que separa los componentes de una mezcla porque un disolvente los arrastra a distinta velocidad.",
+   "pos": [
+    1,
+    3,
+    13,
+    3
+   ]
+  },
+  {
+   "p": "CRISTALIZACIÓN",
+   "t": "cristalización",
+   "d": "Formación de cristales de un sólido al evaporarse lentamente el líquido en el que estaba disuelto.",
+   "pos": [
+    1,
+    5,
+    14,
+    5
+   ]
+  },
+  {
+   "p": "MEZCLA",
+   "t": "mezcla",
+   "d": "Sistema material formado por dos o más sustancias que conservan sus propiedades.",
+   "pos": [
+    2,
+    11,
+    2,
+    16
+   ]
+  },
+  {
+   "p": "COMPONENTE",
+   "t": "componente",
+   "d": "Cada una de las sustancias que forman una mezcla.",
+   "pos": [
+    7,
+    2,
+    16,
+    2
+   ]
+  },
+  {
+   "p": "ALEACIÓN",
+   "t": "aleación",
+   "d": "Disolución sólida de un metal con otras sustancias, como el bronce o el acero.",
+   "pos": [
+    9,
+    7,
+    16,
+    14
+   ]
+  },
+  {
+   "p": "DESTILACIÓN",
+   "t": "destilación",
+   "d": "Técnica que separa líquidos mezclados aprovechando su distinta temperatura de ebullición.",
+   "pos": [
+    16,
+    1,
+    16,
+    11
+   ]
+  },
+  {
+   "p": "CONCENTRACIÓN",
+   "t": "concentración",
+   "d": "Cantidad de soluto que hay en una cantidad determinada de disolución.",
+   "pos": [
+    0,
+    4,
+    12,
+    4
+   ]
+  },
+  {
+   "p": "EVAPORACIÓN",
+   "t": "evaporación",
+   "d": "Técnica que separa un sólido disuelto evaporando el líquido.",
+   "pos": [
+    4,
+    1,
+    14,
+    1
+   ]
+  },
+  {
+   "p": "DECANTACIÓN",
+   "t": "decantación",
+   "d": "Técnica que separa líquidos que no se mezclan aprovechando su distinta densidad.",
+   "pos": [
+    6,
+    11,
+    16,
+    11
+   ]
+  },
+  {
+   "p": "EMULSIÓN",
+   "t": "emulsión",
+   "d": "Coloide formado por dos líquidos que no se mezclan, como la mayonesa.",
+   "pos": [
+    2,
+    9,
+    9,
+    16
+   ]
+  },
+  {
+   "p": "FILTRACIÓN",
+   "t": "filtración",
+   "d": "Técnica que separa un sólido no disuelto de un líquido con papel de filtro.",
+   "pos": [
+    4,
+    6,
+    13,
+    15
+   ]
+  },
+  {
+   "p": "CENTRIFUGACIÓN",
+   "t": "centrifugación",
+   "d": "Técnica que separa los componentes de una mezcla haciéndola girar muy deprisa.",
+   "pos": [
+    3,
+    0,
+    16,
+    13
+   ]
+  },
+  {
+   "p": "ELEMENTO",
+   "t": "elemento",
+   "d": "Sustancia pura que no se puede descomponer en otras más sencillas.",
+   "pos": [
+    5,
+    6,
+    12,
+    13
+   ]
+  },
+  {
+   "p": "COMPUESTO",
+   "t": "compuesto",
+   "d": "Sustancia pura formada por dos o más elementos combinados en proporción fija.",
+   "pos": [
+    3,
+    8,
+    3,
+    16
+   ]
+  },
+  {
+   "p": "DISOLUCIÓN",
+   "t": "disolución",
+   "d": "Mezcla homogénea de dos o más sustancias.",
+   "pos": [
+    1,
+    6,
+    1,
+    15
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{{- /*
+  Parte común de los pasatiempos interactivos (la llaman los shortcodes sopa-letras y crucigrama).
+  Recibe: pagina, datos (fichero .json de la actividad), script (fichero de tools/ que lo genera), clase (sopa, cruci),
+  js (fichero de assets/js/) y textos (claves de i18n propias, sin el prefijo «fractalis.<clase>_»).
+  Deja en la página los estilos, las instrucciones, los datos con los textos en el idioma de la página y el juego.
+*/ -}}
+{{- $p := .pagina -}}{{- $clase := .clase -}}{{- $js := .js -}}
+{{- $r := $p.Resources.Get .datos -}}
+{{- if not $r }}{{ errorf "[Fractalis] %s: falta %s (python tools/%s)" $p.File.Path .datos .script }}{{ else -}}
+{{- $textos := dict -}}
+{{- range slice "anterior" "siguiente" "progreso" "lista_ver" "lista_ocultar" "lista_titulo" "reiniciar" "reiniciar_seguro" "ver_palabra" "ok" "vista" "letras" -}}
+  {{- $textos = merge $textos (dict . (i18n (printf "fractalis.pas_%s" .))) -}}
+{{- end -}}
+{{- range .textos }}{{ $textos = merge $textos (dict . (i18n (printf "fractalis.%s_%s" $clase .))) }}{{ end -}}
+{{- with resources.Get "css/pasatiempos.css" }}{{ with . | minify | fingerprint }}
+<link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
+{{- end }}{{ end }}
+<div class="pas {{ $clase }} not-prose" data-id="{{ path.Dir $p.File.Path }}">
+  <p class="pas-como">{{ i18n (printf "fractalis.%s_como" $clase) }}</p>
+  <script type="application/json" class="pas-datos">{{ merge ($r | transform.Unmarshal) (dict "textos" $textos) | jsonify | safeJS }}</script>
+  <noscript><p>{{ i18n (printf "fractalis.%s_sin_js" $clase) }}</p></noscript>
+</div>
+{{- with resources.Get (printf "js/%s" $js) }}{{ with . | minify | fingerprint }}
+<script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>
+{{- end }}{{ end }}
+{{- end -}}

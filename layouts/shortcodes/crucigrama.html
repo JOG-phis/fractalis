@@ -1,0 +1,8 @@
+{{- /*
+  Crucigrama interactivo. Uso (en la página de la actividad, con  layout: "app"):  {{< crucigrama >}}
+  Datos: crucigrama.json, en la carpeta de la actividad (lo genera tools/crucigrama.py a partir del .tex de Recursos).
+  Juego: assets/js/crucigrama.js · Estilos: assets/css/pasatiempos.css · Textos: i18n (fractalis.pas_* y fractalis.cruci_*).
+  Con  ?lista=1  en la dirección, se abre con la lista de palabras a la vista.
+*/ -}}
+{{- partial "fractalis/pasatiempo.html" (dict "pagina" .Page "datos" "crucigrama.json" "script" "crucigrama.py" "clase" "cruci" "js" "crucigrama.js"
+    "textos" (slice "horizontal" "vertical" "horizontales" "verticales" "casilla" "vacia" "pista" "mal" "fin_titulo" "fin")) -}}

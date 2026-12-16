@@ -1,0 +1,178 @@
+{
+ "tema": "La ciencia y la medida",
+ "filas": 18,
+ "cols": 18,
+ "palabras": [
+  {
+   "n": 6,
+   "dir": "H",
+   "f": 1,
+   "c": 13,
+   "p": "MEDIR",
+   "t": "medir",
+   "d": "Comparar una magnitud con otra de la misma clase que se toma como unidad."
+  },
+  {
+   "n": 10,
+   "dir": "H",
+   "f": 5,
+   "c": 12,
+   "p": "UNIDAD",
+   "t": "unidad",
+   "d": "Cantidad que se toma como referencia para medir una magnitud."
+  },
+  {
+   "n": 11,
+   "dir": "H",
+   "f": 7,
+   "c": 0,
+   "p": "OBSERVACION",
+   "t": "observación",
+   "d": "Etapa del método científico en la que nos fijamos en un fenómeno y nos hacemos una pregunta."
+  },
+  {
+   "n": 12,
+   "dir": "H",
+   "f": 9,
+   "c": 1,
+   "p": "NOTACION",
+   "t": "notación",
+   "d": "<strong>«… científica»</strong>: Forma de escribir un número como otro entre 1 y 10 (sin llegar a 10) multiplicado por una potencia de 10."
+  },
+  {
+   "n": 15,
+   "dir": "H",
+   "f": 11,
+   "c": 3,
+   "p": "CUANTITATIVA",
+   "t": "cuantitativa",
+   "d": "<strong>«Propiedad …»</strong>: Propiedad que se puede medir y se expresa con un número y una unidad."
+  },
+  {
+   "n": 16,
+   "dir": "H",
+   "f": 12,
+   "c": 14,
+   "p": "MASA",
+   "t": "masa",
+   "d": "Cantidad de materia que tiene un cuerpo. Su unidad en el SI es el kilogramo (kg)."
+  },
+  {
+   "n": 17,
+   "dir": "H",
+   "f": 13,
+   "c": 0,
+   "p": "HIPOTESIS",
+   "t": "hipótesis",
+   "d": "Posible explicación de un fenómeno que se puede comprobar."
+  },
+  {
+   "n": 18,
+   "dir": "H",
+   "f": 15,
+   "c": 5,
+   "p": "MATERIA",
+   "t": "materia",
+   "d": "Todo aquello que tiene masa y ocupa un volumen."
+  },
+  {
+   "n": 19,
+   "dir": "H",
+   "f": 17,
+   "c": 0,
+   "p": "MAGNITUD",
+   "t": "magnitud",
+   "d": "Propiedad de la materia que se puede medir."
+  },
+  {
+   "n": 1,
+   "dir": "V",
+   "f": 0,
+   "c": 3,
+   "p": "EXPERIMENTACION",
+   "t": "experimentación",
+   "d": "Etapa del método científico en la que se realizan experimentos para comprobar la hipótesis."
+  },
+  {
+   "n": 2,
+   "dir": "V",
+   "f": 0,
+   "c": 6,
+   "p": "COMUNICACION",
+   "t": "comunicación",
+   "d": "<strong>«… de resultados»</strong>: Etapa del método científico en la que se dan a conocer los resultados."
+  },
+  {
+   "n": 3,
+   "dir": "V",
+   "f": 0,
+   "c": 8,
+   "p": "CONVERSION",
+   "t": "conversión",
+   "d": "<strong>«Factor de …»</strong>: Fracción con el mismo valor arriba y abajo, en unidades distintas, que sirve para cambiar de unidad."
+  },
+  {
+   "n": 4,
+   "dir": "V",
+   "f": 0,
+   "c": 16,
+   "p": "FISICA",
+   "t": "física",
+   "d": "Ciencia que estudia los fenómenos en los que no cambia la naturaleza de las sustancias."
+  },
+  {
+   "n": 5,
+   "dir": "V",
+   "f": 1,
+   "c": 10,
+   "p": "VOLUMEN",
+   "t": "volumen",
+   "d": "Espacio que ocupa un cuerpo."
+  },
+  {
+   "n": 7,
+   "dir": "V",
+   "f": 2,
+   "c": 0,
+   "p": "METODO",
+   "t": "método",
+   "d": "<strong>«… científico»</strong>: Conjunto de pasos ordenados que siguen los científicos para investigar."
+  },
+  {
+   "n": 8,
+   "dir": "V",
+   "f": 4,
+   "c": 12,
+   "p": "SUBMULTIPLO",
+   "t": "submúltiplo",
+   "d": "Unidad menor que la unidad principal: deci, centi, mili."
+  },
+  {
+   "n": 9,
+   "dir": "V",
+   "f": 4,
+   "c": 14,
+   "p": "PICTOGRAMA",
+   "t": "pictograma",
+   "d": "<strong>«… de peligro»</strong>: Rombo rojo con un dibujo negro que avisa del peligro de un producto químico."
+  },
+  {
+   "n": 13,
+   "dir": "V",
+   "f": 9,
+   "c": 10,
+   "p": "ANALISIS",
+   "t": "análisis",
+   "d": "<strong>«… de resultados»</strong>: Etapa del método científico en la que se organizan los datos en tablas y gráficas y se sacan conclusiones."
+  },
+  {
+   "n": 14,
+   "dir": "V",
+   "f": 11,
+   "c": 1,
+   "p": "QUIMICA",
+   "t": "química",
+   "d": "Ciencia que estudia la composición de la materia y los cambios en los que unas sustancias se transforman en otras."
+  }
+ ]
+}

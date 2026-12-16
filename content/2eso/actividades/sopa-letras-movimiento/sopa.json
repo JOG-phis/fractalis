@@ -1,0 +1,231 @@
+{
+ "tema": "El movimiento",
+ "filas": [
+  "TNEGATIVADVDECD",
+  "RANLEMCTAEEUIDI",
+  "TCCOIEEEASLGTIS",
+  "IRUENPRDCPOEVNT",
+  "OIERLDTEILCÑVSA",
+  "SYNPVEXIOAIAPTN",
+  "URTMOIRRCZMTAAC",
+  "ADRTRSLAUAESRNI",
+  "SSOSDUOICMTSATA",
+  "CIRCULARNIRIBAA",
+  "NSORIGENXEOAOND",
+  "OCPOSICIONANLER",
+  "CIETRAYECTORIAE",
+  "MOVIMIENTODICPL",
+  "IPLRECTILINEAME"
+ ],
+ "palabras": [
+  {
+   "p": "NEGATIVA",
+   "t": "negativa",
+   "d": "<strong>«Velocidad …»</strong>: Velocidad de un cuerpo que se mueve en el sentido en que disminuyen las posiciones.",
+   "pos": [
+    0,
+    1,
+    0,
+    8
+   ]
+  },
+  {
+   "p": "MOVIMIENTO",
+   "t": "movimiento",
+   "d": "Cambio de la posición de un cuerpo con el tiempo respecto a un sistema de referencia.",
+   "pos": [
+    13,
+    0,
+    13,
+    9
+   ]
+  },
+  {
+   "p": "RECTILÍNEA",
+   "t": "rectilínea",
+   "d": "<strong>«Trayectoria …»</strong>: Trayectoria con forma de línea recta.",
+   "pos": [
+    14,
+    3,
+    14,
+    12
+   ]
+  },
+  {
+   "p": "PARABÓLICA",
+   "t": "parabólica",
+   "d": "<strong>«Trayectoria …»</strong>: Trayectoria con forma de parábola, como la de un balón lanzado.",
+   "pos": [
+    5,
+    12,
+    14,
+    12
+   ]
+  },
+  {
+   "p": "TRAYECTORIA",
+   "t": "trayectoria",
+   "d": "Línea que dibuja un cuerpo al moverse.",
+   "pos": [
+    12,
+    3,
+    12,
+    13
+   ]
+  },
+  {
+   "p": "REPOSO",
+   "t": "reposo",
+   "d": "Estado de un cuerpo cuya posición no cambia respecto a un sistema de referencia.",
+   "pos": [
+    3,
+    1,
+    8,
+    6
+   ]
+  },
+  {
+   "p": "ELÍPTICA",
+   "t": "elíptica",
+   "d": "<strong>«Trayectoria …»</strong>: Trayectoria con forma de elipse, como la de los planetas.",
+   "pos": [
+    0,
+    2,
+    7,
+    9
+   ]
+  },
+  {
+   "p": "MRUA",
+   "t": "MRUA",
+   "d": "Movimiento rectilíneo uniformemente acelerado: trayectoria recta y aceleración constante.",
+   "pos": [
+    6,
+    3,
+    9,
+    6
+   ]
+  },
+  {
+   "p": "ACELERACIÓN",
+   "t": "aceleración",
+   "d": "Magnitud que indica cuánto cambia la velocidad en cada unidad de tiempo. Se mide en m/s<sup>2</sup>.",
+   "pos": [
+    1,
+    1,
+    11,
+    11
+   ]
+  },
+  {
+   "p": "DISTANCIA",
+   "t": "distancia",
+   "d": "<strong>«… recorrida»</strong>: Longitud total del camino que sigue un cuerpo al moverse.",
+   "pos": [
+    0,
+    14,
+    8,
+    14
+   ]
+  },
+  {
+   "p": "POSICIÓN",
+   "t": "posición",
+   "d": "Lugar en el que está un cuerpo respecto al origen del sistema de referencia.",
+   "pos": [
+    11,
+    2,
+    11,
+    9
+   ]
+  },
+  {
+   "p": "CIRCULAR",
+   "t": "circular",
+   "d": "<strong>«Trayectoria …»</strong>: Trayectoria con forma de circunferencia.",
+   "pos": [
+    9,
+    0,
+    9,
+    7
+   ]
+  },
+  {
+   "p": "VELOCÍMETRO",
+   "t": "velocímetro",
+   "d": "Aparato que marca la velocidad instantánea de un vehículo.",
+   "pos": [
+    0,
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "p": "MEDIA",
+   "t": "media",
+   "d": "<strong>«Velocidad …»</strong>: Distancia recorrida dividida entre el tiempo empleado.",
+   "pos": [
+    1,
+    5,
+    5,
+    9
+   ]
+  },
+  {
+   "p": "CURVILÍNEA",
+   "t": "curvilínea",
+   "d": "<strong>«Trayectoria …»</strong>: Trayectoria con forma de línea curva.",
+   "pos": [
+    2,
+    1,
+    11,
+    10
+   ]
+  },
+  {
+   "p": "DESPLAZAMIENTO",
+   "t": "desplazamiento",
+   "d": "Diferencia entre la posición final y la posición inicial de un cuerpo.",
+   "pos": [
+    0,
+    9,
+    13,
+    9
+   ]
+  },
+  {
+   "p": "INSTANTÁNEA",
+   "t": "instantánea",
+   "d": "<strong>«Velocidad …»</strong>: Velocidad de un cuerpo en un momento concreto.",
+   "pos": [
+    2,
+    13,
+    12,
+    13
+   ]
+  },
+  {
+   "p": "ORIGEN",
+   "t": "origen",
+   "d": "Punto del sistema de referencia desde el que se miden las posiciones.",
+   "pos": [
+    10,
+    2,
+    10,
+    7
+   ]
+  },
+  {
+   "p": "ENCUENTRO",
+   "t": "encuentro",
+   "d": "<strong>«Punto de …»</strong>: Posición en la que coinciden dos cuerpos en el mismo instante.",
+   "pos": [
+    0,
+    2,
+    8,
+    2
+   ]
+  }
+ ]
+}

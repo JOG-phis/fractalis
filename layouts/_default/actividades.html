@@ -1,7 +1,7 @@
 {{- /*
   Listado de la sección «Actividades» con filtros por tipo y por tema.
   Se activa con  layout: "actividades"  en el _index.md de la sección.
-  Cada actividad declara en su front matter:  clase: "ejercicios" | "breakouts" | "lecturas" | "practicas" | "simulaciones" | "tareas" | "proyectos"
+  Cada actividad declara en su front matter:  clase: "ejercicios" | "breakouts" | "lecturas" | "practicas" | "simulaciones" | "tareas" | "pasatiempos" | "proyectos"
   y  tema: <número>. Los filtros funcionan en el navegador y se pueden enlazar: ?tipo=breakouts&tema=3
 */ -}}
 {{ define "main" }}
@@ -13,6 +13,7 @@
     (dict "id" "practicas"    "nombre" (i18n "fractalis.filtro_practicas"))
     (dict "id" "simulaciones" "nombre" (i18n "fractalis.filtro_simulaciones"))
     (dict "id" "tareas"       "nombre" (i18n "fractalis.filtro_tareas"))
+    (dict "id" "pasatiempos"  "nombre" (i18n "fractalis.filtro_pasatiempos"))
     (dict "id" "proyectos"    "nombre" (i18n "fractalis.filtro_proyectos")) -}}
 {{- $nombreClase := dict -}}
 {{- range $clases }}{{ $nombreClase = merge $nombreClase (dict .id .nombre) }}{{ end -}}

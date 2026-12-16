@@ -1,0 +1,231 @@
+{
+ "tema": "Los estados de la materia",
+ "filas": [
+  "ICPAKEVSAOENINI",
+  "ZIOATELMDAXTSDB",
+  "REOMSRLALOPCAAQ",
+  "TSPCPCAVSOARCDE",
+  "EVAPORACIONOEUB",
+  "MORSKNELCNSGDYU",
+  "PLTAOGDSJIINELL",
+  "EUIAOLEEIZOOLIL",
+  "RMCFUSIONONNDQI",
+  "AEUAOAADMSNIOUC",
+  "TNLNETRBORAOEII",
+  "ULATMOSFERACRDO",
+  "RAGASUBLIMACION",
+  "AUGVAPORIZACION",
+  "OSOLIDIFICACION"
+ ],
+ "palabras": [
+  {
+   "p": "SUBLIMACIÓN",
+   "t": "sublimación",
+   "d": "Paso directo de sólido a gas.",
+   "pos": [
+    12,
+    4,
+    12,
+    14
+   ]
+  },
+  {
+   "p": "EBULLICIÓN",
+   "t": "ebullición",
+   "d": "Vaporización que se produce en todo el líquido, a una temperatura fija.",
+   "pos": [
+    3,
+    14,
+    12,
+    14
+   ]
+  },
+  {
+   "p": "ATRACCIÓN",
+   "t": "atracción",
+   "d": "<strong>«Fuerzas de …»</strong>: Fuerzas que mantienen unidas las partículas de la materia.",
+   "pos": [
+    0,
+    3,
+    8,
+    11
+   ]
+  },
+  {
+   "p": "KELVIN",
+   "t": "kelvin",
+   "d": "<strong>«Escala …»</strong>: Escala de temperatura del SI. Empieza en el cero absoluto: <em>T</em> (K) = <em>T</em> (°C) + 273.",
+   "pos": [
+    0,
+    4,
+    5,
+    9
+   ]
+  },
+  {
+   "p": "LÍQUIDO",
+   "t": "líquido",
+   "d": "Estado de la materia con volumen propio pero sin forma propia.",
+   "pos": [
+    6,
+    13,
+    12,
+    13
+   ]
+  },
+  {
+   "p": "GAS",
+   "t": "gas",
+   "d": "Estado de la materia sin forma ni volumen propios, con las partículas muy separadas.",
+   "pos": [
+    12,
+    2,
+    12,
+    4
+   ]
+  },
+  {
+   "p": "ATMÓSFERA",
+   "t": "atmósfera",
+   "d": "Unidad de presión: 1 atm = 760 mmHg = 101 325 Pa.",
+   "pos": [
+    11,
+    2,
+    11,
+    10
+   ]
+  },
+  {
+   "p": "EVAPORACIÓN",
+   "t": "evaporación",
+   "d": "Vaporización que se produce solo en la superficie del líquido, a cualquier temperatura.",
+   "pos": [
+    4,
+    0,
+    4,
+    10
+   ]
+  },
+  {
+   "p": "COMPRESIÓN",
+   "t": "compresión",
+   "d": "Reducción del volumen de un cuerpo al empujarlo. Solo los gases se comprimen fácilmente.",
+   "pos": [
+    0,
+    1,
+    9,
+    10
+   ]
+  },
+  {
+   "p": "SOLIDIFICACIÓN",
+   "t": "solidificación",
+   "d": "Paso de líquido a sólido.",
+   "pos": [
+    14,
+    1,
+    14,
+    14
+   ]
+  },
+  {
+   "p": "FUSIÓN",
+   "t": "fusión",
+   "d": "Paso de sólido a líquido.",
+   "pos": [
+    8,
+    3,
+    8,
+    8
+   ]
+  },
+  {
+   "p": "VOLUMEN",
+   "t": "volumen",
+   "d": "Espacio que ocupa un cuerpo. En un gas, coincide con el del recipiente.",
+   "pos": [
+    4,
+    1,
+    10,
+    1
+   ]
+  },
+  {
+   "p": "PARTÍCULA",
+   "t": "partícula",
+   "d": "Cada uno de los componentes diminutos que forman la materia.",
+   "pos": [
+    3,
+    2,
+    11,
+    2
+   ]
+  },
+  {
+   "p": "VAPORIZACIÓN",
+   "t": "vaporización",
+   "d": "Paso de líquido a gas. Puede ser por evaporación o por ebullición.",
+   "pos": [
+    13,
+    3,
+    13,
+    14
+   ]
+  },
+  {
+   "p": "PASCAL",
+   "t": "pascal",
+   "d": "Unidad de presión del Sistema Internacional.",
+   "pos": [
+    0,
+    2,
+    5,
+    7
+   ]
+  },
+  {
+   "p": "CONDENSACIÓN",
+   "t": "condensación",
+   "d": "Paso de gas a líquido.",
+   "pos": [
+    3,
+    3,
+    14,
+    14
+   ]
+  },
+  {
+   "p": "TEMPERATURA",
+   "t": "temperatura",
+   "d": "Magnitud que indica lo rápido que se mueven las partículas de una sustancia.",
+   "pos": [
+    3,
+    0,
+    13,
+    0
+   ]
+  },
+  {
+   "p": "EXPANSIÓN",
+   "t": "expansión",
+   "d": "Tendencia de un gas a ocupar todo el espacio del que dispone.",
+   "pos": [
+    0,
+    10,
+    8,
+    10
+   ]
+  },
+  {
+   "p": "SÓLIDO",
+   "t": "sólido",
+   "d": "Estado de la materia con forma y volumen propios.",
+   "pos": [
+    5,
+    3,
+    10,
+    8
+   ]
+  }
+ ]
+}

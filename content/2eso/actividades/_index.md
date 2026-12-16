@@ -1,8 +1,8 @@
 ---
 title: "Actividades de 2º ESO"
 linkTitle: "Actividades"
-description: "Ejercicios, breakouts, lecturas, prácticas de laboratorio, simulaciones, tareas y proyectos para trabajar cada tema. Usa los filtros para encontrar lo que buscas."
-summary: "Ejercicios, breakouts, lecturas, prácticas de laboratorio, simulaciones, tareas y proyectos para trabajar cada tema. Usa los filtros para encontrar lo que buscas."
+description: "Ejercicios, breakouts, lecturas, prácticas de laboratorio, simulaciones, tareas, pasatiempos y proyectos para trabajar cada tema. Usa los filtros para encontrar lo que buscas."
+summary: "Ejercicios, breakouts, lecturas, prácticas de laboratorio, simulaciones, tareas, pasatiempos y proyectos para trabajar cada tema. Usa los filtros para encontrar lo que buscas."
 showSummary: true
 showDate: false
 weight: 20

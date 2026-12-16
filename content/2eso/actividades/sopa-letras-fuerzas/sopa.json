@@ -1,0 +1,241 @@
+{
+ "tema": "Las fuerzas",
+ "filas": [
+  "RAEUMUPESOOEEK",
+  "OEKVECTOROOTIB",
+  "ZMSRONEWTONENR",
+  "ADDIARECMERLEU",
+  "MOEISCASAUNERJ",
+  "ISPFNTGPSONCCU",
+  "EAFNOAERASUTIL",
+  "NIBUBRMNALLRAA",
+  "TARMEOMOCVAOUD",
+  "OCALARGAMIENTO",
+  "MEZEOEZCCEADCZ",
+  "UPOLEAOAAITTAA",
+  "AEQUILIBRIORSD",
+  "OKAAEOOCIMANOO"
+ ],
+ "palabras": [
+  {
+   "p": "RESISTENCIA",
+   "t": "resistencia",
+   "d": "En una máquina simple, la fuerza que queremos vencer.",
+   "pos": [
+    0,
+    0,
+    10,
+    10
+   ]
+  },
+  {
+   "p": "POLEA",
+   "t": "polea",
+   "d": "Rueda con un canal por el que pasa una cuerda.",
+   "pos": [
+    11,
+    1,
+    11,
+    5
+   ]
+  },
+  {
+   "p": "MASA",
+   "t": "masa",
+   "d": "Cantidad de materia de un cuerpo. Se mide en kilogramos.",
+   "pos": [
+    3,
+    8,
+    6,
+    8
+   ]
+  },
+  {
+   "p": "ROZAMIENTO",
+   "t": "rozamiento",
+   "d": "Fuerza de contacto que se opone al movimiento de un cuerpo sobre otro.",
+   "pos": [
+    0,
+    0,
+    9,
+    0
+   ]
+  },
+  {
+   "p": "FUERZA",
+   "t": "fuerza",
+   "d": "Acción capaz de deformar un cuerpo o de cambiar su movimiento.",
+   "pos": [
+    6,
+    2,
+    11,
+    7
+   ]
+  },
+  {
+   "p": "EQUILIBRIO",
+   "t": "equilibrio",
+   "d": "Situación de un cuerpo en el que la fuerza resultante es cero.",
+   "pos": [
+    12,
+    1,
+    12,
+    10
+   ]
+  },
+  {
+   "p": "VECTOR",
+   "t": "vector",
+   "d": "Flecha con la que se representa una fuerza.",
+   "pos": [
+    1,
+    3,
+    1,
+    8
+   ]
+  },
+  {
+   "p": "DEFORMACIÓN",
+   "t": "deformación",
+   "d": "Cambio de forma de un cuerpo por la acción de una fuerza.",
+   "pos": [
+    3,
+    1,
+    13,
+    11
+   ]
+  },
+  {
+   "p": "PESO",
+   "t": "peso",
+   "d": "Fuerza con la que la Tierra atrae a un cuerpo.",
+   "pos": [
+    0,
+    6,
+    0,
+    9
+   ]
+  },
+  {
+   "p": "ALARGAMIENTO",
+   "t": "alargamiento",
+   "d": "Lo que se estira un muelle: longitud final menos longitud inicial.",
+   "pos": [
+    9,
+    2,
+    9,
+    13
+   ]
+  },
+  {
+   "p": "IMÁN",
+   "t": "imán",
+   "d": "Cuerpo que atrae el hierro, el níquel y el cobalto.",
+   "pos": [
+    13,
+    8,
+    13,
+    11
+   ]
+  },
+  {
+   "p": "ELECTRÓN",
+   "t": "electrón",
+   "d": "Partícula muy pequeña con carga eléctrica negativa.",
+   "pos": [
+    2,
+    11,
+    9,
+    11
+   ]
+  },
+  {
+   "p": "POTENCIA",
+   "t": "potencia",
+   "d": "En una máquina simple, la fuerza que hacemos nosotros.",
+   "pos": [
+    0,
+    6,
+    7,
+    13
+   ]
+  },
+  {
+   "p": "GRAVEDAD",
+   "t": "gravedad",
+   "d": "Fuerza de atracción de la Tierra (o de otro astro) sobre los cuerpos.",
+   "pos": [
+    5,
+    6,
+    12,
+    13
+   ]
+  },
+  {
+   "p": "PALANCA",
+   "t": "palanca",
+   "d": "Barra rígida que puede girar alrededor de un punto de apoyo.",
+   "pos": [
+    5,
+    7,
+    11,
+    13
+   ]
+  },
+  {
+   "p": "BRÚJULA",
+   "t": "brújula",
+   "d": "Aparato con una aguja imantada que siempre señala hacia el norte.",
+   "pos": [
+    1,
+    13,
+    7,
+    13
+   ]
+  },
+  {
+   "p": "BRAZO",
+   "t": "brazo",
+   "d": "Distancia desde el punto de apoyo de una palanca hasta el punto donde actúa una fuerza.",
+   "pos": [
+    7,
+    2,
+    11,
+    2
+   ]
+  },
+  {
+   "p": "NEWTON",
+   "t": "newton",
+   "d": "Unidad de fuerza del Sistema Internacional (N).",
+   "pos": [
+    2,
+    5,
+    2,
+    10
+   ]
+  },
+  {
+   "p": "DINAMÓMETRO",
+   "t": "dinamómetro",
+   "d": "Aparato con un muelle que sirve para medir fuerzas.",
+   "pos": [
+    3,
+    2,
+    13,
+    12
+   ]
+  },
+  {
+   "p": "INERCIA",
+   "t": "inercia",
+   "d": "Tendencia de los cuerpos a seguir en reposo o moviéndose igual. Es mayor cuanta más masa tienen.",
+   "pos": [
+    1,
+    12,
+    7,
+    12
+   ]
+  }
+ ]
+}

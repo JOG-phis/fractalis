@@ -1,0 +1,231 @@
+{
+ "tema": "Los cambios químicos",
+ "filas": [
+  "ÑSEROVELOCIDADR",
+  "ACXCEXPASNADICE",
+  "OFOTOSINTESISOA",
+  "YETPDMPDEQESCMC",
+  "ERERREBIAAIESBT",
+  "CMREADFURCANEUI",
+  "OEMCNXAISAIUNSV",
+  "LNIIYZITCTCOETO",
+  "ITCPREIDOAIINIS",
+  "SAAILISMGMZBOOO",
+  "ICATALIZADORLNU",
+  "OITACOMBURENTEL",
+  "NOIDMOLECULAOIR",
+  "ENDOTERMICASQEA",
+  "SAOEPRODUCTOSEÑ"
+ ],
+ "palabras": [
+  {
+   "p": "COLISIONES",
+   "t": "colisiones",
+   "d": "<strong>«Teoría de …»</strong>: Modelo que explica las reacciones mediante choques entre partículas.",
+   "pos": [
+    5,
+    0,
+    14,
+    0
+   ]
+  },
+  {
+   "p": "ENDOTÉRMICA",
+   "t": "endotérmica",
+   "d": "Reacción que absorbe calor.",
+   "pos": [
+    13,
+    0,
+    13,
+    10
+   ]
+  },
+  {
+   "p": "REACTIVOS",
+   "t": "reactivos",
+   "d": "Sustancias iniciales de una reacción química.",
+   "pos": [
+    0,
+    14,
+    8,
+    14
+   ]
+  },
+  {
+   "p": "PRODUCTOS",
+   "t": "productos",
+   "d": "Sustancias nuevas que se forman en una reacción química.",
+   "pos": [
+    14,
+    4,
+    14,
+    12
+   ]
+  },
+  {
+   "p": "OXIDACIÓN",
+   "t": "oxidación",
+   "d": "Reacción de un metal con el oxígeno, como la que cubre el hierro de una capa rojiza.",
+   "pos": [
+    0,
+    4,
+    8,
+    12
+   ]
+  },
+  {
+   "p": "MOLÉCULA",
+   "t": "molécula",
+   "d": "Grupo de átomos unidos, como el H<sub>2</sub>O.",
+   "pos": [
+    12,
+    4,
+    12,
+    11
+   ]
+  },
+  {
+   "p": "EFICAZ",
+   "t": "eficaz",
+   "d": "<strong>«Choque …»</strong>: Choque entre partículas con suficiente energía y bien orientadas, que produce una reacción.",
+   "pos": [
+    4,
+    5,
+    9,
+    10
+   ]
+  },
+  {
+   "p": "COMBUSTIÓN",
+   "t": "combustión",
+   "d": "Reacción de un combustible con el oxígeno que desprende luz y calor.",
+   "pos": [
+    1,
+    13,
+    10,
+    13
+   ]
+  },
+  {
+   "p": "FERMENTACIÓN",
+   "t": "fermentación",
+   "d": "Reacción producida por levaduras o bacterias que transforman los azúcares.",
+   "pos": [
+    2,
+    1,
+    13,
+    1
+   ]
+  },
+  {
+   "p": "ENZIMA",
+   "t": "enzima",
+   "d": "Sustancia de los seres vivos que actúa como catalizador.",
+   "pos": [
+    5,
+    3,
+    10,
+    8
+   ]
+  },
+  {
+   "p": "ÁTOMO",
+   "t": "átomo",
+   "d": "Partícula más pequeña de un elemento.",
+   "pos": [
+    6,
+    6,
+    10,
+    10
+   ]
+  },
+  {
+   "p": "RESPIRACIÓN",
+   "t": "respiración",
+   "d": "Reacción en la que las células obtienen energía de la glucosa usando oxígeno.",
+   "pos": [
+    0,
+    3,
+    10,
+    13
+   ]
+  },
+  {
+   "p": "CATALIZADOR",
+   "t": "catalizador",
+   "d": "Sustancia que hace más rápida una reacción sin gastarse en ella.",
+   "pos": [
+    10,
+    1,
+    10,
+    11
+   ]
+  },
+  {
+   "p": "COMBURENTE",
+   "t": "comburente",
+   "d": "Sustancia que hace posible la combustión. Normalmente es el oxígeno del aire.",
+   "pos": [
+    11,
+    4,
+    11,
+    13
+   ]
+  },
+  {
+   "p": "VELOCIDAD",
+   "t": "velocidad",
+   "d": "<strong>«… de reacción»</strong>: Rapidez con la que los reactivos se transforman en productos.",
+   "pos": [
+    0,
+    5,
+    0,
+    13
+   ]
+  },
+  {
+   "p": "PRECIPITADO",
+   "t": "precipitado",
+   "d": "Sólido que se forma en una reacción entre líquidos y se deposita en el fondo.",
+   "pos": [
+    3,
+    3,
+    13,
+    3
+   ]
+  },
+  {
+   "p": "COMBUSTIBLE",
+   "t": "combustible",
+   "d": "Sustancia que arde al reaccionar con el oxígeno, como la madera o el butano.",
+   "pos": [
+    1,
+    3,
+    11,
+    13
+   ]
+  },
+  {
+   "p": "FOTOSÍNTESIS",
+   "t": "fotosíntesis",
+   "d": "Reacción en la que las plantas fabrican glucosa y liberan oxígeno usando la luz del sol.",
+   "pos": [
+    2,
+    1,
+    2,
+    12
+   ]
+  },
+  {
+   "p": "EXOTÉRMICA",
+   "t": "exotérmica",
+   "d": "Reacción que desprende calor.",
+   "pos": [
+    0,
+    2,
+    9,
+    2
+   ]
+  }
+ ]
+}

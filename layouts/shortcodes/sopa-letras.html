@@ -1,0 +1,8 @@
+{{- /*
+  Sopa de letras interactiva. Uso (en la página de la actividad, con  layout: "app"):  {{< sopa-letras >}}
+  Datos: sopa.json, en la carpeta de la actividad (lo genera tools/sopa_letras.py a partir del .tex de Recursos).
+  Juego: assets/js/sopa-letras.js · Estilos: assets/css/pasatiempos.css · Textos: i18n (fractalis.pas_* y fractalis.sopa_*).
+  Con  ?lista=1  en la dirección, se abre con la lista de palabras a la vista (la versión B del PDF).
+*/ -}}
+{{- partial "fractalis/pasatiempo.html" (dict "pagina" .Page "datos" "sopa.json" "script" "sopa_letras.py" "clase" "sopa" "js" "sopa-letras.js"
+    "textos" (slice "tablero" "definicion" "definiciones" "pista1" "pista2" "otra" "nada" "ya" "guardadas" "no" "fin_titulo" "fin")) -}}

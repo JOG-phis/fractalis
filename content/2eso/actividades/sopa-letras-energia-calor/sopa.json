@@ -1,0 +1,231 @@
+{
+ "tema": "La energía y el calor",
+ "filas": [
+  "AJCZTERMOMETROE",
+  "IFAOGEODNERODME",
+  "SLOLNMMPJULIOOS",
+  "LFNTCVRPGNORNNG",
+  "AAEROGENERADORX",
+  "NREENVCCAREAZND",
+  "TARNTEOACFAOMDI",
+  "EKEORPNLLIOTSDL",
+  "EUNGARDETOOSUEA",
+  "OCOPCEUNRARNIRT",
+  "EEVUCSCEAGIIBLA",
+  "SRADIACIONICALC",
+  "EFBAOBIOMASAADI",
+  "OSLINCONDUCTORO",
+  "AKELVINENTBABAN"
+ ],
+ "palabras": [
+  {
+   "p": "RADIACIÓN",
+   "t": "radiación",
+   "d": "Propagación del calor sin necesidad de materia, como el calor que nos llega del Sol.",
+   "pos": [
+    11,
+    1,
+    11,
+    9
+   ]
+  },
+  {
+   "p": "CALORÍA",
+   "t": "caloría",
+   "d": "Unidad de energía que se usa sobre todo para el calor: 1 cal = 4,18 J.",
+   "pos": [
+    5,
+    6,
+    11,
+    12
+   ]
+  },
+  {
+   "p": "RENOVABLE",
+   "t": "renovable",
+   "d": "<strong>«Fuente …»</strong>: Fuente de energía que no se agota: Sol, viento, agua, biomasa, calor de la Tierra y mar.",
+   "pos": [
+    6,
+    2,
+    14,
+    2
+   ]
+  },
+  {
+   "p": "FOTOVOLTAICA",
+   "t": "fotovoltaica",
+   "d": "<strong>«Placa …»</strong>: Panel que transforma la luz del Sol directamente en electricidad.",
+   "pos": [
+    1,
+    1,
+    12,
+    12
+   ]
+  },
+  {
+   "p": "ENERGÍA",
+   "t": "energía",
+   "d": "Capacidad de los cuerpos para producir cambios.",
+   "pos": [
+    6,
+    5,
+    12,
+    11
+   ]
+  },
+  {
+   "p": "DILATACIÓN",
+   "t": "dilatación",
+   "d": "Aumento del tamaño de un cuerpo cuando se calienta.",
+   "pos": [
+    5,
+    14,
+    14,
+    14
+   ]
+  },
+  {
+   "p": "FÓSIL",
+   "t": "fósil",
+   "d": "<strong>«Combustible …»</strong>: Carbón, petróleo o gas natural, formados hace millones de años con restos de seres vivos.",
+   "pos": [
+    6,
+    9,
+    10,
+    13
+   ]
+  },
+  {
+   "p": "CONDUCCIÓN",
+   "t": "conducción",
+   "d": "Propagación del calor de partícula a partícula, típica de los sólidos.",
+   "pos": [
+    5,
+    6,
+    14,
+    6
+   ]
+  },
+  {
+   "p": "AEROGENERADOR",
+   "t": "aerogenerador",
+   "d": "Máquina que transforma la energía del viento en electricidad.",
+   "pos": [
+    4,
+    1,
+    4,
+    13
+   ]
+  },
+  {
+   "p": "KELVIN",
+   "t": "kelvin",
+   "d": "Unidad de temperatura del Sistema Internacional (K). 0 K es el cero absoluto.",
+   "pos": [
+    14,
+    1,
+    14,
+    6
+   ]
+  },
+  {
+   "p": "CONVECCIÓN",
+   "t": "convección",
+   "d": "Propagación del calor en los fluidos mediante corrientes: lo caliente sube y lo frío baja.",
+   "pos": [
+    0,
+    2,
+    9,
+    11
+   ]
+  },
+  {
+   "p": "AISLANTE",
+   "t": "aislante",
+   "d": "<strong>«… térmico»</strong>: Material que deja pasar el calor con dificultad, como la madera, el corcho o la lana.",
+   "pos": [
+    0,
+    0,
+    7,
+    0
+   ]
+  },
+  {
+   "p": "JULIO",
+   "t": "julio",
+   "d": "Unidad de energía del Sistema Internacional (J).",
+   "pos": [
+    2,
+    8,
+    2,
+    12
+   ]
+  },
+  {
+   "p": "TERMÓMETRO",
+   "t": "termómetro",
+   "d": "Aparato que sirve para medir la temperatura.",
+   "pos": [
+    0,
+    4,
+    0,
+    13
+   ]
+  },
+  {
+   "p": "CONDUCTOR",
+   "t": "conductor",
+   "d": "<strong>«… térmico»</strong>: Material que deja pasar el calor con facilidad, como los metales.",
+   "pos": [
+    13,
+    5,
+    13,
+    13
+   ]
+  },
+  {
+   "p": "BIOMASA",
+   "t": "biomasa",
+   "d": "Restos de seres vivos (leña, restos de poda, orujillo) que se usan como fuente de energía.",
+   "pos": [
+    12,
+    5,
+    12,
+    11
+   ]
+  },
+  {
+   "p": "TEMPERATURA",
+   "t": "temperatura",
+   "d": "Magnitud que indica lo caliente o frío que está un cuerpo; depende de la velocidad de sus partículas.",
+   "pos": [
+    0,
+    4,
+    10,
+    14
+   ]
+  },
+  {
+   "p": "CONTRACCIÓN",
+   "t": "contracción",
+   "d": "Disminución del tamaño de un cuerpo cuando se enfría.",
+   "pos": [
+    3,
+    4,
+    13,
+    4
+   ]
+  },
+  {
+   "p": "PRESA",
+   "t": "presa",
+   "d": "Muro que corta un río y almacena su agua en un embalse.",
+   "pos": [
+    7,
+    5,
+    11,
+    5
+   ]
+  }
+ ]
+}
