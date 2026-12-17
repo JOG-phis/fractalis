@@ -39,6 +39,8 @@ PALABRAS = {
         'ROCIO HIELO PLATA CLORO CARGA BASES IUPAC BROMO'),
     'reacciones-quimicas': ('CONCENTRACION', 'VELOCIDAD SUBINDICE', 'NIVEL SODIO MASAS ARENA',
         'DENSO MOLES GASES ATOMO LIMON BASES LLAMA GRAVE'),
+    'electricidad-magnetismo': ('INTERRUPTOR', 'AMPERIMETRO ELECTROIMAN', 'METALES MOTORES BATERIA MAGNETO',
+        'OHMIO MASAS CAMPO PESOS CABLE CLAVO SUMAR PLOMO'),
     'energia': ('TRANSFORMADOR', 'CENTRAL ENERGIA', 'ROCAS SOLAR PRESA CLAVE',
         'TERMO MASAS FOSIL MARTE VAPOR BRAZO FOCOS ACERO'),
 }
@@ -164,10 +166,14 @@ def aerogenerador(p):
     p.circulo(x, y, 60, 0), p.circulo(x, y, 42)
 
 
+def rayo(p):
+    p.poligono([(660, 40), (395, 400), (570, 400), (500, 670), (805, 270), (625, 270), (745, 40)])
+
+
 DIBUJOS = {'ciencia-medida': lupa, 'estados-materia': gota, 'sistemas-materiales': matraz, 'cambios-quimicos': llama,
            'movimiento': cronometro, 'fuerzas': muelle, 'energia-calor': sol,
            'atomo-energia-nuclear': atomo, 'elementos-compuestos': casilla, 'formulacion-inorganica': agua, 'reacciones-quimicas': vaso,
-           'energia': aerogenerador}
+           'electricidad-magnetismo': rayo, 'energia': aerogenerador}
 
 
 def silueta(tema, ancho, alto, escala):

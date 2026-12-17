@@ -22,7 +22,7 @@ import sys
 import unicodedata
 
 VERSIONES = {"": "sopa-letras.pdf", "-lista": "sopa-letras-lista.pdf", "-soluciones": "sopa-letras-soluciones.pdf"}
-GRIEGAS = {"Delta": "Δ", "alpha": "α", "beta": "β", "gamma": "γ", "lambda": "λ", "rho": "ρ", "pi": "π"}
+GRIEGAS = {"Omega": "Ω", "Delta": "Δ", "alpha": "α", "beta": "β", "gamma": "γ", "lambda": "λ", "rho": "ρ", "pi": "π"}
 
 
 class ErrorSopa(Exception):

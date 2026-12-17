@@ -1,0 +1,230 @@
+{
+ "tema": "Electricidad y magnetismo",
+ "filas": [
+  "TISTTAPBRUJULA",
+  "EANRESISTENCIA",
+  "ALUTLNJMNEIUNM",
+  "BLEDEASPEINLTP",
+  "VETCCRMIOLDOEE",
+  "AOOETERPOIUMNR",
+  "AILERRYUENCBSI",
+  "FELTONIAPRCIIM",
+  "UOHMIOAZUTIODE",
+  "SBAIMMEDAXOOAT",
+  "IPARALELORNRDR",
+  "BOBINARTCRNSSO",
+  "LRECEPTOREHUMO",
+  "ELGENERADORONE"
+ ],
+ "palabras": [
+  {
+   "p": "OHMIO",
+   "t": "ohmio",
+   "d": "Unidad de resistencia eléctrica del SI (Ω).",
+   "pos": [
+    8,
+    1,
+    8,
+    5
+   ]
+  },
+  {
+   "p": "AMPERIO",
+   "t": "amperio",
+   "d": "Unidad de intensidad de corriente del SI (A): 1 A = 1 C/s.",
+   "pos": [
+    3,
+    5,
+    9,
+    11
+   ]
+  },
+  {
+   "p": "PARALELO",
+   "t": "paralelo",
+   "d": "<strong>«Conexión en …»</strong>: Conexión en la que los componentes están en ramas distintas y la corriente se divide.",
+   "pos": [
+    10,
+    1,
+    10,
+    8
+   ]
+  },
+  {
+   "p": "TENSIÓN",
+   "t": "tensión",
+   "d": "<strong>«… o voltaje»</strong>: Energía que da el generador a cada culombio de carga. Se mide en voltios (V).",
+   "pos": [
+    0,
+    3,
+    6,
+    9
+   ]
+  },
+  {
+   "p": "ELECTRIZAR",
+   "t": "electrizar",
+   "d": "Hacer que un cuerpo quede con carga eléctrica, por frotamiento, contacto o inducción.",
+   "pos": [
+    1,
+    0,
+    10,
+    9
+   ]
+  },
+  {
+   "p": "ELECTROIMÁN",
+   "t": "electroimán",
+   "d": "Bobina con un núcleo de hierro que atrae el hierro solo mientras pasa la corriente.",
+   "pos": [
+    1,
+    4,
+    11,
+    4
+   ]
+  },
+  {
+   "p": "INDUCCIÓN",
+   "t": "inducción",
+   "d": "<strong>«… electromagnética»</strong>: Producción de una corriente eléctrica mediante un campo magnético que cambia.",
+   "pos": [
+    2,
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "p": "BOBINA",
+   "t": "bobina",
+   "d": "Cable enrollado en muchas vueltas.",
+   "pos": [
+    11,
+    0,
+    11,
+    5
+   ]
+  },
+  {
+   "p": "ALTERNADOR",
+   "t": "alternador",
+   "d": "Aparato que transforma el movimiento en energía eléctrica por inducción electromagnética.",
+   "pos": [
+    2,
+    0,
+    11,
+    9
+   ]
+  },
+  {
+   "p": "GENERADOR",
+   "t": "generador",
+   "d": "Elemento que da energía a las cargas de un circuito, como una pila.",
+   "pos": [
+    13,
+    2,
+    13,
+    10
+   ]
+  },
+  {
+   "p": "CULOMBIO",
+   "t": "culombio",
+   "d": "Unidad de carga eléctrica del SI (C).",
+   "pos": [
+    1,
+    11,
+    8,
+    11
+   ]
+  },
+  {
+   "p": "RESISTENCIA",
+   "t": "resistencia",
+   "d": "<strong>«… eléctrica»</strong>: Dificultad que pone un material al paso de la corriente.",
+   "pos": [
+    1,
+    3,
+    1,
+    13
+   ]
+  },
+  {
+   "p": "FUSIBLE",
+   "t": "fusible",
+   "d": "Hilo fino que se funde y abre el circuito si pasa demasiada corriente.",
+   "pos": [
+    7,
+    0,
+    13,
+    0
+   ]
+  },
+  {
+   "p": "VOLTÍMETRO",
+   "t": "voltímetro",
+   "d": "Aparato que mide la tensión entre dos puntos. Se conecta en paralelo.",
+   "pos": [
+    4,
+    0,
+    13,
+    9
+   ]
+  },
+  {
+   "p": "INTENSIDAD",
+   "t": "intensidad",
+   "d": "<strong>«… de corriente»</strong>: Cantidad de carga que atraviesa un conductor en cada segundo: <em>I</em> = <em>q</em>/<em>t</em>.",
+   "pos": [
+    1,
+    12,
+    10,
+    12
+   ]
+  },
+  {
+   "p": "AMPERÍMETRO",
+   "t": "amperímetro",
+   "d": "Aparato que mide la intensidad de corriente. Se conecta en serie.",
+   "pos": [
+    1,
+    13,
+    11,
+    13
+   ]
+  },
+  {
+   "p": "RECEPTOR",
+   "t": "receptor",
+   "d": "Elemento que transforma la energía eléctrica en otra forma de energía.",
+   "pos": [
+    12,
+    1,
+    12,
+    8
+   ]
+  },
+  {
+   "p": "BRÚJULA",
+   "t": "brújula",
+   "d": "Aguja imantada que gira libremente y señala el norte.",
+   "pos": [
+    0,
+    7,
+    0,
+    13
+   ]
+  },
+  {
+   "p": "INTERRUPTOR",
+   "t": "interruptor",
+   "d": "Elemento que abre o cierra un circuito.",
+   "pos": [
+    0,
+    1,
+    10,
+    11
+   ]
+  }
+ ]
+}

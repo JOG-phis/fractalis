@@ -1,0 +1,178 @@
+{
+ "tema": "Electricidad y magnetismo",
+ "filas": 19,
+ "cols": 19,
+ "palabras": [
+  {
+   "n": 6,
+   "dir": "H",
+   "f": 2,
+   "c": 0,
+   "p": "ELECTROIMAN",
+   "t": "electroimán",
+   "d": "Bobina con un núcleo de hierro que atrae el hierro solo mientras pasa la corriente."
+  },
+  {
+   "n": 8,
+   "dir": "H",
+   "f": 4,
+   "c": 0,
+   "p": "INTERRUPTOR",
+   "t": "interruptor",
+   "d": "Elemento que abre o cierra un circuito."
+  },
+  {
+   "n": 9,
+   "dir": "H",
+   "f": 5,
+   "c": 10,
+   "p": "AMPERIO",
+   "t": "amperio",
+   "d": "Unidad de intensidad de corriente del SI (A): 1 A = 1 C/s."
+  },
+  {
+   "n": 12,
+   "dir": "H",
+   "f": 8,
+   "c": 4,
+   "p": "OHMIO",
+   "t": "ohmio",
+   "d": "Unidad de resistencia eléctrica del SI (Ω)."
+  },
+  {
+   "n": 14,
+   "dir": "H",
+   "f": 10,
+   "c": 11,
+   "p": "CULOMBIO",
+   "t": "culombio",
+   "d": "Unidad de carga eléctrica del SI (C)."
+  },
+  {
+   "n": 15,
+   "dir": "H",
+   "f": 11,
+   "c": 0,
+   "p": "AMPERIMETRO",
+   "t": "amperímetro",
+   "d": "Aparato que mide la intensidad de corriente. Se conecta en serie."
+  },
+  {
+   "n": 18,
+   "dir": "H",
+   "f": 14,
+   "c": 3,
+   "p": "VOLTIMETRO",
+   "t": "voltímetro",
+   "d": "Aparato que mide la tensión entre dos puntos. Se conecta en paralelo."
+  },
+  {
+   "n": 19,
+   "dir": "H",
+   "f": 18,
+   "c": 8,
+   "p": "BRUJULA",
+   "t": "brújula",
+   "d": "Aguja imantada que gira libremente y señala el norte."
+  },
+  {
+   "n": 1,
+   "dir": "V",
+   "f": 0,
+   "c": 2,
+   "p": "ELECTRIZAR",
+   "t": "electrizar",
+   "d": "Hacer que un cuerpo quede con carga eléctrica, por frotamiento, contacto o inducción."
+  },
+  {
+   "n": 2,
+   "dir": "V",
+   "f": 0,
+   "c": 4,
+   "p": "ALTERNADOR",
+   "t": "alternador",
+   "d": "Aparato que transforma el movimiento en energía eléctrica por inducción electromagnética."
+  },
+  {
+   "n": 3,
+   "dir": "V",
+   "f": 0,
+   "c": 10,
+   "p": "GENERADOR",
+   "t": "generador",
+   "d": "Elemento que da energía a las cargas de un circuito, como una pila."
+  },
+  {
+   "n": 4,
+   "dir": "V",
+   "f": 0,
+   "c": 16,
+   "p": "TENSION",
+   "t": "tensión",
+   "d": "<strong>«… o voltaje»</strong>: Energía que da el generador a cada culombio de carga. Se mide en voltios (V)."
+  },
+  {
+   "n": 5,
+   "dir": "V",
+   "f": 1,
+   "c": 0,
+   "p": "RESISTENCIA",
+   "t": "resistencia",
+   "d": "<strong>«… eléctrica»</strong>: Dificultad que pone un material al paso de la corriente."
+  },
+  {
+   "n": 7,
+   "dir": "V",
+   "f": 3,
+   "c": 14,
+   "p": "PARALELO",
+   "t": "paralelo",
+   "d": "<strong>«Conexión en …»</strong>: Conexión en la que los componentes están en ramas distintas y la corriente se divide."
+  },
+  {
+   "n": 10,
+   "dir": "V",
+   "f": 7,
+   "c": 12,
+   "p": "INDUCCION",
+   "t": "inducción",
+   "d": "<strong>«… electromagnética»</strong>: Producción de una corriente eléctrica mediante un campo magnético que cambia."
+  },
+  {
+   "n": 11,
+   "dir": "V",
+   "f": 7,
+   "c": 17,
+   "p": "FUSIBLE",
+   "t": "fusible",
+   "d": "Hilo fino que se funde y abre el circuito si pasa demasiada corriente."
+  },
+  {
+   "n": 13,
+   "dir": "V",
+   "f": 8,
+   "c": 7,
+   "p": "INTENSIDAD",
+   "t": "intensidad",
+   "d": "<strong>«… de corriente»</strong>: Cantidad de carga que atraviesa un conductor en cada segundo: <em>I</em> = <em>q</em>/<em>t</em>."
+  },
+  {
+   "n": 16,
+   "dir": "V",
+   "f": 11,
+   "c": 9,
+   "p": "RECEPTOR",
+   "t": "receptor",
+   "d": "Elemento que transforma la energía eléctrica en otra forma de energía."
+  },
+  {
+   "n": 17,
+   "dir": "V",
+   "f": 13,
+   "c": 4,
+   "p": "BOBINA",
+   "t": "bobina",
+   "d": "Cable enrollado en muchas vueltas."
+  }
+ ]
+}
