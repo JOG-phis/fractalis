@@ -1,0 +1,178 @@
+{
+ "tema": "La energía",
+ "filas": 16,
+ "cols": 17,
+ "palabras": [
+  {
+   "n": 1,
+   "dir": "H",
+   "f": 0,
+   "c": 7,
+   "p": "CINETICA",
+   "t": "cinética",
+   "d": "<strong>«Energía …»</strong>: Energía que tiene un cuerpo por estar en movimiento: <em>E</em><sub>c</sub> = ½ <em>m</em> · <em>v</em><sup>2</sup>."
+  },
+  {
+   "n": 4,
+   "dir": "H",
+   "f": 2,
+   "c": 1,
+   "p": "ENERGIA",
+   "t": "energía",
+   "d": "Capacidad de los cuerpos para producir cambios o realizar un trabajo."
+  },
+  {
+   "n": 6,
+   "dir": "H",
+   "f": 2,
+   "c": 9,
+   "p": "AISLANTE",
+   "t": "aislante",
+   "d": "<strong>«… térmico»</strong>: Material que deja pasar el calor con dificultad, como la madera, el corcho o la lana."
+  },
+  {
+   "n": 7,
+   "dir": "H",
+   "f": 5,
+   "c": 0,
+   "p": "JULIO",
+   "t": "julio",
+   "d": "Unidad de energía y de trabajo del SI: 1 J = 1 N · 1 m."
+  },
+  {
+   "n": 8,
+   "dir": "H",
+   "f": 5,
+   "c": 6,
+   "p": "TEMPERATURA",
+   "t": "temperatura",
+   "d": "Magnitud que indica lo caliente o frío que está un cuerpo; depende de la velocidad de sus partículas."
+  },
+  {
+   "n": 9,
+   "dir": "H",
+   "f": 7,
+   "c": 5,
+   "p": "CONDUCTOR",
+   "t": "conductor",
+   "d": "<strong>«… térmico»</strong>: Material que deja pasar el calor con facilidad, como los metales."
+  },
+  {
+   "n": 11,
+   "dir": "H",
+   "f": 9,
+   "c": 7,
+   "p": "DILATACION",
+   "t": "dilatación",
+   "d": "Aumento del tamaño de un cuerpo cuando se calienta."
+  },
+  {
+   "n": 12,
+   "dir": "H",
+   "f": 10,
+   "c": 1,
+   "p": "VATIO",
+   "t": "vatio",
+   "d": "Unidad de potencia del SI: 1 W = 1 J/s."
+  },
+  {
+   "n": 14,
+   "dir": "H",
+   "f": 11,
+   "c": 7,
+   "p": "RENOVABLE",
+   "t": "renovable",
+   "d": "<strong>«Fuente …»</strong>: Fuente de energía que no se agota: Sol, viento, agua, biomasa, calor de la Tierra y mar."
+  },
+  {
+   "n": 16,
+   "dir": "H",
+   "f": 13,
+   "c": 1,
+   "p": "TRABAJO",
+   "t": "trabajo",
+   "d": "Energía que transfiere una fuerza al desplazar un cuerpo: <em>W</em> = <em>F</em> · <em>d</em>."
+  },
+  {
+   "n": 17,
+   "dir": "H",
+   "f": 15,
+   "c": 1,
+   "p": "FOSIL",
+   "t": "fósil",
+   "d": "<strong>«Combustible …»</strong>: Carbón, petróleo o gas natural, formados hace millones de años con restos de seres vivos."
+  },
+  {
+   "n": 18,
+   "dir": "H",
+   "f": 15,
+   "c": 9,
+   "p": "TURBINA",
+   "t": "turbina",
+   "d": "Rueda con aspas que gira movida por el vapor, el agua o el viento."
+  },
+  {
+   "n": 2,
+   "dir": "V",
+   "f": 0,
+   "c": 10,
+   "p": "EFICIENCIA",
+   "t": "eficiencia",
+   "d": "<strong>«… energética»</strong>: Obtener el mismo resultado gastando menos energía."
+  },
+  {
+   "n": 3,
+   "dir": "V",
+   "f": 1,
+   "c": 3,
+   "p": "KELVIN",
+   "t": "kelvin",
+   "d": "Unidad de temperatura del SI (K). 0 K es el cero absoluto."
+  },
+  {
+   "n": 5,
+   "dir": "V",
+   "f": 2,
+   "c": 7,
+   "p": "ALTERNADOR",
+   "t": "alternador",
+   "d": "Parte de una central eléctrica que transforma el giro de la turbina en energía eléctrica."
+  },
+  {
+   "n": 9,
+   "dir": "V",
+   "f": 7,
+   "c": 5,
+   "p": "CALORIA",
+   "t": "caloría",
+   "d": "Unidad de energía que se usa sobre todo para el calor: 1 cal = 4,18 J."
+  },
+  {
+   "n": 10,
+   "dir": "V",
+   "f": 8,
+   "c": 15,
+   "p": "POTENCIA",
+   "t": "potencia",
+   "d": "Rapidez con la que se realiza un trabajo: <em>P</em> = <em>W</em>/<em>t</em>."
+  },
+  {
+   "n": 13,
+   "dir": "V",
+   "f": 10,
+   "c": 2,
+   "p": "AHORRO",
+   "t": "ahorro",
+   "d": "<strong>«… energético»</strong>: Consumir menos energía, evitando los gastos innecesarios."
+  },
+  {
+   "n": 15,
+   "dir": "V",
+   "f": 11,
+   "c": 11,
+   "p": "VAPOR",
+   "t": "vapor",
+   "d": "<strong>«Caballo de …»</strong>: Unidad de potencia que se usa en los vehículos: 1 CV = 735,5 W."
+  }
+ ]
+}

@@ -1,0 +1,230 @@
+{
+ "tema": "La energía",
+ "filas": [
+  "EUFVAPORIBAZDZ",
+  "TRABAJOFOSILCE",
+  "ECONDUCTORNTAE",
+  "AIRANNEEEPGULO",
+  "ENEELALMSNUROT",
+  "AEBFNTEPRNCBRK",
+  "NTEINOEEJCCIIE",
+  "SIUCIVVRNUENAL",
+  "ECLITJAANELAGV",
+  "XAIEAJOTBARIMI",
+  "EPNNLOSUILDGON",
+  "OLOCAHORROEOIN",
+  "UADILATACIONRA",
+  "JDCAISLANTEOAA"
+ ],
+ "palabras": [
+  {
+   "p": "AHORRO",
+   "t": "ahorro",
+   "d": "<strong>«… energético»</strong>: Consumir menos energía, evitando los gastos innecesarios.",
+   "pos": [
+    11,
+    4,
+    11,
+    9
+   ]
+  },
+  {
+   "p": "DILATACIÓN",
+   "t": "dilatación",
+   "d": "Aumento del tamaño de un cuerpo cuando se calienta.",
+   "pos": [
+    12,
+    2,
+    12,
+    11
+   ]
+  },
+  {
+   "p": "RENOVABLE",
+   "t": "renovable",
+   "d": "<strong>«Fuente …»</strong>: Fuente de energía que no se agota: Sol, viento, agua, biomasa, calor de la Tierra y mar.",
+   "pos": [
+    3,
+    2,
+    11,
+    10
+   ]
+  },
+  {
+   "p": "CINÉTICA",
+   "t": "cinética",
+   "d": "<strong>«Energía …»</strong>: Energía que tiene un cuerpo por estar en movimiento: <em>E</em><sub>c</sub> = ½ <em>m</em> · <em>v</em><sup>2</sup>.",
+   "pos": [
+    2,
+    1,
+    9,
+    1
+   ]
+  },
+  {
+   "p": "TEMPERATURA",
+   "t": "temperatura",
+   "d": "Magnitud que indica lo caliente o frío que está un cuerpo; depende de la velocidad de sus partículas.",
+   "pos": [
+    2,
+    7,
+    12,
+    7
+   ]
+  },
+  {
+   "p": "POTENCIA",
+   "t": "potencia",
+   "d": "Rapidez con la que se realiza un trabajo: <em>P</em> = <em>W</em>/<em>t</em>.",
+   "pos": [
+    0,
+    5,
+    7,
+    12
+   ]
+  },
+  {
+   "p": "EFICIENCIA",
+   "t": "eficiencia",
+   "d": "<strong>«… energética»</strong>: Obtener el mismo resultado gastando menos energía.",
+   "pos": [
+    4,
+    3,
+    13,
+    3
+   ]
+  },
+  {
+   "p": "ENERGÍA",
+   "t": "energía",
+   "d": "Capacidad de los cuerpos para producir cambios o realizar un trabajo.",
+   "pos": [
+    6,
+    7,
+    12,
+    13
+   ]
+  },
+  {
+   "p": "ALTERNADOR",
+   "t": "alternador",
+   "d": "Parte de una central eléctrica que transforma el giro de la turbina en energía eléctrica.",
+   "pos": [
+    3,
+    3,
+    12,
+    12
+   ]
+  },
+  {
+   "p": "TURBINA",
+   "t": "turbina",
+   "d": "Rueda con aspas que gira movida por el vapor, el agua o el viento.",
+   "pos": [
+    2,
+    11,
+    8,
+    11
+   ]
+  },
+  {
+   "p": "KELVIN",
+   "t": "kelvin",
+   "d": "Unidad de temperatura del SI (K). 0 K es el cero absoluto.",
+   "pos": [
+    5,
+    13,
+    10,
+    13
+   ]
+  },
+  {
+   "p": "VAPOR",
+   "t": "vapor",
+   "d": "<strong>«Caballo de …»</strong>: Unidad de potencia que se usa en los vehículos: 1 CV = 735,5 W.",
+   "pos": [
+    0,
+    3,
+    0,
+    7
+   ]
+  },
+  {
+   "p": "TRABAJO",
+   "t": "trabajo",
+   "d": "Energía que transfiere una fuerza al desplazar un cuerpo: <em>W</em> = <em>F</em> · <em>d</em>.",
+   "pos": [
+    1,
+    0,
+    1,
+    6
+   ]
+  },
+  {
+   "p": "CONDUCTOR",
+   "t": "conductor",
+   "d": "<strong>«… térmico»</strong>: Material que deja pasar el calor con facilidad, como los metales.",
+   "pos": [
+    2,
+    1,
+    2,
+    9
+   ]
+  },
+  {
+   "p": "FÓSIL",
+   "t": "fósil",
+   "d": "<strong>«Combustible …»</strong>: Carbón, petróleo o gas natural, formados hace millones de años con restos de seres vivos.",
+   "pos": [
+    1,
+    7,
+    1,
+    11
+   ]
+  },
+  {
+   "p": "CALORÍA",
+   "t": "caloría",
+   "d": "Unidad de energía que se usa sobre todo para el calor: 1 cal = 4,18 J.",
+   "pos": [
+    1,
+    12,
+    7,
+    12
+   ]
+  },
+  {
+   "p": "AISLANTE",
+   "t": "aislante",
+   "d": "<strong>«… térmico»</strong>: Material que deja pasar el calor con dificultad, como la madera, el corcho o la lana.",
+   "pos": [
+    13,
+    3,
+    13,
+    10
+   ]
+  },
+  {
+   "p": "JULIO",
+   "t": "julio",
+   "d": "Unidad de energía y de trabajo del SI: 1 J = 1 N · 1 m.",
+   "pos": [
+    6,
+    8,
+    10,
+    12
+   ]
+  },
+  {
+   "p": "VATIO",
+   "t": "vatio",
+   "d": "Unidad de potencia del SI: 1 W = 1 J/s.",
+   "pos": [
+    7,
+    5,
+    11,
+    9
+   ]
+  }
+ ]
+}

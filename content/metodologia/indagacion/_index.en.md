@@ -1,0 +1,3 @@
+---
+title: "Inquiry-based learning"
+---

@@ -39,6 +39,8 @@ PALABRAS = {
         'ROCIO HIELO PLATA CLORO CARGA BASES IUPAC BROMO'),
     'reacciones-quimicas': ('CONCENTRACION', 'VELOCIDAD SUBINDICE', 'NIVEL SODIO MASAS ARENA',
         'DENSO MOLES GASES ATOMO LIMON BASES LLAMA GRAVE'),
+    'energia': ('TRANSFORMADOR', 'CENTRAL ENERGIA', 'ROCAS SOLAR PRESA CLAVE',
+        'TERMO MASAS FOSIL MARTE VAPOR BRAZO FOCOS ACERO'),
 }
 
 
@@ -152,9 +154,20 @@ def vaso(p):
         p.circulo(x, y, r)
 
 
+def aerogenerador(p):
+    x, y = 600, 300
+    p.poligono([(578, 345), (622, 345), (642, 675), (558, 675)])      # torre
+    for g in (0, 120, 240):      # palas: anchas cerca del buje y en punta
+        c, s = math.cos(math.radians(g)), math.sin(math.radians(g))
+        p.poligono([(x + u * c - v * s, y + u * s + v * c) for u, v in
+                    ((-14, -30), (-52, -90), (-44, -150), (6, -285), (24, -285), (22, -30))])
+    p.circulo(x, y, 60, 0), p.circulo(x, y, 42)
+
+
 DIBUJOS = {'ciencia-medida': lupa, 'estados-materia': gota, 'sistemas-materiales': matraz, 'cambios-quimicos': llama,
            'movimiento': cronometro, 'fuerzas': muelle, 'energia-calor': sol,
-           'atomo-energia-nuclear': atomo, 'elementos-compuestos': casilla, 'formulacion-inorganica': agua, 'reacciones-quimicas': vaso}
+           'atomo-energia-nuclear': atomo, 'elementos-compuestos': casilla, 'formulacion-inorganica': agua, 'reacciones-quimicas': vaso,
+           'energia': aerogenerador}
 
 
 def silueta(tema, ancho, alto, escala):
