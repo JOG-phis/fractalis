@@ -1,0 +1,223 @@
+{
+ "tema": "Formulación inorgánica",
+ "filas": [
+  "GGICXCHBNDIHGCACME",
+  "RIHCOBEDPPNLIGANDO",
+  "OBAIAADERVOAODIRSL",
+  "SXAKDTSNOLXOIERMGB",
+  "IBINARIOGMOAOVSUAA",
+  "OICSCOAOEEAGXVALRR",
+  "CNSDAOECNECSORITSO",
+  "DADINLMAIIITAANINX",
+  "MPLEOLDPTDDTNEOPNP",
+  "APEROXIDOEOEITKLOM",
+  "OIISBLDERSLROILIXN",
+  "AULPTRADICIONALCIL",
+  "UENNFOOARASCRSAADI",
+  "ELECTRONEGATIVIDAD",
+  "OAUMEHIDROXIDONOCI",
+  "ONTINAFRGEUESSNRIZ",
+  "OLÑNAGAIOTERNARIOA",
+  "EOLUAEDRAAKTCNDENR"
+ ],
+ "palabras": [
+  {
+   "p": "TRADICIONAL",
+   "t": "tradicional",
+   "d": "<strong>«Nomenclatura …»</strong>: Usa prefijos y sufijos (hipo-, -oso, -ico, per-, -ito, -ato) según el número de oxidación.",
+   "pos": [
+    11,
+    4,
+    11,
+    14
+   ]
+  },
+  {
+   "p": "HIDRÁCIDO",
+   "t": "hidrácido",
+   "d": "Disolución acuosa de un hidruro de los grupos 16 o 17; se nombra como ácido …-hídrico.",
+   "pos": [
+    1,
+    2,
+    9,
+    10
+   ]
+  },
+  {
+   "p": "PERÓXIDO",
+   "t": "peróxido",
+   "d": "Compuesto con el grupo peroxo O<sub>2</sub><sup>2−</sup>.",
+   "pos": [
+    9,
+    1,
+    9,
+    8
+   ]
+  },
+  {
+   "p": "OXIDACIÓN",
+   "t": "oxidación",
+   "d": "<strong>«Número de …»</strong>: Carga que tendría un átomo si todos sus enlaces fueran iónicos; representa la pérdida o ganancia de electrones.",
+   "pos": [
+    9,
+    16,
+    17,
+    16
+   ]
+  },
+  {
+   "p": "OXOÁCIDO",
+   "t": "oxoácido",
+   "d": "Compuesto ternario formado por hidrógeno, un no metal y oxígeno.",
+   "pos": [
+    2,
+    10,
+    9,
+    10
+   ]
+  },
+  {
+   "p": "OXISAL",
+   "t": "oxisal",
+   "d": "Compuesto ternario formado por un metal y un oxoanión.",
+   "pos": [
+    2,
+    0,
+    7,
+    5
+   ]
+  },
+  {
+   "p": "TERNARIO",
+   "t": "ternario",
+   "d": "<strong>«Compuesto …»</strong>: Compuesto formado por tres elementos.",
+   "pos": [
+    16,
+    9,
+    16,
+    16
+   ]
+  },
+  {
+   "p": "HIDRÓXIDO",
+   "t": "hidróxido",
+   "d": "Compuesto formado por un catión metálico y el anión hidróxido (OH<sup>−</sup>).",
+   "pos": [
+    14,
+    5,
+    14,
+    13
+   ]
+  },
+  {
+   "p": "COMPOSICIÓN",
+   "t": "composición",
+   "d": "<strong>«Nomenclatura de …»</strong>: Indica la proporción de los elementos con prefijos multiplicadores o con números de carga.",
+   "pos": [
+    5,
+    4,
+    15,
+    14
+   ]
+  },
+  {
+   "p": "LIGANDO",
+   "t": "ligando",
+   "d": "Átomo o grupo unido al átomo central (oxido, hidroxido, hidruro).",
+   "pos": [
+    1,
+    11,
+    1,
+    17
+   ]
+  },
+  {
+   "p": "CARGA",
+   "t": "carga",
+   "d": "<strong>«Número de …»</strong>: Carga neta de un ion.",
+   "pos": [
+    0,
+    13,
+    4,
+    17
+   ]
+  },
+  {
+   "p": "OXOANIÓN",
+   "t": "oxoanión",
+   "d": "Anión que deriva de un oxoácido al perder hidrógenos ácidos.",
+   "pos": [
+    4,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "p": "ELECTRONEGATIVIDAD",
+   "t": "electronegatividad",
+   "d": "Tendencia de un átomo a atraer los electrones compartidos en un enlace químico.",
+   "pos": [
+    13,
+    0,
+    13,
+    17
+   ]
+  },
+  {
+   "p": "CATIÓN",
+   "t": "catión",
+   "d": "Ion con carga positiva.",
+   "pos": [
+    1,
+    3,
+    6,
+    8
+   ]
+  },
+  {
+   "p": "MULTIPLICADOR",
+   "t": "multiplicador",
+   "d": "<strong>«Prefijo …»</strong>: Prefijo que indica el número de átomos o grupos (di-, tri-, tetra-…; bis-, tris-, tetrakis-).",
+   "pos": [
+    3,
+    15,
+    15,
+    15
+   ]
+  },
+  {
+   "p": "PROGENITOR",
+   "t": "progenitor",
+   "d": "<strong>«Hidruro …»</strong>: Hidruro de los grupos 13-15 con un nombre específico (metano, silano, fosfano…).",
+   "pos": [
+    1,
+    8,
+    10,
+    8
+   ]
+  },
+  {
+   "p": "HIDRURO",
+   "t": "hidruro",
+   "d": "Combinación binaria del hidrógeno con otro elemento.",
+   "pos": [
+    0,
+    11,
+    6,
+    17
+   ]
+  },
+  {
+   "p": "BINARIO",
+   "t": "binario",
+   "d": "<strong>«Compuesto …»</strong>: Compuesto formado por dos elementos.",
+   "pos": [
+    4,
+    1,
+    4,
+    7
+   ]
+  }
+ ]
+}

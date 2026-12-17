@@ -1,0 +1,178 @@
+{
+ "tema": "Las reacciones químicas",
+ "filas": 16,
+ "cols": 18,
+ "palabras": [
+  {
+   "n": 1,
+   "dir": "H",
+   "f": 0,
+   "c": 0,
+   "p": "REDUCCION",
+   "t": "reducción",
+   "d": "Proceso en el que un elemento gana electrones."
+  },
+  {
+   "n": 4,
+   "dir": "H",
+   "f": 1,
+   "c": 10,
+   "p": "ENTALPIA",
+   "t": "entalpía",
+   "d": "Calor intercambiado en una reacción a presión constante (Δ<em>H</em>)."
+  },
+  {
+   "n": 7,
+   "dir": "H",
+   "f": 3,
+   "c": 6,
+   "p": "PRODUCTOS",
+   "t": "productos",
+   "d": "Sustancias que se obtienen al final de una reacción química."
+  },
+  {
+   "n": 11,
+   "dir": "H",
+   "f": 6,
+   "c": 11,
+   "p": "ACIDO",
+   "t": "ácido",
+   "d": "Sustancia que, en disolución acuosa, cede protones (H<sup>+</sup>)."
+  },
+  {
+   "n": 12,
+   "dir": "H",
+   "f": 7,
+   "c": 0,
+   "p": "OXIDACION",
+   "t": "oxidación",
+   "d": "Proceso en el que un elemento pierde electrones."
+  },
+  {
+   "n": 14,
+   "dir": "H",
+   "f": 10,
+   "c": 1,
+   "p": "ENDOTERMICA",
+   "t": "endotérmica",
+   "d": "<strong>«Reacción …»</strong>: Reacción que absorbe calor (Δ<em>H</em> &gt; 0)."
+  },
+  {
+   "n": 16,
+   "dir": "H",
+   "f": 12,
+   "c": 1,
+   "p": "RENDIMIENTO",
+   "t": "rendimiento",
+   "d": "Porcentaje de producto que se obtiene realmente respecto al teórico."
+  },
+  {
+   "n": 17,
+   "dir": "H",
+   "f": 13,
+   "c": 11,
+   "p": "RIQUEZA",
+   "t": "riqueza",
+   "d": "Porcentaje en masa de sustancia pura que hay en una muestra."
+  },
+  {
+   "n": 18,
+   "dir": "H",
+   "f": 14,
+   "c": 2,
+   "p": "ACTIVADO",
+   "t": "activado",
+   "d": "<strong>«Complejo …»</strong>: Agrupación inestable de átomos, de máxima energía, que se forma durante el choque eficaz."
+  },
+  {
+   "n": 1,
+   "dir": "V",
+   "f": 0,
+   "c": 0,
+   "p": "REACTIVOS",
+   "t": "reactivos",
+   "d": "Sustancias que están al principio de una reacción química."
+  },
+  {
+   "n": 2,
+   "dir": "V",
+   "f": 0,
+   "c": 13,
+   "p": "LAVOISIER",
+   "t": "lavoisier",
+   "d": "<strong>«Ley de conservación de la masa (…)»</strong>: En una reacción química, la masa de los reactivos es igual a la masa de los productos."
+  },
+  {
+   "n": 3,
+   "dir": "V",
+   "f": 0,
+   "c": 17,
+   "p": "BASE",
+   "t": "base",
+   "d": "Sustancia que, en disolución acuosa, acepta protones (H<sup>+</sup>)."
+  },
+  {
+   "n": 5,
+   "dir": "V",
+   "f": 2,
+   "c": 8,
+   "p": "MOL",
+   "t": "mol",
+   "d": "Unidad de cantidad de sustancia del SI: 6,022 · 10<sup>23</sup> partículas."
+  },
+  {
+   "n": 6,
+   "dir": "V",
+   "f": 3,
+   "c": 4,
+   "p": "AVOGADRO",
+   "t": "avogadro",
+   "d": "<strong>«Número de …»</strong>: Número de partículas que hay en un mol: 6,022 · 10<sup>23</sup>."
+  },
+  {
+   "n": 8,
+   "dir": "V",
+   "f": 3,
+   "c": 11,
+   "p": "CATALIZADOR",
+   "t": "catalizador",
+   "d": "Sustancia que acelera una reacción sin consumirse."
+  },
+  {
+   "n": 9,
+   "dir": "V",
+   "f": 4,
+   "c": 2,
+   "p": "LIMITANTE",
+   "t": "limitante",
+   "d": "<strong>«Reactivo …»</strong>: Reactivo que se consume por completo y determina la cantidad de productos."
+  },
+  {
+   "n": 10,
+   "dir": "V",
+   "f": 5,
+   "c": 7,
+   "p": "EXOTERMICA",
+   "t": "exotérmica",
+   "d": "<strong>«Reacción …»</strong>: Reacción que libera calor (Δ<em>H</em> &lt; 0)."
+  },
+  {
+   "n": 13,
+   "dir": "V",
+   "f": 8,
+   "c": 16,
+   "p": "EFICAZ",
+   "t": "eficaz",
+   "d": "<strong>«Choque …»</strong>: Choque entre partículas de reactivos que da lugar a una reacción."
+  },
+  {
+   "n": 15,
+   "dir": "V",
+   "f": 10,
+   "c": 14,
+   "p": "PROUST",
+   "t": "proust",
+   "d": "<strong>«Ley de las proporciones definidas (…)»</strong>: Los elementos que forman un compuesto se combinan siempre en la misma proporción de masa."
+  }
+ ]
+}

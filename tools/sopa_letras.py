@@ -22,7 +22,7 @@ import sys
 import unicodedata
 
 VERSIONES = {"": "sopa-letras.pdf", "-lista": "sopa-letras-lista.pdf", "-soluciones": "sopa-letras-soluciones.pdf"}
-GRIEGAS = {"Omega": "Ω", "Delta": "Δ", "alpha": "α", "beta": "β", "gamma": "γ", "lambda": "λ", "rho": "ρ", "pi": "π"}
+GRIEGAS = {"Omega": "Ω", "Delta": "Δ", "delta": "δ", "theta": "θ", "mu": "μ", "eta": "η", "alpha": "α", "beta": "β", "gamma": "γ", "lambda": "λ", "rho": "ρ", "pi": "π"}
 
 
 class ErrorSopa(Exception):
@@ -87,6 +87,13 @@ def a_html(s, mates=False):
                     out.append(" ")
             elif orden == "cdot":
                 out.append(" · ")
+            elif orden == "approx":
+                out.append(" ≈ ")
+            elif orden in ("cos", "sen", "tan"):
+                out.append(f"{orden} ")
+            elif orden == "vec":      # la flecha la pone .pas-vec (assets/css/pasatiempos.css)
+                v, i = grupo(s, i)
+                out.append(f'<em class="pas-vec">{v}</em>')
             elif orden == "times":
                 out.append(" × ")
             elif orden in GRIEGAS:
@@ -107,7 +114,8 @@ def a_html(s, mates=False):
             out.append("\u00a0")
             i += 1
         elif c in "<>&":
-            out.append({"<": "&lt;", ">": "&gt;", "&": "&amp;"}[c])
+            signo = {"<": "&lt;", ">": "&gt;", "&": "&amp;"}[c]
+            out.append(f" {signo} " if mates and c != "&" else signo)
             i += 1
         elif mates and c == "-":
             # signo menos: con espacios solo si es una resta

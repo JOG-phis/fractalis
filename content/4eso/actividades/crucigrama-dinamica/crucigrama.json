@@ -1,0 +1,178 @@
+{
+ "tema": "Dinámica",
+ "filas": 17,
+ "cols": 16,
+ "palabras": [
+  {
+   "n": 3,
+   "dir": "H",
+   "f": 1,
+   "c": 12,
+   "p": "PESO",
+   "t": "peso",
+   "d": "Fuerza de atracción gravitatoria que un planeta ejerce sobre un cuerpo; vertical y hacia abajo."
+  },
+  {
+   "n": 5,
+   "dir": "H",
+   "f": 3,
+   "c": 0,
+   "p": "RESULTANTE",
+   "t": "resultante",
+   "d": "<strong>«Fuerza …»</strong>: Fuerza única que produce el mismo efecto que todas las fuerzas que actúan sobre un cuerpo."
+  },
+  {
+   "n": 7,
+   "dir": "H",
+   "f": 4,
+   "c": 9,
+   "p": "SENTIDO",
+   "t": "sentido",
+   "d": "Lo indica la punta de la flecha de un vector a lo largo de su dirección."
+  },
+  {
+   "n": 8,
+   "dir": "H",
+   "f": 6,
+   "c": 1,
+   "p": "NORMAL",
+   "t": "normal",
+   "d": "<strong>«Fuerza …»</strong>: Fuerza que ejerce una superficie sobre un cuerpo apoyado en ella; es perpendicular a la superficie."
+  },
+  {
+   "n": 13,
+   "dir": "H",
+   "f": 9,
+   "c": 0,
+   "p": "ROZAMIENTO",
+   "t": "rozamiento",
+   "d": "<strong>«Fuerza de …»</strong>: Fuerza que aparece en la superficie de contacto entre dos cuerpos y que siempre se opone al movimiento."
+  },
+  {
+   "n": 15,
+   "dir": "H",
+   "f": 11,
+   "c": 2,
+   "p": "MASA",
+   "t": "masa",
+   "d": "Cantidad de materia que tiene un cuerpo. Se mide en kilogramos (kg)."
+  },
+  {
+   "n": 16,
+   "dir": "H",
+   "f": 11,
+   "c": 9,
+   "p": "INERCIA",
+   "t": "inercia",
+   "d": "Tendencia natural de los cuerpos a mantener su estado de reposo o de movimiento. La masa es una medida de la inercia."
+  },
+  {
+   "n": 18,
+   "dir": "H",
+   "f": 13,
+   "c": 5,
+   "p": "INCLINADO",
+   "t": "inclinado",
+   "d": "<strong>«Plano …»</strong>: Superficie plana que forma un ángulo α con la horizontal."
+  },
+  {
+   "n": 19,
+   "dir": "H",
+   "f": 15,
+   "c": 0,
+   "p": "NEWTON",
+   "t": "newton",
+   "d": "Unidad de fuerza del SI: fuerza que proporciona a un cuerpo de 1 kg una aceleración de 1 m/s<sup>2</sup>."
+  },
+  {
+   "n": 1,
+   "dir": "V",
+   "f": 0,
+   "c": 0,
+   "p": "FUERZA",
+   "t": "fuerza",
+   "d": "Toda causa capaz de alterar el estado de reposo o de movimiento de un cuerpo, o de producir en él una deformación. Se mide en newtons (N)."
+  },
+  {
+   "n": 2,
+   "dir": "V",
+   "f": 0,
+   "c": 13,
+   "p": "TENSION",
+   "t": "tensión",
+   "d": "Fuerza con la que tiran las cuerdas, cables o hilos tensos; tiene la dirección de la cuerda."
+  },
+  {
+   "n": 4,
+   "dir": "V",
+   "f": 2,
+   "c": 9,
+   "p": "DESCOMPOSICION",
+   "t": "descomposición",
+   "d": "<strong>«… de una fuerza»</strong>: Proceso inverso a la suma: separar una fuerza en dos componentes perpendiculares, sobre los ejes <em>X</em> e <em>Y</em>."
+  },
+  {
+   "n": 6,
+   "dir": "V",
+   "f": 3,
+   "c": 15,
+   "p": "MODULO",
+   "t": "módulo",
+   "d": "Valor numérico de una magnitud vectorial; se representa por la longitud de la flecha."
+  },
+  {
+   "n": 9,
+   "dir": "V",
+   "f": 6,
+   "c": 5,
+   "p": "APLICACION",
+   "t": "aplicación",
+   "d": "<strong>«Punto de …»</strong>: Punto exacto sobre el que actúa una magnitud vectorial."
+  },
+  {
+   "n": 10,
+   "dir": "V",
+   "f": 7,
+   "c": 0,
+   "p": "DIRECCION",
+   "t": "dirección",
+   "d": "Línea recta imaginaria sobre la que se apoya un vector."
+  },
+  {
+   "n": 11,
+   "dir": "V",
+   "f": 7,
+   "c": 7,
+   "p": "DINAMICA",
+   "t": "dinámica",
+   "d": "Rama de la física que estudia el movimiento de los cuerpos y las causas que lo producen o lo modifican."
+  },
+  {
+   "n": 12,
+   "dir": "V",
+   "f": 7,
+   "c": 11,
+   "p": "GRAVEDAD",
+   "t": "gravedad",
+   "d": "<strong>«Aceleración de la … (<em>g</em>)»</strong>: Aceleración que produce la gravedad; en la superficie de la Tierra, <em>g</em> ≈ 9,8 m/s<sup>2</sup>. Depende de la masa y el radio del planeta."
+  },
+  {
+   "n": 14,
+   "dir": "V",
+   "f": 9,
+   "c": 13,
+   "p": "VECTOR",
+   "t": "vector",
+   "d": "Segmento de recta orientado (una flecha) definido por su punto de aplicación, módulo, dirección y sentido."
+  },
+  {
+   "n": 17,
+   "dir": "V",
+   "f": 11,
+   "c": 15,
+   "p": "ATWOOD",
+   "t": "atwood",
+   "d": "<strong>«Máquina de …»</strong>: Dos masas que cuelgan de los extremos de una cuerda que pasa por una polea."
+  }
+ ]
+}

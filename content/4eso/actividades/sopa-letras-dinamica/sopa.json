@@ -1,0 +1,230 @@
+{
+ "tema": "Dinámica",
+ "filas": [
+  "RNSIFCMATWOODU",
+  "NDOUAURAEPTBET",
+  "EAGRAVEDADEUSS",
+  "WRPUMVSROINSCO",
+  "TENLDAUAZASSOA",
+  "ORPRIPLPAAIEMB",
+  "NSDVECTORGONPG",
+  "PDIROZAMIENTOA",
+  "ODNBELNCOLLISN",
+  "UIANRDTMIDTDIR",
+  "IAMNIOESAOUOCC",
+  "CQINERCIASNLIX",
+  "IACUINCLINADOO",
+  "TBAEDIRECCIONR"
+ ],
+ "palabras": [
+  {
+   "p": "GRAVEDAD",
+   "t": "gravedad",
+   "d": "<strong>«Aceleración de la … (<em>g</em>)»</strong>: Aceleración que produce la gravedad; en la superficie de la Tierra, <em>g</em> ≈ 9,8 m/s<sup>2</sup>. Depende de la masa y el radio del planeta.",
+   "pos": [
+    2,
+    2,
+    2,
+    9
+   ]
+  },
+  {
+   "p": "FUERZA",
+   "t": "fuerza",
+   "d": "Toda causa capaz de alterar el estado de reposo o de movimiento de un cuerpo, o de producir en él una deformación. Se mide en newtons (N).",
+   "pos": [
+    0,
+    4,
+    5,
+    9
+   ]
+  },
+  {
+   "p": "APLICACIÓN",
+   "t": "aplicación",
+   "d": "<strong>«Punto de …»</strong>: Punto exacto sobre el que actúa una magnitud vectorial.",
+   "pos": [
+    2,
+    1,
+    11,
+    10
+   ]
+  },
+  {
+   "p": "INCLINADO",
+   "t": "inclinado",
+   "d": "<strong>«Plano …»</strong>: Superficie plana que forma un ángulo α con la horizontal.",
+   "pos": [
+    12,
+    4,
+    12,
+    12
+   ]
+  },
+  {
+   "p": "SENTIDO",
+   "t": "sentido",
+   "d": "Lo indica la punta de la flecha de un vector a lo largo de su dirección.",
+   "pos": [
+    4,
+    11,
+    10,
+    11
+   ]
+  },
+  {
+   "p": "PESO",
+   "t": "peso",
+   "d": "Fuerza de atracción gravitatoria que un planeta ejerce sobre un cuerpo; vertical y hacia abajo.",
+   "pos": [
+    1,
+    9,
+    4,
+    12
+   ]
+  },
+  {
+   "p": "ATWOOD",
+   "t": "atwood",
+   "d": "<strong>«Máquina de …»</strong>: Dos masas que cuelgan de los extremos de una cuerda que pasa por una polea.",
+   "pos": [
+    0,
+    7,
+    0,
+    12
+   ]
+  },
+  {
+   "p": "INERCIA",
+   "t": "inercia",
+   "d": "Tendencia natural de los cuerpos a mantener su estado de reposo o de movimiento. La masa es una medida de la inercia.",
+   "pos": [
+    11,
+    2,
+    11,
+    8
+   ]
+  },
+  {
+   "p": "DINÁMICA",
+   "t": "dinámica",
+   "d": "Rama de la física que estudia el movimiento de los cuerpos y las causas que lo producen o lo modifican.",
+   "pos": [
+    6,
+    2,
+    13,
+    2
+   ]
+  },
+  {
+   "p": "VECTOR",
+   "t": "vector",
+   "d": "Segmento de recta orientado (una flecha) definido por su punto de aplicación, módulo, dirección y sentido.",
+   "pos": [
+    6,
+    3,
+    6,
+    8
+   ]
+  },
+  {
+   "p": "MÓDULO",
+   "t": "módulo",
+   "d": "Valor numérico de una magnitud vectorial; se representa por la longitud de la flecha.",
+   "pos": [
+    7,
+    7,
+    12,
+    12
+   ]
+  },
+  {
+   "p": "RESULTANTE",
+   "t": "resultante",
+   "d": "<strong>«Fuerza …»</strong>: Fuerza única que produce el mismo efecto que todas las fuerzas que actúan sobre un cuerpo.",
+   "pos": [
+    1,
+    6,
+    10,
+    6
+   ]
+  },
+  {
+   "p": "TENSIÓN",
+   "t": "tensión",
+   "d": "Fuerza con la que tiran las cuerdas, cables o hilos tensos; tiene la dirección de la cuerda.",
+   "pos": [
+    1,
+    10,
+    7,
+    10
+   ]
+  },
+  {
+   "p": "NORMAL",
+   "t": "normal",
+   "d": "<strong>«Fuerza …»</strong>: Fuerza que ejerce una superficie sobre un cuerpo apoyado en ella; es perpendicular a la superficie.",
+   "pos": [
+    0,
+    1,
+    5,
+    6
+   ]
+  },
+  {
+   "p": "DESCOMPOSICIÓN",
+   "t": "descomposición",
+   "d": "<strong>«… de una fuerza»</strong>: Proceso inverso a la suma: separar una fuerza en dos componentes perpendiculares, sobre los ejes <em>X</em> e <em>Y</em>.",
+   "pos": [
+    0,
+    12,
+    13,
+    12
+   ]
+  },
+  {
+   "p": "DIRECCIÓN",
+   "t": "dirección",
+   "d": "Línea recta imaginaria sobre la que se apoya un vector.",
+   "pos": [
+    13,
+    4,
+    13,
+    12
+   ]
+  },
+  {
+   "p": "ROZAMIENTO",
+   "t": "rozamiento",
+   "d": "<strong>«Fuerza de …»</strong>: Fuerza que aparece en la superficie de contacto entre dos cuerpos y que siempre se opone al movimiento.",
+   "pos": [
+    7,
+    3,
+    7,
+    12
+   ]
+  },
+  {
+   "p": "MASA",
+   "t": "masa",
+   "d": "Cantidad de materia que tiene un cuerpo. Se mide en kilogramos (kg).",
+   "pos": [
+    9,
+    7,
+    12,
+    10
+   ]
+  },
+  {
+   "p": "NEWTON",
+   "t": "newton",
+   "d": "Unidad de fuerza del SI: fuerza que proporciona a un cuerpo de 1 kg una aceleración de 1 m/s<sup>2</sup>.",
+   "pos": [
+    1,
+    0,
+    6,
+    0
+   ]
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "tema": "Fluidos",
+ "filas": 17,
+ "cols": 18,
+ "palabras": [
+  {
+   "n": 1,
+   "dir": "H",
+   "f": 0,
+   "c": 6,
+   "p": "HIDROSTATICA",
+   "t": "hidrostática",
+   "d": "<strong>«Paradoja …»</strong>: La presión que ejerce un fluido sobre el fondo no depende de la forma del recipiente ni de la cantidad de fluido, sino del nivel (altura)."
+  },
+  {
+   "n": 8,
+   "dir": "H",
+   "f": 3,
+   "c": 11,
+   "p": "NEWTON",
+   "t": "newton",
+   "d": "Unidad de fuerza del SI: 1 Pa es 1 … por metro cuadrado."
+  },
+  {
+   "n": 9,
+   "dir": "H",
+   "f": 4,
+   "c": 1,
+   "p": "SUBMARINO",
+   "t": "submarino",
+   "d": "Se mantiene a media agua, como un pez, porque su peso es igual al empuje."
+  },
+  {
+   "n": 10,
+   "dir": "H",
+   "f": 7,
+   "c": 5,
+   "p": "COMUNICANTES",
+   "t": "comunicantes",
+   "d": "<strong>«Vasos …»</strong>: Recipientes comunicados entre sí por su parte inferior; el fluido se distribuye en ellos hasta alcanzar el mismo nivel."
+  },
+  {
+   "n": 12,
+   "dir": "H",
+   "f": 9,
+   "c": 1,
+   "p": "FLUIDO",
+   "t": "fluido",
+   "d": "Sustancia que puede fluir y adapta su forma a la del recipiente que la contiene: los líquidos y los gases."
+  },
+  {
+   "n": 13,
+   "dir": "H",
+   "f": 9,
+   "c": 8,
+   "p": "HIDRAULICA",
+   "t": "hidráulica",
+   "d": "<strong>«Prensa …»</strong>: Dispositivo formado por dos cilindros con émbolos de distinta área, conectados por un fluido incompresible, que utiliza el principio de Pascal para multiplicar la fuerza aplicada."
+  },
+  {
+   "n": 15,
+   "dir": "H",
+   "f": 12,
+   "c": 2,
+   "p": "ARQUIMEDES",
+   "t": "arquímedes",
+   "d": "<strong>«Principio de …»</strong>: Un cuerpo total o parcialmente sumergido en un fluido experimenta un empuje hacia arriba igual al peso del fluido desplazado."
+  },
+  {
+   "n": 16,
+   "dir": "H",
+   "f": 14,
+   "c": 1,
+   "p": "LIQUIDO",
+   "t": "líquido",
+   "d": "Fluido que prácticamente no se comprime."
+  },
+  {
+   "n": 17,
+   "dir": "H",
+   "f": 14,
+   "c": 11,
+   "p": "PRESION",
+   "t": "presión",
+   "d": "Magnitud que mide la fuerza ejercida perpendicularmente por unidad de área: <em>P</em> = <em>F</em>/<em>A</em>."
+  },
+  {
+   "n": 18,
+   "dir": "H",
+   "f": 16,
+   "c": 0,
+   "p": "DENSIDAD",
+   "t": "densidad",
+   "d": "Masa por unidad de volumen de una sustancia. En el SI se mide en kg/m<sup>3</sup>."
+  },
+  {
+   "n": 19,
+   "dir": "H",
+   "f": 16,
+   "c": 12,
+   "p": "EMPUJE",
+   "t": "empuje",
+   "d": "Fuerza vertical hacia arriba que experimenta un cuerpo total o parcialmente sumergido en un fluido. Es igual al peso del fluido desplazado. También se llama fuerza de flotación."
+  },
+  {
+   "n": 2,
+   "dir": "V",
+   "f": 0,
+   "c": 15,
+   "p": "INCOMPRESIBLE",
+   "t": "incompresible",
+   "d": "<strong>«Fluido …»</strong>: Fluido cuyo volumen no cambia al aplicarle una presión, como ocurre prácticamente con los líquidos."
+  },
+  {
+   "n": 3,
+   "dir": "V",
+   "f": 1,
+   "c": 5,
+   "p": "AREA",
+   "t": "área",
+   "d": "En <em>P</em> = <em>F</em>/<em>A</em>, la superficie sobre la que se reparte la fuerza."
+  },
+  {
+   "n": 4,
+   "dir": "V",
+   "f": 2,
+   "c": 1,
+   "p": "PASCAL",
+   "t": "pascal",
+   "d": "Unidad de presión del SI: presión que ejerce una fuerza de 1 N sobre una superficie de 1 m<sup>2</sup>."
+  },
+  {
+   "n": 5,
+   "dir": "V",
+   "f": 2,
+   "c": 3,
+   "p": "EMBOLO",
+   "t": "émbolo",
+   "d": "Pieza que se desliza dentro de un cilindro y sobre la que se aplica o se recibe la fuerza en una prensa hidráulica. También se llama pistón."
+  },
+  {
+   "n": 6,
+   "dir": "V",
+   "f": 2,
+   "c": 9,
+   "p": "PROFUNDIDAD",
+   "t": "profundidad",
+   "d": "Distancia vertical desde la superficie del fluido hasta el punto considerado."
+  },
+  {
+   "n": 7,
+   "dir": "V",
+   "f": 2,
+   "c": 12,
+   "p": "DESPLAZADO",
+   "t": "desplazado",
+   "d": "<strong>«Volumen …»</strong>: Volumen de fluido que aparta un cuerpo al sumergirse; coincide con el volumen de la parte sumergida del cuerpo."
+  },
+  {
+   "n": 11,
+   "dir": "V",
+   "f": 8,
+   "c": 2,
+   "p": "FLOTACION",
+   "t": "flotación",
+   "d": "<strong>«Fuerza de …»</strong>: otro nombre del empuje."
+  },
+  {
+   "n": 14,
+   "dir": "V",
+   "f": 9,
+   "c": 17,
+   "p": "APARENTE",
+   "t": "aparente",
+   "d": "<strong>«Peso … (<em>P</em><sub>a</sub>)»</strong>: Diferencia entre el peso real de un cuerpo sumergido y el empuje que recibe: <em>P</em><sub>a</sub> = <em>P</em> − <em>E</em>."
+  }
+ ]
+}

@@ -43,6 +43,18 @@ PALABRAS = {
         'OHMIO MASAS CAMPO PESOS CABLE CLAVO SUMAR PLOMO'),
     'energia': ('TRANSFORMADOR', 'CENTRAL ENERGIA', 'ROCAS SOLAR PRESA CLAVE',
         'TERMO MASAS FOSIL MARTE VAPOR BRAZO FOCOS ACERO'),
+    'atomo-sistema-periodico': ('ELECTRONICA', 'NIVELES METALES', 'CIENCIA PRISMAS ATOMICO CRISTAL',
+        'LUCES PLATA CAPAS MASAS GRADO CLORO ROCAS HELIO'),
+    'enlace-quimico': ('ESTRUCTURAS', 'MATERIA CRISTAL', 'ATOMICO ENLACES FRACTAL DOBLETE',
+        'PLATA CLORO ACERO CESIO CIFRA SALES REDES HIELO'),
+    'quimica-carbono': ('BIOMOLECULA', 'CARBONO ENLACES', 'BENCENO ALCOHOL ESTERES CRISTAL',
+        'DOBLE OZONO ETANO NYLON ETENO GASES CICLO SALES'),
+    'cinematica': ('ACELERACION', 'ALCANCE FRENADO', 'ESPACIO MATERIA GRAFICA MOTORES',
+        'RUEDA PLOMO CAMPO CLAVE REGLA PLANO SUMAR DISCO'),
+    'dinamica': ('GRAVITACION', 'CARGADO PLANETA', 'TRACTOR RESORTE CAMPANA PALANCA',
+        'METRO TORNO CARGA RUEDA ARCOS PLANO COPAS BRAZO'),
+    'fluidos': ('ATMOSFERICA', 'REGATAS PLEAMAR', 'BARRERA PRESION CAMPANA ENERGIA',
+        'TUBOS PLAYA TAPON FONDO BUCEO GRADO HIELO CHAPA'),
 }
 
 
@@ -170,10 +182,38 @@ def rayo(p):
     p.poligono([(660, 40), (395, 400), (570, 400), (500, 670), (805, 270), (625, 270), (745, 40)])
 
 
+def enlace(p):      # un catión y un anión que se atraen
+    p.circulo(445, 360, 150), p.circulo(775, 360, 178)
+    p.linea([(580, 360), (620, 360)], 60)
+    for x, y, a, b in ((445, 360, 80, 22), (445, 360, 22, 80), (775, 360, 88, 24)):
+        p.poligono([(x - a, y - b), (x + a, y - b), (x + a, y + b), (x - a, y + b)], 0)
+
+
+def benceno(p):
+    v = lambda r: [(600 + r * math.cos(math.pi * (i / 3 + 1 / 6)), 360 + r * math.sin(math.pi * (i / 3 + 1 / 6))) for i in range(6)]
+    p.poligono(v(310)), p.poligono(v(252), 0), p.circulo(600, 360, 160), p.circulo(600, 360, 118, 0)
+
+
+def plano(p):      # plano inclinado con un bloque
+    p.poligono([(250, 640), (950, 640), (950, 280)])
+    d = math.atan2(-360, 700)
+    c, s = math.cos(d), math.sin(d)
+    q = lambda u, v: (250 + u * c - v * s, 640 + u * s + v * c)
+    p.poligono([q(u, v) for u, v in ((330, -22), (590, -22), (590, -232), (330, -232))])
+
+
+def barco(p):
+    p.poligono([(330, 440), (870, 440), (780, 570), (420, 570)])
+    p.poligono([(585, 50), (585, 400), (350, 400)]), p.poligono([(620, 130), (620, 400), (820, 400)])
+    p.linea([(270 + i * 11, 630 + 17 * math.sin(i * math.pi / 10)) for i in range(61)], 34)
+
+
 DIBUJOS = {'ciencia-medida': lupa, 'estados-materia': gota, 'sistemas-materiales': matraz, 'cambios-quimicos': llama,
            'movimiento': cronometro, 'fuerzas': muelle, 'energia-calor': sol,
            'atomo-energia-nuclear': atomo, 'elementos-compuestos': casilla, 'formulacion-inorganica': agua, 'reacciones-quimicas': vaso,
-           'electricidad-magnetismo': rayo, 'energia': aerogenerador}
+           'electricidad-magnetismo': rayo, 'energia': aerogenerador,
+           'atomo-sistema-periodico': atomo, 'enlace-quimico': enlace, 'quimica-carbono': benceno, 'cinematica': cronometro,
+           'dinamica': plano, 'fluidos': barco}
 
 
 def silueta(tema, ancho, alto, escala):

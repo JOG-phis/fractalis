@@ -1,0 +1,178 @@
+{
+ "tema": "Cinemática",
+ "filas": 17,
+ "cols": 17,
+ "palabras": [
+  {
+   "n": 4,
+   "dir": "H",
+   "f": 1,
+   "c": 5,
+   "p": "MEDIA",
+   "t": "media",
+   "d": "<strong>«Velocidad …»</strong>: Cociente entre el vector desplazamiento y el intervalo de tiempo transcurrido."
+  },
+  {
+   "n": 7,
+   "dir": "H",
+   "f": 3,
+   "c": 9,
+   "p": "POSICION",
+   "t": "posición",
+   "d": "<strong>«Vector de …»</strong>: Vector que une el origen del sistema de referencia con el lugar ocupado por el cuerpo."
+  },
+  {
+   "n": 8,
+   "dir": "H",
+   "f": 4,
+   "c": 0,
+   "p": "ECUACION",
+   "t": "ecuación",
+   "d": "<strong>«… de posición»</strong>: Expresión del vector de posición en función del tiempo."
+  },
+  {
+   "n": 12,
+   "dir": "H",
+   "f": 8,
+   "c": 2,
+   "p": "DESPLAZAMIENTO",
+   "t": "desplazamiento",
+   "d": "Vector que une la posición inicial y la final de un móvil: Δ<em class=\"pas-vec\">r</em> = <em class=\"pas-vec\">r</em><sub>f</sub> − <em class=\"pas-vec\">r</em><sub>0</sub>."
+  },
+  {
+   "n": 13,
+   "dir": "H",
+   "f": 10,
+   "c": 0,
+   "p": "MRUA",
+   "t": "MRUA",
+   "d": "Movimiento rectilíneo uniformemente acelerado: trayectoria recta y aceleración constante."
+  },
+  {
+   "n": 14,
+   "dir": "H",
+   "f": 10,
+   "c": 7,
+   "p": "FRECUENCIA",
+   "t": "frecuencia",
+   "d": "Número de vueltas que da un cuerpo en un segundo. Se mide en hercios (Hz o s<sup>−1</sup>)."
+  },
+  {
+   "n": 17,
+   "dir": "H",
+   "f": 12,
+   "c": 3,
+   "p": "INSTANTANEA",
+   "t": "instantánea",
+   "d": "<strong>«Velocidad …»</strong>: Límite de la velocidad media cuando el intervalo de tiempo tiende a cero; es tangente a la trayectoria."
+  },
+  {
+   "n": 18,
+   "dir": "H",
+   "f": 14,
+   "c": 7,
+   "p": "VERTICAL",
+   "t": "vertical",
+   "d": "<strong>«Tiro …»</strong>: Movimiento de un cuerpo lanzado hacia arriba con una velocidad inicial; es un MRUA con <em>a</em> = −<em>g</em>."
+  },
+  {
+   "n": 19,
+   "dir": "H",
+   "f": 16,
+   "c": 0,
+   "p": "CENTRIPETA",
+   "t": "centrípeta",
+   "d": "<strong>«Aceleración normal o …»</strong>: Aceleración dirigida al centro de la trayectoria; es la responsable del cambio de dirección de la velocidad en el MCU."
+  },
+  {
+   "n": 1,
+   "dir": "V",
+   "f": 0,
+   "c": 6,
+   "p": "PERIODO",
+   "t": "periodo",
+   "d": "Tiempo que tarda un cuerpo en dar una vuelta completa. Se mide en segundos."
+  },
+  {
+   "n": 2,
+   "dir": "V",
+   "f": 0,
+   "c": 12,
+   "p": "MAXIMA",
+   "t": "máxima",
+   "d": "<strong>«Altura …»</strong>: En el tiro vertical, punto en el que la velocidad del cuerpo es cero."
+  },
+  {
+   "n": 3,
+   "dir": "V",
+   "f": 0,
+   "c": 15,
+   "p": "RECORRIDO",
+   "t": "recorrido",
+   "d": "<strong>«Espacio …»</strong>: Longitud del tramo de trayectoria entre la posición inicial y la final. Es siempre positivo o cero."
+  },
+  {
+   "n": 5,
+   "dir": "V",
+   "f": 2,
+   "c": 0,
+   "p": "VUELO",
+   "t": "vuelo",
+   "d": "<strong>«Tiempo de …»</strong>: Tiempo total que un cuerpo lanzado permanece en el aire."
+  },
+  {
+   "n": 6,
+   "dir": "V",
+   "f": 2,
+   "c": 2,
+   "p": "MCU",
+   "t": "mcu",
+   "d": "Movimiento circular uniforme: trayectoria circular con velocidad angular constante."
+  },
+  {
+   "n": 9,
+   "dir": "V",
+   "f": 4,
+   "c": 3,
+   "p": "ACELERACION",
+   "t": "aceleración",
+   "d": "Magnitud que mide la rapidez con la que varía la velocidad de un móvil respecto al tiempo. Se mide en m/s<sup>2</sup>."
+  },
+  {
+   "n": 10,
+   "dir": "V",
+   "f": 6,
+   "c": 9,
+   "p": "TRAYECTORIA",
+   "t": "trayectoria",
+   "d": "Línea imaginaria que describe un cuerpo en su movimiento."
+  },
+  {
+   "n": 11,
+   "dir": "V",
+   "f": 7,
+   "c": 12,
+   "p": "REFERENCIA",
+   "t": "referencia",
+   "d": "<strong>«Sistema de …»</strong>: Sistema de coordenadas respecto del cual se estudia el movimiento de un cuerpo."
+  },
+  {
+   "n": 15,
+   "dir": "V",
+   "f": 10,
+   "c": 16,
+   "p": "ANGULAR",
+   "t": "angular",
+   "d": "<strong>«Velocidad …»</strong>: Ángulo recorrido por unidad de tiempo. Se mide en rad/s."
+  },
+  {
+   "n": 16,
+   "dir": "V",
+   "f": 12,
+   "c": 1,
+   "p": "LIBRE",
+   "t": "libre",
+   "d": "<strong>«Caída …»</strong>: Movimiento de un cuerpo que se deja caer desde una altura sin velocidad inicial; es un MRUA con <em>a</em> = −<em>g</em>."
+  }
+ ]
+}

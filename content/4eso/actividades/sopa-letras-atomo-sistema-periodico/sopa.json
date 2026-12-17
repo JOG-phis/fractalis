@@ -1,0 +1,234 @@
+{
+ "tema": "El átomo",
+ "filas": [
+  "NEDNESNOCMXNMTSCAR",
+  "CANEEASQPERIODOEGO",
+  "DMRUEAEVUTEDGTSIEA",
+  "TOCTETOSAASIARNOEA",
+  "SFARKEGLPLRDOYURDP",
+  "AOUOAUOÑRIEKSPHPCO",
+  "ESONOSSTOCNNCATION",
+  "AHEODNNETOUNCERZNT",
+  "IONIZACIONHEEINNFE",
+  "NOBLESMINRRAEQAAIB",
+  "OTBRXDTESEBSPOFCGP",
+  "ACTÑCCTUNBEEEPIEUO",
+  "USOIIRADZTENESNORI",
+  "ELECTRONEGATIVIDAD",
+  "OTDNAORBITALFEDGCD",
+  "IQEODUDTAOERTMAAIM",
+  "OZDROQNNRRNTDLDOOF",
+  "OEABIEMOAOTOBXUQNA"
+ ],
+ "palabras": [
+  {
+   "p": "METÁLICO",
+   "t": "metálico",
+   "d": "<strong>«Carácter …»</strong>: Capacidad de un elemento para formar cationes con facilidad.",
+   "pos": [
+    0,
+    9,
+    7,
+    9
+   ]
+  },
+  {
+   "p": "ELECTRONEGATIVIDAD",
+   "t": "electronegatividad",
+   "d": "Tendencia de un átomo a atraer los electrones compartidos en un enlace químico.",
+   "pos": [
+    13,
+    0,
+    13,
+    17
+   ]
+  },
+  {
+   "p": "OCTETO",
+   "t": "octeto",
+   "d": "<strong>«Regla del …»</strong>: Tendencia de los átomos a ganar, perder o compartir electrones para tener 8 en su capa de valencia.",
+   "pos": [
+    3,
+    1,
+    3,
+    6
+   ]
+  },
+  {
+   "p": "ORBITAL",
+   "t": "orbital",
+   "d": "<strong>«… atómico»</strong>: Región del espacio donde es más probable encontrar un electrón.",
+   "pos": [
+    14,
+    5,
+    14,
+    11
+   ]
+  },
+  {
+   "p": "PROTÓN",
+   "t": "protón",
+   "d": "Partícula del núcleo con carga positiva (+1) y masa de 1 u.",
+   "pos": [
+    4,
+    8,
+    9,
+    8
+   ]
+  },
+  {
+   "p": "PERIODO",
+   "t": "periodo",
+   "d": "Fila de la tabla periódica (del 1 al 7). Sus elementos tienen el mismo número de capas.",
+   "pos": [
+    1,
+    8,
+    1,
+    14
+   ]
+  },
+  {
+   "p": "NOBLES",
+   "t": "nobles",
+   "d": "<strong>«Gases …»</strong>: Elementos del grupo 18, con la capa de valencia completa; químicamente inertes.",
+   "pos": [
+    9,
+    0,
+    9,
+    5
+   ]
+  },
+  {
+   "p": "ESPÍN",
+   "t": "espín",
+   "d": "Propiedad del electrón que solo puede tomar dos valores: +½ o −½.",
+   "pos": [
+    2,
+    6,
+    6,
+    10
+   ]
+  },
+  {
+   "p": "ANIÓN",
+   "t": "anión",
+   "d": "Ion con carga negativa; se forma cuando un átomo gana electrones.",
+   "pos": [
+    12,
+    6,
+    16,
+    10
+   ]
+  },
+  {
+   "p": "AFINIDAD",
+   "t": "afinidad",
+   "d": "<strong>«… electrónica (AE)»</strong>: Energía liberada cuando un átomo gaseoso captura un electrón adicional y forma un anión.",
+   "pos": [
+    9,
+    14,
+    16,
+    14
+   ]
+  },
+  {
+   "p": "NEUTRÓN",
+   "t": "neutrón",
+   "d": "Partícula del núcleo sin carga eléctrica y con masa de 1 u.",
+   "pos": [
+    0,
+    3,
+    6,
+    3
+   ]
+  },
+  {
+   "p": "EXCITADO",
+   "t": "excitado",
+   "d": "<strong>«Estado …»</strong>: Estado en el que uno o más electrones han saltado a orbitales de mayor energía.",
+   "pos": [
+    9,
+    4,
+    16,
+    4
+   ]
+  },
+  {
+   "p": "QUARK",
+   "t": "quark",
+   "d": "Partícula que forma los protones y los neutrones (tres en cada uno).",
+   "pos": [
+    1,
+    7,
+    5,
+    11
+   ]
+  },
+  {
+   "p": "IONIZACIÓN",
+   "t": "ionización",
+   "d": "<strong>«Energía de … (EI)»</strong>: Energía mínima necesaria para arrancar el electrón más externo de un átomo gaseoso.",
+   "pos": [
+    8,
+    0,
+    8,
+    9
+   ]
+  },
+  {
+   "p": "FUNDAMENTAL",
+   "t": "fundamental",
+   "d": "<strong>«Estado …»</strong>: Estado de mínima energía de un átomo.",
+   "pos": [
+    4,
+    1,
+    14,
+    11
+   ]
+  },
+  {
+   "p": "CATIÓN",
+   "t": "catión",
+   "d": "Ion con carga positiva; se forma cuando un átomo pierde electrones.",
+   "pos": [
+    6,
+    12,
+    6,
+    17
+   ]
+  },
+  {
+   "p": "CONFIGURACIÓN",
+   "t": "configuración",
+   "d": "<strong>«… electrónica»</strong>: Distribución de los electrones de un átomo en los orbitales.",
+   "pos": [
+    5,
+    16,
+    17,
+    16
+   ]
+  },
+  {
+   "p": "GRUPO",
+   "t": "grupo",
+   "d": "Columna de la tabla periódica (del 1 al 18). Sus elementos tienen los mismos electrones de valencia.",
+   "pos": [
+    2,
+    12,
+    6,
+    16
+   ]
+  },
+  {
+   "p": "VALENCIA",
+   "t": "valencia",
+   "d": "<strong>«Capa de …»</strong>: Última capa (nivel de energía más externo) de un átomo.",
+   "pos": [
+    2,
+    7,
+    9,
+    14
+   ]
+  }
+ ]
+}

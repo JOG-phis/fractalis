@@ -1,0 +1,169 @@
+{
+ "tema": "Formulación inorgánica",
+ "filas": 18,
+ "cols": 17,
+ "palabras": [
+  {
+   "n": 2,
+   "dir": "H",
+   "f": 0,
+   "c": 9,
+   "p": "PEROXIDO",
+   "t": "peróxido",
+   "d": "Compuesto con el grupo peroxo O<sub>2</sub><sup>2−</sup>."
+  },
+  {
+   "n": 6,
+   "dir": "H",
+   "f": 1,
+   "c": 1,
+   "p": "HIDRURO",
+   "t": "hidruro",
+   "d": "Combinación binaria del hidrógeno con otro elemento."
+  },
+  {
+   "n": 8,
+   "dir": "H",
+   "f": 3,
+   "c": 2,
+   "p": "MULTIPLICADOR",
+   "t": "multiplicador",
+   "d": "<strong>«Prefijo …»</strong>: Prefijo que indica el número de átomos o grupos (di-, tri-, tetra-…; bis-, tris-, tetrakis-)."
+  },
+  {
+   "n": 10,
+   "dir": "H",
+   "f": 6,
+   "c": 6,
+   "p": "HIDROXIDO",
+   "t": "hidróxido",
+   "d": "Compuesto formado por un catión metálico y el anión hidróxido (OH<sup>−</sup>)."
+  },
+  {
+   "n": 11,
+   "dir": "H",
+   "f": 7,
+   "c": 0,
+   "p": "CATION",
+   "t": "catión",
+   "d": "Ion con carga positiva."
+  },
+  {
+   "n": 12,
+   "dir": "H",
+   "f": 8,
+   "c": 9,
+   "p": "TERNARIO",
+   "t": "ternario",
+   "d": "<strong>«Compuesto …»</strong>: Compuesto formado por tres elementos."
+  },
+  {
+   "n": 13,
+   "dir": "H",
+   "f": 10,
+   "c": 0,
+   "p": "OXOANION",
+   "t": "oxoanión",
+   "d": "Anión que deriva de un oxoácido al perder hidrógenos ácidos."
+  },
+  {
+   "n": 14,
+   "dir": "H",
+   "f": 10,
+   "c": 9,
+   "p": "CARGA",
+   "t": "carga",
+   "d": "<strong>«Número de …»</strong>: Carga neta de un ion."
+  },
+  {
+   "n": 16,
+   "dir": "H",
+   "f": 12,
+   "c": 4,
+   "p": "TRADICIONAL",
+   "t": "tradicional",
+   "d": "<strong>«Nomenclatura …»</strong>: Usa prefijos y sufijos (hipo-, -oso, -ico, per-, -ito, -ato) según el número de oxidación."
+  },
+  {
+   "n": 17,
+   "dir": "H",
+   "f": 14,
+   "c": 0,
+   "p": "BINARIO",
+   "t": "binario",
+   "d": "<strong>«Compuesto …»</strong>: Compuesto formado por dos elementos."
+  },
+  {
+   "n": 18,
+   "dir": "H",
+   "f": 16,
+   "c": 6,
+   "p": "HIDRACIDO",
+   "t": "hidrácido",
+   "d": "Disolución acuosa de un hidruro de los grupos 16 o 17; se nombra como ácido …-hídrico."
+  },
+  {
+   "n": 1,
+   "dir": "V",
+   "f": 0,
+   "c": 7,
+   "p": "COMPOSICION",
+   "t": "composición",
+   "d": "<strong>«Nomenclatura de …»</strong>: Indica la proporción de los elementos con prefijos multiplicadores o con números de carga."
+  },
+  {
+   "n": 3,
+   "dir": "V",
+   "f": 0,
+   "c": 10,
+   "p": "ELECTRONEGATIVIDAD",
+   "t": "electronegatividad",
+   "d": "Tendencia de un átomo a atraer los electrones compartidos en un enlace químico."
+  },
+  {
+   "n": 4,
+   "dir": "V",
+   "f": 0,
+   "c": 12,
+   "p": "OXIDACION",
+   "t": "oxidación",
+   "d": "<strong>«Número de …»</strong>: Carga que tendría un átomo si todos sus enlaces fueran iónicos; representa la pérdida o ganancia de electrones."
+  },
+  {
+   "n": 5,
+   "dir": "V",
+   "f": 0,
+   "c": 16,
+   "p": "OXISAL",
+   "t": "oxisal",
+   "d": "Compuesto ternario formado por un metal y un oxoanión."
+  },
+  {
+   "n": 7,
+   "dir": "V",
+   "f": 3,
+   "c": 0,
+   "p": "OXOACIDO",
+   "t": "oxoácido",
+   "d": "Compuesto ternario formado por hidrógeno, un no metal y oxígeno."
+  },
+  {
+   "n": 9,
+   "dir": "V",
+   "f": 5,
+   "c": 4,
+   "p": "PROGENITOR",
+   "t": "progenitor",
+   "d": "<strong>«Hidruro …»</strong>: Hidruro de los grupos 13-15 con un nombre específico (metano, silano, fosfano…)."
+  },
+  {
+   "n": 15,
+   "dir": "V",
+   "f": 11,
+   "c": 8,
+   "p": "LIGANDO",
+   "t": "ligando",
+   "d": "Átomo o grupo unido al átomo central (oxido, hidroxido, hidruro)."
+  }
+ ]
+}

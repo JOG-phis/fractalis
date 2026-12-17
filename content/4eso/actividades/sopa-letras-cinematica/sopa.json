@@ -1,0 +1,231 @@
+{
+ "tema": "Cinemática",
+ "filas": [
+  "ILASSTIMPUAOSKG",
+  "MLIPNEPTEOCBIME",
+  "EESBAECUACIONAX",
+  "IPDMRSARÑDPISXE",
+  "HOAICENTRIPETAN",
+  "ZSDCAUNRUQEMANA",
+  "VIFRECUENCIANGL",
+  "ECTUDLZSSNTXTUO",
+  "RITRAYECTORIALP",
+  "TONIUMIRMSEMNAE",
+  "INLOXUHAARVAERR",
+  "CYONEOBAOCUUAAI",
+  "AEREFERENCIAEKO",
+  "LMCRECORRIDOALD",
+  "EDESPLAZAMIENTO"
+ ],
+ "palabras": [
+  {
+   "p": "ECUACIÓN",
+   "t": "ecuación",
+   "d": "<strong>«… de posición»</strong>: Expresión del vector de posición en función del tiempo.",
+   "pos": [
+    2,
+    5,
+    2,
+    12
+   ]
+  },
+  {
+   "p": "FRECUENCIA",
+   "t": "frecuencia",
+   "d": "Número de vueltas que da un cuerpo en un segundo. Se mide en hercios (Hz o s<sup>−1</sup>).",
+   "pos": [
+    6,
+    2,
+    6,
+    11
+   ]
+  },
+  {
+   "p": "MEDIA",
+   "t": "media",
+   "d": "<strong>«Velocidad …»</strong>: Cociente entre el vector desplazamiento y el intervalo de tiempo transcurrido.",
+   "pos": [
+    1,
+    0,
+    5,
+    4
+   ]
+  },
+  {
+   "p": "INSTANTÁNEA",
+   "t": "instantánea",
+   "d": "<strong>«Velocidad …»</strong>: Límite de la velocidad media cuando el intervalo de tiempo tiende a cero; es tangente a la trayectoria.",
+   "pos": [
+    1,
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "p": "CENTRÍPETA",
+   "t": "centrípeta",
+   "d": "<strong>«Aceleración normal o …»</strong>: Aceleración dirigida al centro de la trayectoria; es la responsable del cambio de dirección de la velocidad en el MCU.",
+   "pos": [
+    4,
+    4,
+    4,
+    13
+   ]
+  },
+  {
+   "p": "TRAYECTORIA",
+   "t": "trayectoria",
+   "d": "Línea imaginaria que describe un cuerpo en su movimiento.",
+   "pos": [
+    8,
+    2,
+    8,
+    12
+   ]
+  },
+  {
+   "p": "ANGULAR",
+   "t": "angular",
+   "d": "<strong>«Velocidad …»</strong>: Ángulo recorrido por unidad de tiempo. Se mide en rad/s.",
+   "pos": [
+    4,
+    13,
+    10,
+    13
+   ]
+  },
+  {
+   "p": "MCU",
+   "t": "mcu",
+   "d": "Movimiento circular uniforme: trayectoria circular con velocidad angular constante.",
+   "pos": [
+    3,
+    3,
+    5,
+    5
+   ]
+  },
+  {
+   "p": "ACELERACIÓN",
+   "t": "aceleración",
+   "d": "Magnitud que mide la rapidez con la que varía la velocidad de un móvil respecto al tiempo. Se mide en m/s<sup>2</sup>.",
+   "pos": [
+    4,
+    2,
+    14,
+    12
+   ]
+  },
+  {
+   "p": "LIBRE",
+   "t": "libre",
+   "d": "<strong>«Caída …»</strong>: Movimiento de un cuerpo que se deja caer desde una altura sin velocidad inicial; es un MRUA con <em>a</em> = −<em>g</em>.",
+   "pos": [
+    0,
+    1,
+    4,
+    5
+   ]
+  },
+  {
+   "p": "PERIODO",
+   "t": "periodo",
+   "d": "Tiempo que tarda un cuerpo en dar una vuelta completa. Se mide en segundos.",
+   "pos": [
+    8,
+    14,
+    14,
+    14
+   ]
+  },
+  {
+   "p": "REFERENCIA",
+   "t": "referencia",
+   "d": "<strong>«Sistema de …»</strong>: Sistema de coordenadas respecto del cual se estudia el movimiento de un cuerpo.",
+   "pos": [
+    12,
+    2,
+    12,
+    11
+   ]
+  },
+  {
+   "p": "MÁXIMA",
+   "t": "máxima",
+   "d": "<strong>«Altura …»</strong>: En el tiro vertical, punto en el que la velocidad del cuerpo es cero.",
+   "pos": [
+    5,
+    11,
+    10,
+    11
+   ]
+  },
+  {
+   "p": "VERTICAL",
+   "t": "vertical",
+   "d": "<strong>«Tiro …»</strong>: Movimiento de un cuerpo lanzado hacia arriba con una velocidad inicial; es un MRUA con <em>a</em> = −<em>g</em>.",
+   "pos": [
+    6,
+    0,
+    13,
+    0
+   ]
+  },
+  {
+   "p": "POSICIÓN",
+   "t": "posición",
+   "d": "<strong>«Vector de …»</strong>: Vector que une el origen del sistema de referencia con el lugar ocupado por el cuerpo.",
+   "pos": [
+    3,
+    1,
+    10,
+    1
+   ]
+  },
+  {
+   "p": "DESPLAZAMIENTO",
+   "t": "desplazamiento",
+   "d": "Vector que une la posición inicial y la final de un móvil: Δ<em class=\"pas-vec\">r</em> = <em class=\"pas-vec\">r</em><sub>f</sub> − <em class=\"pas-vec\">r</em><sub>0</sub>.",
+   "pos": [
+    14,
+    1,
+    14,
+    14
+   ]
+  },
+  {
+   "p": "VUELO",
+   "t": "vuelo",
+   "d": "<strong>«Tiempo de …»</strong>: Tiempo total que un cuerpo lanzado permanece en el aire.",
+   "pos": [
+    10,
+    10,
+    14,
+    14
+   ]
+  },
+  {
+   "p": "MRUA",
+   "t": "MRUA",
+   "d": "Movimiento rectilíneo uniformemente acelerado: trayectoria recta y aceleración constante.",
+   "pos": [
+    9,
+    8,
+    12,
+    11
+   ]
+  },
+  {
+   "p": "RECORRIDO",
+   "t": "recorrido",
+   "d": "<strong>«Espacio …»</strong>: Longitud del tramo de trayectoria entre la posición inicial y la final. Es siempre positivo o cero.",
+   "pos": [
+    13,
+    3,
+    13,
+    11
+   ]
+  }
+ ]
+}

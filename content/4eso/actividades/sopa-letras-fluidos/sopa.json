@@ -1,0 +1,231 @@
+{
+ "tema": "Fluidos",
+ "filas": [
+  "TENESEMEEPASCAL",
+  "PPOPHKAPARENTEN",
+  "HRONRIAESYOFBMQ",
+  "IJOKUEDEDCDLRPA",
+  "DCSFTSSRAOEOIUR",
+  "REPUUEEIAMSTÑJC",
+  "OMNFBNDPOUPAREA",
+  "SBRSLMDRSNLCTCC",
+  "TOAOIUAISIAITOS",
+  "ALELHDIRDCZOCEE",
+  "TOTONNADIAANTAI",
+  "IALIQUIDONDEBTL",
+  "CIARIANEWTONSPL",
+  "ACEARQUIMEDESÑS",
+  "IINCOMPRESIBLEC"
+ ],
+ "palabras": [
+  {
+   "p": "ARQUÍMEDES",
+   "t": "arquímedes",
+   "d": "<strong>«Principio de …»</strong>: Un cuerpo total o parcialmente sumergido en un fluido experimenta un empuje hacia arriba igual al peso del fluido desplazado.",
+   "pos": [
+    13,
+    3,
+    13,
+    12
+   ]
+  },
+  {
+   "p": "EMPUJE",
+   "t": "empuje",
+   "d": "Fuerza vertical hacia arriba que experimenta un cuerpo total o parcialmente sumergido en un fluido. Es igual al peso del fluido desplazado. También se llama fuerza de flotación.",
+   "pos": [
+    1,
+    13,
+    6,
+    13
+   ]
+  },
+  {
+   "p": "ÁREA",
+   "t": "área",
+   "d": "En <em>P</em> = <em>F</em>/<em>A</em>, la superficie sobre la que se reparte la fuerza.",
+   "pos": [
+    6,
+    11,
+    6,
+    14
+   ]
+  },
+  {
+   "p": "LÍQUIDO",
+   "t": "líquido",
+   "d": "Fluido que prácticamente no se comprime.",
+   "pos": [
+    11,
+    2,
+    11,
+    8
+   ]
+  },
+  {
+   "p": "INCOMPRESIBLE",
+   "t": "incompresible",
+   "d": "<strong>«Fluido …»</strong>: Fluido cuyo volumen no cambia al aplicarle una presión, como ocurre prácticamente con los líquidos.",
+   "pos": [
+    14,
+    1,
+    14,
+    13
+   ]
+  },
+  {
+   "p": "PROFUNDIDAD",
+   "t": "profundidad",
+   "d": "Distancia vertical desde la superficie del fluido hasta el punto considerado.",
+   "pos": [
+    1,
+    0,
+    11,
+    10
+   ]
+  },
+  {
+   "p": "NEWTON",
+   "t": "newton",
+   "d": "Unidad de fuerza del SI: 1 Pa es 1 … por metro cuadrado.",
+   "pos": [
+    12,
+    6,
+    12,
+    11
+   ]
+  },
+  {
+   "p": "FLUIDO",
+   "t": "fluido",
+   "d": "Sustancia que puede fluir y adapta su forma a la del recipiente que la contiene: los líquidos y los gases.",
+   "pos": [
+    6,
+    3,
+    11,
+    8
+   ]
+  },
+  {
+   "p": "DENSIDAD",
+   "t": "densidad",
+   "d": "Masa por unidad de volumen de una sustancia. En el SI se mide en kg/m<sup>3</sup>.",
+   "pos": [
+    4,
+    0,
+    11,
+    7
+   ]
+  },
+  {
+   "p": "APARENTE",
+   "t": "aparente",
+   "d": "<strong>«Peso … (<em>P</em><sub>a</sub>)»</strong>: Diferencia entre el peso real de un cuerpo sumergido y el empuje que recibe: <em>P</em><sub>a</sub> = <em>P</em> − <em>E</em>.",
+   "pos": [
+    1,
+    6,
+    1,
+    13
+   ]
+  },
+  {
+   "p": "PRESIÓN",
+   "t": "presión",
+   "d": "Magnitud que mide la fuerza ejercida perpendicularmente por unidad de área: <em>P</em> = <em>F</em>/<em>A</em>.",
+   "pos": [
+    1,
+    3,
+    7,
+    9
+   ]
+  },
+  {
+   "p": "FLOTACIÓN",
+   "t": "flotación",
+   "d": "<strong>«Fuerza de …»</strong>: otro nombre del empuje.",
+   "pos": [
+    2,
+    11,
+    10,
+    11
+   ]
+  },
+  {
+   "p": "HIDROSTÁTICA",
+   "t": "hidrostática",
+   "d": "<strong>«Paradoja …»</strong>: La presión que ejerce un fluido sobre el fondo no depende de la forma del recipiente ni de la cantidad de fluido, sino del nivel (altura).",
+   "pos": [
+    2,
+    0,
+    13,
+    0
+   ]
+  },
+  {
+   "p": "DESPLAZADO",
+   "t": "desplazado",
+   "d": "<strong>«Volumen …»</strong>: Volumen de fluido que aparta un cuerpo al sumergirse; coincide con el volumen de la parte sumergida del cuerpo.",
+   "pos": [
+    3,
+    10,
+    12,
+    10
+   ]
+  },
+  {
+   "p": "SUBMARINO",
+   "t": "submarino",
+   "d": "Se mantiene a media agua, como un pez, porque su peso es igual al empuje.",
+   "pos": [
+    4,
+    2,
+    12,
+    10
+   ]
+  },
+  {
+   "p": "ÉMBOLO",
+   "t": "émbolo",
+   "d": "Pieza que se desliza dentro de un cilindro y sobre la que se aplica o se recibe la fuerza en una prensa hidráulica. También se llama pistón.",
+   "pos": [
+    5,
+    1,
+    10,
+    1
+   ]
+  },
+  {
+   "p": "COMUNICANTES",
+   "t": "comunicantes",
+   "d": "<strong>«Vasos …»</strong>: Recipientes comunicados entre sí por su parte inferior; el fluido se distribuye en ellos hasta alcanzar el mismo nivel.",
+   "pos": [
+    3,
+    9,
+    14,
+    9
+   ]
+  },
+  {
+   "p": "PASCAL",
+   "t": "pascal",
+   "d": "Unidad de presión del SI: presión que ejerce una fuerza de 1 N sobre una superficie de 1 m<sup>2</sup>.",
+   "pos": [
+    0,
+    9,
+    0,
+    14
+   ]
+  },
+  {
+   "p": "HIDRÁULICA",
+   "t": "hidráulica",
+   "d": "<strong>«Prensa …»</strong>: Dispositivo formado por dos cilindros con émbolos de distinta área, conectados por un fluido incompresible, que utiliza el principio de Pascal para multiplicar la fuerza aplicada.",
+   "pos": [
+    1,
+    4,
+    10,
+    13
+   ]
+  }
+ ]
+}

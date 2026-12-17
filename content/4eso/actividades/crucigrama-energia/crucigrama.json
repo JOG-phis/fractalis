@@ -1,0 +1,178 @@
+{
+ "tema": "La energía",
+ "filas": 17,
+ "cols": 17,
+ "palabras": [
+  {
+   "n": 3,
+   "dir": "H",
+   "f": 1,
+   "c": 0,
+   "p": "RENDIMIENTO",
+   "t": "rendimiento",
+   "d": "Relación entre el trabajo útil que obtiene una máquina térmica y el calor que absorbe del foco caliente."
+  },
+  {
+   "n": 7,
+   "dir": "H",
+   "f": 4,
+   "c": 1,
+   "p": "ELASTICA",
+   "t": "elástica",
+   "d": "<strong>«Constante … (<em>k</em>)»</strong>: Magnitud que indica la rigidez de un resorte. Se mide en N/m."
+  },
+  {
+   "n": 8,
+   "dir": "H",
+   "f": 4,
+   "c": 10,
+   "p": "ESTADO",
+   "t": "estado",
+   "d": "<strong>«Cambio de …»</strong>: Transformación física en la que una sustancia pasa de un estado de agregación a otro (sólido, líquido o gaseoso)."
+  },
+  {
+   "n": 10,
+   "dir": "H",
+   "f": 7,
+   "c": 3,
+   "p": "CINETICA",
+   "t": "cinética",
+   "d": "<strong>«Energía … (<em>E</em><sub>c</sub>)»</strong>: Energía que posee un cuerpo debido a su movimiento."
+  },
+  {
+   "n": 12,
+   "dir": "H",
+   "f": 9,
+   "c": 5,
+   "p": "MECANICA",
+   "t": "mecánica",
+   "d": "<strong>«Energía … (<em>E</em><sub>m</sub>)»</strong>: Suma de la energía cinética y la energía potencial de un cuerpo."
+  },
+  {
+   "n": 14,
+   "dir": "H",
+   "f": 11,
+   "c": 9,
+   "p": "CALIENTE",
+   "t": "caliente",
+   "d": "<strong>«Foco …»</strong>: Fuente de calor a alta temperatura de la que una máquina térmica absorbe calor."
+  },
+  {
+   "n": 15,
+   "dir": "H",
+   "f": 12,
+   "c": 1,
+   "p": "CALORIA",
+   "t": "caloría",
+   "d": "Unidad de energía que no pertenece al SI: 1 cal = 4,18 J."
+  },
+  {
+   "n": 17,
+   "dir": "H",
+   "f": 15,
+   "c": 5,
+   "p": "JULIO",
+   "t": "julio",
+   "d": "Unidad de energía y de trabajo del SI: 1 J = 1 N · m."
+  },
+  {
+   "n": 18,
+   "dir": "H",
+   "f": 16,
+   "c": 9,
+   "p": "TRABAJO",
+   "t": "trabajo",
+   "d": "Energía transferida cuando una fuerza actúa sobre un cuerpo y lo desplaza: <em>W</em> = <em>F</em> · <em>d</em> · cos θ."
+  },
+  {
+   "n": 1,
+   "dir": "V",
+   "f": 0,
+   "c": 10,
+   "p": "CONSERVATIVA",
+   "t": "conservativa",
+   "d": "<strong>«Fuerza …»</strong>: Fuerza cuyo trabajo no depende de la trayectoria seguida, como la gravitatoria."
+  },
+  {
+   "n": 2,
+   "dir": "V",
+   "f": 0,
+   "c": 15,
+   "p": "VATIO",
+   "t": "vatio",
+   "d": "Unidad de potencia del SI: 1 W = 1 J/s."
+  },
+  {
+   "n": 4,
+   "dir": "V",
+   "f": 1,
+   "c": 1,
+   "p": "ESPECIFICO",
+   "t": "específico",
+   "d": "<strong>«Calor … (<em>c</em>)»</strong>: Cantidad de calor necesaria para elevar 1 K (o 1 °C) la temperatura de 1 kg de una sustancia. Se mide en J/(kg · K)."
+  },
+  {
+   "n": 5,
+   "dir": "V",
+   "f": 1,
+   "c": 3,
+   "p": "DILATACION",
+   "t": "dilatación",
+   "d": "Cambio en las dimensiones de un cuerpo (longitud, área o volumen) al variar su temperatura."
+  },
+  {
+   "n": 6,
+   "dir": "V",
+   "f": 2,
+   "c": 12,
+   "p": "POTENCIA",
+   "t": "potencia",
+   "d": "Rapidez con la que se realiza un trabajo o se transfiere energía. Se mide en vatios (W)."
+  },
+  {
+   "n": 9,
+   "dir": "V",
+   "f": 5,
+   "c": 16,
+   "p": "LATENTE",
+   "t": "latente",
+   "d": "<strong>«Calor … (<em>L</em>)»</strong>: Energía necesaria para que 1 kg de una sustancia cambie de estado sin variar su temperatura. Se mide en J/kg."
+  },
+  {
+   "n": 11,
+   "dir": "V",
+   "f": 7,
+   "c": 6,
+   "p": "ENERGIA",
+   "t": "energía",
+   "d": "Capacidad de un sistema para realizar un trabajo. Se mide en julios (J)."
+  },
+  {
+   "n": 13,
+   "dir": "V",
+   "f": 10,
+   "c": 13,
+   "p": "TERMICA",
+   "t": "térmica",
+   "d": "<strong>«Máquina …»</strong>: Sistema que funciona de manera cíclica y transforma parte del calor absorbido de un foco caliente en trabajo mecánico."
+  },
+  {
+   "n": 14,
+   "dir": "V",
+   "f": 11,
+   "c": 9,
+   "p": "CARNOT",
+   "t": "carnot",
+   "d": "<strong>«Ciclo de …»</strong>: Ciclo ideal que marca el rendimiento máximo teórico de una máquina térmica."
+  },
+  {
+   "n": 16,
+   "dir": "V",
+   "f": 13,
+   "c": 15,
+   "p": "FRIO",
+   "t": "frío",
+   "d": "<strong>«Foco …»</strong>: Receptor de calor a baja temperatura al que una máquina térmica cede calor."
+  }
+ ]
+}

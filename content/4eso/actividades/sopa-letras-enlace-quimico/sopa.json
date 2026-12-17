@@ -1,0 +1,234 @@
+{
+ "tema": "El enlace químico",
+ "filas": [
+  "HNUNRIREAITAOOTEOL",
+  "OIPAAOEOLSDRSAAHMN",
+  "UIDATADOLLTIXDMICD",
+  "JNIRODIENTBOITEMAE",
+  "HTÑCOISCOVALENTERS",
+  "DESEOGPUREASLACTSL",
+  "MRRSIOESIILSMTUAAO",
+  "UMPOLARNOOSDAEULOC",
+  "LONDONSDOLNTTRCIEA",
+  "TLNGROIRIÑIIADFCLL",
+  "IEODUTOARNETCLAOII",
+  "PCCFIONYDMAVAOIVHZ",
+  "LUMNSPUTSNBCTRBNJA",
+  "ELECTRONEGATIVIDAD",
+  "EANIONSLEWISOOOOCO",
+  "NRSOCTETOEDZNSNÑNS",
+  "EEUSNNSSNREDCBUAAZ",
+  "ESSROTNEADJIÑLASOC"
+ ],
+ "palabras": [
+  {
+   "p": "DISPERSIÓN",
+   "t": "dispersión",
+   "d": "<strong>«Fuerzas de …»</strong>: Fuerzas intermoleculares debidas a dipolos instantáneos; existen en todas las moléculas.",
+   "pos": [
+    2,
+    6,
+    11,
+    6
+   ]
+  },
+  {
+   "p": "ELECTRONEGATIVIDAD",
+   "t": "electronegatividad",
+   "d": "Tendencia de un átomo a atraer los electrones compartidos en un enlace químico.",
+   "pos": [
+    13,
+    0,
+    13,
+    17
+   ]
+  },
+  {
+   "p": "LONDON",
+   "t": "london",
+   "d": "Apellido del científico que da nombre a las fuerzas de dispersión.",
+   "pos": [
+    8,
+    0,
+    8,
+    5
+   ]
+  },
+  {
+   "p": "OCTETO",
+   "t": "octeto",
+   "d": "<strong>«Regla del …»</strong>: Tendencia de los átomos a ganar, perder o compartir electrones para tener 8 en su capa de valencia.",
+   "pos": [
+    15,
+    3,
+    15,
+    8
+   ]
+  },
+  {
+   "p": "IÓNICO",
+   "t": "iónico",
+   "d": "<strong>«Enlace …»</strong>: Unión por atracción electrostática entre iones de signo opuesto, formados por transferencia de electrones.",
+   "pos": [
+    6,
+    8,
+    11,
+    13
+   ]
+  },
+  {
+   "p": "HIDRÓGENO",
+   "t": "hidrógeno",
+   "d": "<strong>«Enlace de …»</strong>: Fuerza intermolecular entre un H unido a N, O o F y un par solitario de otro átomo de N, O o F.",
+   "pos": [
+    0,
+    0,
+    8,
+    8
+   ]
+  },
+  {
+   "p": "CRISTALINA",
+   "t": "cristalina",
+   "d": "<strong>«Red …»</strong>: Disposición ordenada y repetida de partículas (iones, átomos o moléculas) en un sólido.",
+   "pos": [
+    4,
+    7,
+    13,
+    16
+   ]
+  },
+  {
+   "p": "DESLOCALIZADOS",
+   "t": "deslocalizados",
+   "d": "<strong>«Electrones …»</strong>: Electrones que no pertenecen a un átomo concreto y se mueven por toda la red (metales) o por toda una capa (grafito).",
+   "pos": [
+    2,
+    17,
+    15,
+    17
+   ]
+  },
+  {
+   "p": "ANIÓN",
+   "t": "anión",
+   "d": "Ion con carga negativa; se forma cuando un átomo gana electrones.",
+   "pos": [
+    14,
+    1,
+    14,
+    5
+   ]
+  },
+  {
+   "p": "MÚLTIPLE",
+   "t": "múltiple",
+   "d": "<strong>«Enlace …»</strong>: Enlace covalente en el que se comparten dos (doble) o tres (triple) pares de electrones.",
+   "pos": [
+    6,
+    0,
+    13,
+    0
+   ]
+  },
+  {
+   "p": "POLAR",
+   "t": "polar",
+   "d": "<strong>«Enlace covalente …»</strong>: Enlace covalente entre átomos con distinta electronegatividad; aparecen cargas parciales δ<sup>+</sup> y δ<sup>−</sup>.",
+   "pos": [
+    7,
+    2,
+    7,
+    6
+   ]
+  },
+  {
+   "p": "COORDINACIÓN",
+   "t": "coordinación",
+   "d": "<strong>«Índice de …»</strong>: Número de iones de signo opuesto que rodean a un ion en una red cristalina.",
+   "pos": [
+    4,
+    3,
+    15,
+    14
+   ]
+  },
+  {
+   "p": "METÁLICO",
+   "t": "metálico",
+   "d": "<strong>«Enlace …»</strong>: Unión entre los cationes de un metal y sus electrones deslocalizados.",
+   "pos": [
+    3,
+    15,
+    10,
+    15
+   ]
+  },
+  {
+   "p": "INTERMOLECULARES",
+   "t": "intermoleculares",
+   "d": "<strong>«Fuerzas …»</strong>: Interacciones débiles que se dan entre moléculas.",
+   "pos": [
+    2,
+    1,
+    17,
+    1
+   ]
+  },
+  {
+   "p": "SOLITARIO",
+   "t": "solitario",
+   "d": "<strong>«Par …»</strong>: Par de electrones de valencia que no participa en ningún enlace (par no enlazante).",
+   "pos": [
+    6,
+    7,
+    14,
+    15
+   ]
+  },
+  {
+   "p": "CATIÓN",
+   "t": "catión",
+   "d": "Ion con carga positiva; se forma cuando un átomo pierde electrones.",
+   "pos": [
+    10,
+    12,
+    15,
+    12
+   ]
+  },
+  {
+   "p": "DIPOLO",
+   "t": "dipolo",
+   "d": "<strong>«Fuerzas …-dipolo»</strong>: Fuerzas intermoleculares entre moléculas polares.",
+   "pos": [
+    10,
+    3,
+    15,
+    8
+   ]
+  },
+  {
+   "p": "COVALENTE",
+   "t": "covalente",
+   "d": "<strong>«Enlace …»</strong>: Unión entre átomos que comparten uno o más pares de electrones.",
+   "pos": [
+    4,
+    7,
+    4,
+    15
+   ]
+  },
+  {
+   "p": "LEWIS",
+   "t": "lewis",
+   "d": "<strong>«Estructura de …»</strong>: Representación de una molécula que muestra los electrones de valencia: pares enlazantes y pares solitarios.",
+   "pos": [
+    14,
+    7,
+    14,
+    11
+   ]
+  }
+ ]
+}

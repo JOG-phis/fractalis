@@ -1,0 +1,178 @@
+{
+ "tema": "El átomo",
+ "filas": 18,
+ "cols": 18,
+ "palabras": [
+  {
+   "n": 6,
+   "dir": "H",
+   "f": 4,
+   "c": 1,
+   "p": "IONIZACION",
+   "t": "ionización",
+   "d": "<strong>«Energía de … (EI)»</strong>: Energía mínima necesaria para arrancar el electrón más externo de un átomo gaseoso."
+  },
+  {
+   "n": 7,
+   "dir": "H",
+   "f": 4,
+   "c": 12,
+   "p": "NOBLES",
+   "t": "nobles",
+   "d": "<strong>«Gases …»</strong>: Elementos del grupo 18, con la capa de valencia completa; químicamente inertes."
+  },
+  {
+   "n": 8,
+   "dir": "H",
+   "f": 6,
+   "c": 5,
+   "p": "ORBITAL",
+   "t": "orbital",
+   "d": "<strong>«… atómico»</strong>: Región del espacio donde es más probable encontrar un electrón."
+  },
+  {
+   "n": 11,
+   "dir": "H",
+   "f": 8,
+   "c": 2,
+   "p": "QUARK",
+   "t": "quark",
+   "d": "Partícula que forma los protones y los neutrones (tres en cada uno)."
+  },
+  {
+   "n": 12,
+   "dir": "H",
+   "f": 8,
+   "c": 10,
+   "p": "EXCITADO",
+   "t": "excitado",
+   "d": "<strong>«Estado …»</strong>: Estado en el que uno o más electrones han saltado a orbitales de mayor energía."
+  },
+  {
+   "n": 15,
+   "dir": "H",
+   "f": 11,
+   "c": 0,
+   "p": "ELECTRONEGATIVIDAD",
+   "t": "electronegatividad",
+   "d": "Tendencia de un átomo a atraer los electrones compartidos en un enlace químico."
+  },
+  {
+   "n": 17,
+   "dir": "H",
+   "f": 13,
+   "c": 11,
+   "p": "ANION",
+   "t": "anión",
+   "d": "Ion con carga negativa; se forma cuando un átomo gana electrones."
+  },
+  {
+   "n": 18,
+   "dir": "H",
+   "f": 14,
+   "c": 5,
+   "p": "OCTETO",
+   "t": "octeto",
+   "d": "<strong>«Regla del …»</strong>: Tendencia de los átomos a ganar, perder o compartir electrones para tener 8 en su capa de valencia."
+  },
+  {
+   "n": 19,
+   "dir": "H",
+   "f": 17,
+   "c": 3,
+   "p": "ESPIN",
+   "t": "espín",
+   "d": "Propiedad del electrón que solo puede tomar dos valores: +½ o −½."
+  },
+  {
+   "n": 1,
+   "dir": "V",
+   "f": 0,
+   "c": 13,
+   "p": "GRUPO",
+   "t": "grupo",
+   "d": "Columna de la tabla periódica (del 1 al 18). Sus elementos tienen los mismos electrones de valencia."
+  },
+  {
+   "n": 2,
+   "dir": "V",
+   "f": 2,
+   "c": 3,
+   "p": "CONFIGURACION",
+   "t": "configuración",
+   "d": "<strong>«… electrónica»</strong>: Distribución de los electrones de un átomo en los orbitales."
+  },
+  {
+   "n": 3,
+   "dir": "V",
+   "f": 2,
+   "c": 8,
+   "p": "AFINIDAD",
+   "t": "afinidad",
+   "d": "<strong>«… electrónica (AE)»</strong>: Energía liberada cuando un átomo gaseoso captura un electrón adicional y forma un anión."
+  },
+  {
+   "n": 4,
+   "dir": "V",
+   "f": 2,
+   "c": 10,
+   "p": "FUNDAMENTAL",
+   "t": "fundamental",
+   "d": "<strong>«Estado …»</strong>: Estado de mínima energía de un átomo."
+  },
+  {
+   "n": 5,
+   "dir": "V",
+   "f": 3,
+   "c": 16,
+   "p": "PERIODO",
+   "t": "periodo",
+   "d": "Fila de la tabla periódica (del 1 al 7). Sus elementos tienen el mismo número de capas."
+  },
+  {
+   "n": 9,
+   "dir": "V",
+   "f": 6,
+   "c": 14,
+   "p": "METALICO",
+   "t": "metálico",
+   "d": "<strong>«Carácter …»</strong>: Capacidad de un elemento para formar cationes con facilidad."
+  },
+  {
+   "n": 10,
+   "dir": "V",
+   "f": 8,
+   "c": 0,
+   "p": "VALENCIA",
+   "t": "valencia",
+   "d": "<strong>«Capa de …»</strong>: Última capa (nivel de energía más externo) de un átomo."
+  },
+  {
+   "n": 13,
+   "dir": "V",
+   "f": 8,
+   "c": 12,
+   "p": "CATION",
+   "t": "catión",
+   "d": "Ion con carga positiva; se forma cuando un átomo pierde electrones."
+  },
+  {
+   "n": 14,
+   "dir": "V",
+   "f": 10,
+   "c": 5,
+   "p": "PROTON",
+   "t": "protón",
+   "d": "Partícula del núcleo con carga positiva (+1) y masa de 1 u."
+  },
+  {
+   "n": 16,
+   "dir": "V",
+   "f": 11,
+   "c": 7,
+   "p": "NEUTRON",
+   "t": "neutrón",
+   "d": "Partícula del núcleo sin carga eléctrica y con masa de 1 u."
+  }
+ ]
+}

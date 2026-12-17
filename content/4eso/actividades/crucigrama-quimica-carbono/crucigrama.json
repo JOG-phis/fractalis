@@ -1,0 +1,178 @@
+{
+ "tema": "La química del carbono",
+ "filas": 17,
+ "cols": 17,
+ "palabras": [
+  {
+   "n": 1,
+   "dir": "H",
+   "f": 0,
+   "c": 0,
+   "p": "AMINA",
+   "t": "amina",
+   "d": "Compuesto derivado del amoniaco en el que uno o más hidrógenos se han sustituido por radicales. Puede ser primaria, secundaria o terciaria."
+  },
+  {
+   "n": 3,
+   "dir": "H",
+   "f": 0,
+   "c": 6,
+   "p": "CICLOALCANO",
+   "t": "cicloalcano",
+   "d": "Hidrocarburo de cadena cerrada con solo enlaces simples."
+  },
+  {
+   "n": 7,
+   "dir": "H",
+   "f": 2,
+   "c": 7,
+   "p": "POLIMERO",
+   "t": "polímero",
+   "d": "Molécula gigante formada por la unión de muchas moléculas pequeñas (monómeros). Los plásticos son polímeros."
+  },
+  {
+   "n": 11,
+   "dir": "H",
+   "f": 7,
+   "c": 0,
+   "p": "AMINOACIDO",
+   "t": "aminoácido",
+   "d": "Molécula con un grupo amino y un grupo ácido. Los aminoácidos se unen para formar las proteínas."
+  },
+  {
+   "n": 12,
+   "dir": "H",
+   "f": 9,
+   "c": 6,
+   "p": "BIOMOLECULA",
+   "t": "biomolécula",
+   "d": "Molécula que forma parte de los seres vivos: glúcidos, lípidos, proteínas y ácidos nucleicos."
+  },
+  {
+   "n": 16,
+   "dir": "H",
+   "f": 12,
+   "c": 5,
+   "p": "TETRAVALENTE",
+   "t": "tetravalente",
+   "d": "Que forma cuatro enlaces, como el átomo de carbono."
+  },
+  {
+   "n": 18,
+   "dir": "H",
+   "f": 14,
+   "c": 5,
+   "p": "ALQUINO",
+   "t": "alquino",
+   "d": "Hidrocarburo con al menos un enlace triple entre carbonos. Terminación -ino."
+  },
+  {
+   "n": 19,
+   "dir": "H",
+   "f": 16,
+   "c": 0,
+   "p": "AROMATICO",
+   "t": "aromático",
+   "d": "Compuesto que contiene el anillo del benceno."
+  },
+  {
+   "n": 2,
+   "dir": "V",
+   "f": 0,
+   "c": 4,
+   "p": "ALOTROPO",
+   "t": "alótropo",
+   "d": "Cada una de las formas en que se presenta un elemento puro con distinta estructura y propiedades, como el diamante y el grafito."
+  },
+  {
+   "n": 4,
+   "dir": "V",
+   "f": 0,
+   "c": 7,
+   "p": "IUPAC",
+   "t": "iupac",
+   "d": "Unión Internacional de Química Pura y Aplicada, que fija las reglas de nomenclatura."
+  },
+  {
+   "n": 5,
+   "dir": "V",
+   "f": 0,
+   "c": 13,
+   "p": "CARBOXILICO",
+   "t": "carboxílico",
+   "d": "<strong>«Ácido …»</strong>: Compuesto con el grupo carboxilo, −COOH, en un extremo de la cadena. Se nombra con la palabra ácido y la terminación -oico."
+  },
+  {
+   "n": 6,
+   "dir": "V",
+   "f": 2,
+   "c": 0,
+   "p": "RADICAL",
+   "t": "radical",
+   "d": "Cadena unida a la cadena principal. Los radicales alquilo se nombran con la terminación -ilo (metilo, etilo…)."
+  },
+  {
+   "n": 8,
+   "dir": "V",
+   "f": 3,
+   "c": 15,
+   "p": "ALCOHOL",
+   "t": "alcohol",
+   "d": "Compuesto con uno o varios grupos hidroxilo, −OH. Terminación -ol."
+  },
+  {
+   "n": 9,
+   "dir": "V",
+   "f": 5,
+   "c": 8,
+   "p": "HIDROCARBURO",
+   "t": "hidrocarburo",
+   "d": "Compuesto formado solo por carbono e hidrógeno. Es saturado si solo tiene enlaces simples e insaturado si tiene algún enlace doble o triple."
+  },
+  {
+   "n": 10,
+   "dir": "V",
+   "f": 5,
+   "c": 11,
+   "p": "LOCALIZADOR",
+   "t": "localizador",
+   "d": "Número que indica la posición de un radical, un enlace múltiple o un grupo funcional en la cadena principal."
+  },
+  {
+   "n": 13,
+   "dir": "V",
+   "f": 9,
+   "c": 16,
+   "p": "ALDEHIDO",
+   "t": "aldehído",
+   "d": "Compuesto con el grupo carbonilo en un extremo de la cadena, −CHO. Terminación -al."
+  },
+  {
+   "n": 14,
+   "dir": "V",
+   "f": 10,
+   "c": 2,
+   "p": "ALQUENO",
+   "t": "alqueno",
+   "d": "Hidrocarburo con al menos un enlace doble entre carbonos. Terminación -eno."
+  },
+  {
+   "n": 15,
+   "dir": "V",
+   "f": 11,
+   "c": 0,
+   "p": "CETONA",
+   "t": "cetona",
+   "d": "Compuesto con el grupo carbonilo, C=O, en un carbono intermedio de la cadena. Terminación -ona."
+  },
+  {
+   "n": 17,
+   "dir": "V",
+   "f": 12,
+   "c": 13,
+   "p": "ESTER",
+   "t": "éster",
+   "d": "Compuesto que resulta de sustituir el hidrógeno del grupo −COOH de un ácido por un radical. Se nombra «…-oato de …-ilo»."
+  }
+ ]
+}
